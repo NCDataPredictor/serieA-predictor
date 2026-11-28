@@ -28,18 +28,18 @@
    "penaltis": 2
   },
   "clima": {
-   "temperature": 3,
+   "temperature": 4,
    "windSpeed": 1,
    "windDirectionCardinal": "NNE",
    "iconCode": 31,
-   "relativeHumidity": 93,
-   "precipChance": 7,
+   "relativeHumidity": 89,
+   "precipChance": 2,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 1,
+   "cloudCover": 2,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T05:00:22Z",
+   "lastUpdated": "2026-11-28T17:00:12Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -72,6 +72,13 @@
    }
   ],
   "GEN": [
+   {
+    "jugador": "GEN-1200591",
+    "nombre": "Tommaso Baldanzi",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
    {
     "jugador": "GEN-740944",
     "nombre": "Leo Østigård",

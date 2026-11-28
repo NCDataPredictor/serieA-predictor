@@ -31,17 +31,17 @@
    "temperature": 9,
    "windSpeed": 3,
    "windDirectionCardinal": "WSW",
-   "iconCode": 30,
+   "iconCode": 28,
    "relativeHumidity": 67,
    "precipChance": 1,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 50,
-   "description": "Partly Cloudy",
+   "cloudCover": 61,
+   "description": "Mostly Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T02:00:11Z",
-   "localizedKey": "weather_condition_partly_cloudy",
-   "defaultTitle": "Partly Cloudy"
+   "lastUpdated": "2026-11-28T17:00:12Z",
+   "localizedKey": "weather_condition_cloudy",
+   "defaultTitle": "Cloudy"
   }
  },
  "alineaciones": {
