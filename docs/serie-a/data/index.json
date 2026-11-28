@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-11-28T17:33Z",
+ "actualizado": "2026-11-28T23:41Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -298,15 +298,15 @@
    "derbi": null,
    "arbitro": "Federico La Penna",
    "1x2": [
-    0.298,
-    0.282,
-    0.42
+    0.299,
+    0.284,
+    0.417
    ],
-   "goles": 2.99,
-   "over25": 0.569,
+   "goles": 3.01,
+   "over25": 0.57,
    "ambos": 0.636,
-   "corners": 8.37,
-   "amarillas": 3.27,
+   "corners": 8.39,
+   "amarillas": 3.28,
    "marcador": [
     "1-1",
     0.127
@@ -314,7 +314,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:39Z",
    "alineacion": {
     "UDI": "prevista (últimos 10)",
     "FIO": "prevista (últimos 10)"
@@ -338,30 +338,30 @@
    "derbi": null,
    "arbitro": "Marco Guida",
    "1x2": [
-    0.227,
-    0.3,
-    0.473
+    0.225,
+    0.308,
+    0.467
    ],
-   "goles": 2.49,
-   "over25": 0.452,
-   "ambos": 0.524,
-   "corners": 9.78,
-   "amarillas": 2.36,
+   "goles": 2.41,
+   "over25": 0.431,
+   "ambos": 0.511,
+   "corners": 9.69,
+   "amarillas": 2.44,
    "marcador": [
     "1-1",
-    0.14
+    0.142
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:39Z",
    "alineacion": {
     "SAS": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"
    },
    "bajas": {
     "SAS": 4,
-    "NAP": 6
+    "NAP": 7
    }
   },
   {
@@ -378,23 +378,23 @@
    "derbi": null,
    "arbitro": "Giuseppe Collu",
    "1x2": [
-    0.697,
-    0.185,
-    0.117
+    0.696,
+    0.189,
+    0.116
    ],
-   "goles": 3.83,
-   "over25": 0.721,
-   "ambos": 0.659,
-   "corners": 9.93,
+   "goles": 3.82,
+   "over25": 0.72,
+   "ambos": 0.661,
+   "corners": 9.92,
    "amarillas": 3.44,
    "marcador": [
     "2-1",
-    0.096
+    0.101
    ],
    "n_picks": 3,
    "ejemplo": false,
    "n_errores": 2,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:39Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "MON": "prevista (últimos 10)"
@@ -420,21 +420,21 @@
    "1x2": [
     0.363,
     0.317,
-    0.321
+    0.32
    ],
-   "goles": 2.36,
-   "over25": 0.419,
-   "ambos": 0.515,
-   "corners": 9.51,
+   "goles": 2.34,
+   "over25": 0.413,
+   "ambos": 0.511,
+   "corners": 9.48,
    "amarillas": 2.58,
    "marcador": [
     "1-1",
-    0.148
+    0.149
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:39Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
@@ -458,23 +458,23 @@
    "derbi": null,
    "arbitro": "Mattia Drigo",
    "1x2": [
-    0.217,
-    0.259,
+    0.221,
+    0.255,
     0.524
    ],
    "goles": 3.14,
-   "over25": 0.599,
-   "ambos": 0.638,
-   "corners": 10.33,
-   "amarillas": 1.91,
+   "over25": 0.598,
+   "ambos": 0.635,
+   "corners": 10.31,
+   "amarillas": 1.92,
    "marcador": [
     "1-1",
-    0.116
+    0.112
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:40Z",
    "alineacion": {
     "LEC": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -498,23 +498,23 @@
    "derbi": null,
    "arbitro": "Marco Di Bello",
    "1x2": [
-    0.235,
-    0.304,
-    0.462
+    0.241,
+    0.293,
+    0.466
    ],
-   "goles": 2.41,
-   "over25": 0.433,
-   "ambos": 0.509,
-   "corners": 8.67,
-   "amarillas": 2.67,
+   "goles": 2.39,
+   "over25": 0.427,
+   "ambos": 0.501,
+   "corners": 8.7,
+   "amarillas": 2.7,
    "marcador": [
-    "1-1",
-    0.14
+    "0-1",
+    0.139
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T17:31Z",
+   "cuotas_capturadas": "2026-11-28T23:39Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"

@@ -29,19 +29,19 @@
   },
   "clima": {
    "temperature": 9,
-   "windSpeed": 3,
+   "windSpeed": 4,
    "windDirectionCardinal": "WSW",
-   "iconCode": 28,
+   "iconCode": 30,
    "relativeHumidity": 67,
    "precipChance": 1,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 61,
-   "description": "Mostly Cloudy",
+   "cloudCover": 43,
+   "description": "Partly Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T17:00:12Z",
-   "localizedKey": "weather_condition_cloudy",
-   "defaultTitle": "Cloudy"
+   "lastUpdated": "2026-11-28T23:00:08Z",
+   "localizedKey": "weather_condition_partly_cloudy",
+   "defaultTitle": "Partly Cloudy"
   }
  },
  "alineaciones": {
@@ -93,6 +93,13 @@
    }
   ],
   "NAP": [
+   {
+    "jugador": "NAP-169200",
+    "nombre": "Kevin De Bruyne",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
    {
     "jugador": "NAP-414906",
     "nombre": "Giovanni Di Lorenzo",

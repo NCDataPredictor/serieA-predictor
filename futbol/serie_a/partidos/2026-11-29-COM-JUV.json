@@ -28,18 +28,18 @@
    "penaltis": 8
   },
   "clima": {
-   "temperature": 3,
+   "temperature": 2,
    "windSpeed": 1,
    "windDirectionCardinal": "N",
    "iconCode": 26,
-   "relativeHumidity": 88,
-   "precipChance": 7,
+   "relativeHumidity": 90,
+   "precipChance": 6,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 96,
+   "cloudCover": 90,
    "description": "Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T14:00:13Z",
+   "lastUpdated": "2026-11-28T23:00:08Z",
    "localizedKey": "weather_condition_cloudy",
    "defaultTitle": "Cloudy"
   }

@@ -36,10 +36,10 @@
    "precipChance": 0,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 8,
+   "cloudCover": 6,
    "description": "Sunny",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T15:00:23Z",
+   "lastUpdated": "2026-11-28T21:00:11Z",
    "localizedKey": "weather_condition_sunny",
    "defaultTitle": "Sunny"
   }

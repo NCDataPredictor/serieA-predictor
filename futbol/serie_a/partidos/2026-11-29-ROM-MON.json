@@ -26,14 +26,14 @@
    "windSpeed": 5,
    "windDirectionCardinal": "N",
    "iconCode": 31,
-   "relativeHumidity": 62,
+   "relativeHumidity": 63,
    "precipChance": 1,
    "precipitation": 0,
    "snow": 0,
    "cloudCover": 1,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T17:00:12Z",
+   "lastUpdated": "2026-11-28T23:00:08Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
