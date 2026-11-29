@@ -14,6 +14,7 @@ import hashlib
 import json
 import os
 import subprocess
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -56,9 +57,34 @@ def enviar(tag, titulo, texto, url, ident, icono=None):
                                  headers={"Content-Type": "application/json", "Authorization": f"Key {key}"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            print(f"Enviado: {titulo} → {r.read().decode()[:200]}")
+            resp = json.loads(r.read().decode() or "{}")
     except Exception as e:  # no debe tumbar la acción
         print(f"No se pudo enviar «{titulo}»: {e} {e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''}")
+        return
+    if not resp.get("id") or resp.get("errors"):
+        # p. ej. "All included players are not subscribed": nadie tiene el tag de la liga (hay que suscribirse en la web)
+        print(f"OneSignal no lo mandó a nadie: {titulo} → {json.dumps(resp, ensure_ascii=False)[:300]}")
+    else:
+        print(f"Enviado: {titulo} → {resp['id']}")
+    return resp.get("id")
+
+
+def entrega(nid, espera=20):
+    """Cuántos dispositivos lo recibieron (OneSignal tarda unos segundos en contarlo)."""
+    conf = _cargar(CONF, {})
+    key = os.environ.get("ONESIGNAL_REST_API_KEY")
+    if not nid or not key:
+        return
+    time.sleep(espera)
+    req = urllib.request.Request(f"https://api.onesignal.com/notifications/{nid}?app_id={conf.get('onesignal_app_id')}",
+                                 headers={"Authorization": f"Key {key}"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read().decode())
+        print(f"Entrega: {d.get('successful')} recibidos, {d.get('failed')} fallidos, {d.get('errored')} con error, "
+              f"{d.get('remaining')} pendientes")
+    except Exception as e:
+        print(f"No se pudo leer la entrega: {e}")
 
 
 DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
@@ -104,7 +130,7 @@ def main():
     a = ap.parse_args()
     site = _cargar(CONF, {}).get("site", "https://ncdatapredictor.pages.dev/")
     if a.test is not None:
-        enviar("serie_a", "⚽ Serie A · NCData Predictor", a.test or "Prueba: así te llegará un aviso de la Serie A.", site + "serie-a/", "prueba-" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"), site + "serie-a/icons/icon-192.png")
+        entrega(enviar("serie_a", "⚽ Serie A · NCData Predictor", a.test or "Prueba: así te llegará un aviso de la Serie A.", site + "serie-a/", "prueba-" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"), site + "serie-a/icons/icon-192.png"))
         return
     for web, cfg in LIGAS.items():
         rel = f"docs/{web}/data/index.json"
