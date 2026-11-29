@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-11-29T07:24Z",
+ "actualizado": "2026-11-29T17:49Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -434,7 +434,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-29T07:22Z",
+   "cuotas_capturadas": "2026-11-29T17:48Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
@@ -458,23 +458,23 @@
    "derbi": null,
    "arbitro": "Mattia Drigo",
    "1x2": [
-    0.221,
-    0.255,
-    0.524
+    0.22,
+    0.262,
+    0.518
    ],
-   "goles": 3.14,
+   "goles": 3.13,
    "over25": 0.598,
-   "ambos": 0.635,
-   "corners": 10.31,
+   "ambos": 0.636,
+   "corners": 10.32,
    "amarillas": 1.92,
    "marcador": [
     "1-1",
-    0.112
+    0.115
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-29T07:22Z",
+   "cuotas_capturadas": "2026-11-29T17:48Z",
    "alineacion": {
     "LEC": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -498,30 +498,30 @@
    "derbi": null,
    "arbitro": "Marco Di Bello",
    "1x2": [
-    0.241,
-    0.293,
-    0.466
+    0.247,
+    0.306,
+    0.447
    ],
    "goles": 2.39,
-   "over25": 0.427,
-   "ambos": 0.501,
-   "corners": 8.7,
-   "amarillas": 2.7,
+   "over25": 0.424,
+   "ambos": 0.508,
+   "corners": 8.49,
+   "amarillas": 2.72,
    "marcador": [
-    "0-1",
-    0.139
+    "1-1",
+    0.144
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-29T07:22Z",
+   "cuotas_capturadas": "2026-11-29T17:48Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
    },
    "bajas": {
     "CAG": 3,
-    "MIL": 8
+    "MIL": 9
    }
   }
  ]

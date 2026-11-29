@@ -32,14 +32,14 @@
    "windSpeed": 1,
    "windDirectionCardinal": "N",
    "iconCode": 26,
-   "relativeHumidity": 88,
-   "precipChance": 7,
+   "relativeHumidity": 90,
+   "precipChance": 2,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 84,
+   "cloudCover": 80,
    "description": "Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T05:00:13Z",
+   "lastUpdated": "2026-11-29T17:00:06Z",
    "localizedKey": "weather_condition_cloudy",
    "defaultTitle": "Cloudy"
   }
