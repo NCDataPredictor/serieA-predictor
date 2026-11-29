@@ -9,7 +9,7 @@
   "fecha": "2026-11-29",
   "hora_local": "20:45",
   "hora_bogota": "14:45",
-  "utc": "2026-11-29T19:45:00Z",
+  "utc": "2026-11-29T19:45:00.000Z",
   "local": "COM",
   "visitante": "JUV",
   "estadio": "Stadio Giuseppe Sinigaglia",
@@ -28,18 +28,18 @@
    "penaltis": 8
   },
   "clima": {
-   "temperature": 2,
+   "temperature": 3,
    "windSpeed": 1,
    "windDirectionCardinal": "N",
    "iconCode": 26,
-   "relativeHumidity": 90,
-   "precipChance": 6,
+   "relativeHumidity": 88,
+   "precipChance": 7,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 90,
+   "cloudCover": 84,
    "description": "Cloudy",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-28T23:00:08Z",
+   "lastUpdated": "2026-11-29T05:00:13Z",
    "localizedKey": "weather_condition_cloudy",
    "defaultTitle": "Cloudy"
   }
@@ -64,27 +64,6 @@
     "p_juega": 0.5
    },
    {
-    "jugador": "COM-846000",
-    "nombre": "Maxence Caqueret",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
-    "jugador": "COM-1434889",
-    "nombre": "Assane Diao",
-    "motivo": "lesion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "COM-1347241",
-    "nombre": "Jayden Addai",
-    "motivo": "lesion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
-   },
-   {
     "jugador": "COM-1624039",
     "nombre": "Jesús Rodríguez",
     "motivo": "lesion",
@@ -101,25 +80,11 @@
   ],
   "JUV": [
    {
-    "jugador": "JUV-1669628",
-    "nombre": "Jeff Ekhator",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
-   {
     "jugador": "JUV-760722",
     "nombre": "Kamil Grabara",
     "motivo": "lesion",
     "regreso": "Out for season",
     "p_juega": 0.0
-   },
-   {
-    "jugador": "JUV-1131217",
-    "nombre": "Pierre Kalulu",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
    },
    {
     "jugador": "JUV-980793",

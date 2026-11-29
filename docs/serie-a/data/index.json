@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-11-28T23:41Z",
+ "actualizado": "2026-11-29T07:24Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -298,29 +298,29 @@
    "derbi": null,
    "arbitro": "Federico La Penna",
    "1x2": [
-    0.299,
-    0.284,
-    0.417
+    0.304,
+    0.283,
+    0.413
    ],
-   "goles": 3.01,
+   "goles": 2.99,
    "over25": 0.57,
-   "ambos": 0.636,
-   "corners": 8.39,
-   "amarillas": 3.28,
+   "ambos": 0.631,
+   "corners": 8.37,
+   "amarillas": 3.27,
    "marcador": [
     "1-1",
-    0.127
+    0.125
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T23:39Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "UDI": "prevista (últimos 10)",
     "FIO": "prevista (últimos 10)"
    },
    "bajas": {
-    "UDI": 4,
+    "UDI": 3,
     "FIO": 3
    }
   },
@@ -338,15 +338,15 @@
    "derbi": null,
    "arbitro": "Marco Guida",
    "1x2": [
-    0.225,
-    0.308,
-    0.467
+    0.241,
+    0.299,
+    0.46
    ],
-   "goles": 2.41,
-   "over25": 0.431,
-   "ambos": 0.511,
-   "corners": 9.69,
-   "amarillas": 2.44,
+   "goles": 2.47,
+   "over25": 0.444,
+   "ambos": 0.524,
+   "corners": 9.73,
+   "amarillas": 2.43,
    "marcador": [
     "1-1",
     0.142
@@ -354,13 +354,13 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T23:39Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "SAS": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"
    },
    "bajas": {
-    "SAS": 4,
+    "SAS": 2,
     "NAP": 7
    }
   },
@@ -394,7 +394,7 @@
    "n_picks": 3,
    "ejemplo": false,
    "n_errores": 2,
-   "cuotas_capturadas": "2026-11-28T23:39Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "MON": "prevista (últimos 10)"
@@ -418,30 +418,30 @@
    "derbi": null,
    "arbitro": "Maurizio Mariani",
    "1x2": [
-    0.363,
-    0.317,
-    0.32
+    0.361,
+    0.321,
+    0.318
    ],
-   "goles": 2.34,
-   "over25": 0.413,
-   "ambos": 0.511,
-   "corners": 9.48,
-   "amarillas": 2.58,
+   "goles": 2.35,
+   "over25": 0.412,
+   "ambos": 0.513,
+   "corners": 9.67,
+   "amarillas": 2.68,
    "marcador": [
     "1-1",
-    0.149
+    0.15
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T23:39Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
    },
    "bajas": {
-    "COM": 6,
-    "JUV": 6
+    "COM": 3,
+    "JUV": 4
    }
   },
   {
@@ -474,7 +474,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T23:40Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "LEC": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -514,7 +514,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-11-28T23:39Z",
+   "cuotas_capturadas": "2026-11-29T07:22Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
