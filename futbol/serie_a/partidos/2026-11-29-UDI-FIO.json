@@ -9,7 +9,7 @@
   "fecha": "2026-11-29",
   "hora_local": "12:30",
   "hora_bogota": "06:30",
-  "utc": "2026-11-29T11:30:00Z",
+  "utc": "2026-11-29T11:30:00.000Z",
   "local": "UDI",
   "visitante": "FIO",
   "estadio": "Bluenergy Stadium",
@@ -36,10 +36,10 @@
    "precipChance": 0,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 4,
+   "cloudCover": 7,
    "description": "Sunny",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T18:00:18Z",
+   "lastUpdated": "2026-11-29T07:00:19Z",
    "localizedKey": "weather_condition_sunny",
    "defaultTitle": "Sunny"
   }
@@ -49,13 +49,6 @@
  },
  "bajas": {
   "UDI": [
-   {
-    "jugador": "UDI-769167",
-    "nombre": "Enzo Ebosse",
-    "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
-   },
    {
     "jugador": "UDI-1258292",
     "nombre": "Nicolò Bertola",

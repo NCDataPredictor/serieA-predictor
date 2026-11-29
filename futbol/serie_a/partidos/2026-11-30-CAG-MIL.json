@@ -28,18 +28,18 @@
    "penaltis": 7
   },
   "clima": {
-   "temperature": 12,
+   "temperature": 11,
    "windSpeed": 2,
    "windDirectionCardinal": "NNE",
-   "iconCode": 33,
+   "iconCode": 31,
    "relativeHumidity": 81,
    "precipChance": 5,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 23,
-   "description": "Mostly Clear",
+   "cloudCover": 13,
+   "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-27T20:00:18Z",
+   "lastUpdated": "2026-11-29T14:00:10Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
@@ -49,13 +49,6 @@
  },
  "bajas": {
   "CAG": [
-   {
-    "jugador": "CAG-496042",
-    "nombre": "Yerry Mina",
-    "motivo": "lesion",
-    "regreso": "Early December 2026",
-    "p_juega": 0.0
-   },
    {
     "jugador": "CAG-528453",
     "nombre": "Harry Winks",
@@ -87,11 +80,11 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "MIL-1554575",
-    "nombre": "Francesco Camarda",
+    "jugador": "MIL-1048023",
+    "nombre": "Strahinja Pavlović",
     "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
+    "regreso": "Early December 2026",
+    "p_juega": 0.0
    },
    {
     "jugador": "MIL-281762",
@@ -118,8 +111,8 @@
     "jugador": "MIL-1385856",
     "nombre": "Davide Bartesaghi",
     "motivo": "lesion",
-    "regreso": "Doubtful",
-    "p_juega": 0.5
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
    },
    {
     "jugador": "MIL-31097",
