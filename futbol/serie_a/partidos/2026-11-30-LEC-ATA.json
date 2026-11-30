@@ -22,18 +22,18 @@
    "nombre": "Mattia Drigo"
   },
   "clima": {
-   "temperature": 12,
+   "temperature": 11,
    "windSpeed": 4,
    "windDirectionCardinal": "NNE",
    "iconCode": 31,
-   "relativeHumidity": 66,
+   "relativeHumidity": 67,
    "precipChance": 1,
    "precipitation": 0,
    "snow": 0,
-   "cloudCover": 8,
+   "cloudCover": 10,
    "description": "Clear",
    "apiUsed": "forecast",
-   "lastUpdated": "2026-11-29T21:00:06Z",
+   "lastUpdated": "2026-11-30T08:00:20Z",
    "localizedKey": "weather_condition_clear",
    "defaultTitle": "Clear"
   }
