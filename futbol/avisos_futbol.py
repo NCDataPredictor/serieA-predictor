@@ -6,7 +6,8 @@ Compara el index.json de antes y el de ahora y manda:
   · "Jornada N lista": cuando aparece una jornada nueva (dice cuándo salen sus picks) o la jornada pasa a tener picks
     (la víspera del primer partido, 7 pm Bogotá: ver build_site_futbol.HORA_PICKS).
   · "Alineaciones confirmadas": por cada partido cuyos dos equipos pasan a alineación oficial.
-Solo a los suscritos con el tag de la liga (serie_a = 1). Sin el secreto ONESIGNAL_REST_API_KEY no envía nada.
+A todos los suscritos del sitio salvo quien desactivó esta liga (tag serie_a = 0): NBA, Serie A, Premier y
+Champions comparten el mismo OneSignal y cada liga manda en paralelo (30-nov). Sin el secreto ONESIGNAL_REST_API_KEY no envía nada.
 A mano: python -m futbol.avisos_futbol --test "texto"
 """
 import argparse
@@ -49,7 +50,8 @@ def enviar(tag, titulo, texto, url, ident, icono=None):
         return
     uid = hashlib.md5(ident.encode()).hexdigest()
     payload = {"app_id": app, "target_channel": "push",
-               "filters": [{"field": "tag", "key": tag, "relation": "=", "value": "1"}],
+               "filters": [{"field": "tag", "key": tag, "relation": "not_exists"}, {"operator": "OR"},
+                           {"field": "tag", "key": tag, "relation": "=", "value": "1"}],
                "headings": {"en": titulo, "es": titulo}, "contents": {"en": texto, "es": texto}, "web_url": url,
                "chrome_web_icon": icono or conf.get("site", "") + "icons/icon-192.png", "firefox_icon": icono or conf.get("site", "") + "icons/icon-192.png", "web_push_topic": ident[:60],
                "idempotency_key": f"{uid[:8]}-{uid[8:12]}-4{uid[13:16]}-a{uid[17:20]}-{uid[20:32]}"}
