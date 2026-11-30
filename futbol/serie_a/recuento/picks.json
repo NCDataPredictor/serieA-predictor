@@ -206,6 +206,52 @@
    "estado": "ganado",
    "real": 19,
    "u": 0.85
+  },
+  "2026-11-30-CAG-MIL|equipo|MIL|corners|5.5|under": {
+   "id": "2026-11-30-CAG-MIL",
+   "fecha": "2026-11-30",
+   "local": "CAG",
+   "visitante": "MIL",
+   "tipo": "equipo",
+   "jugador": "MIL",
+   "equipo": "MIL",
+   "stat": "corners",
+   "linea": 5.5,
+   "lado": "under",
+   "cuota": 1.71,
+   "casa": "Kambi (Unibet)",
+   "p": 0.606,
+   "p_modelo": 0.757,
+   "p_casa": 0.537,
+   "ev": 0.037,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 7,
+   "u": -1.0
+  },
+  "2026-11-30-LEC-ATA|equipo|partido|tarjetas|3.5|under": {
+   "id": "2026-11-30-LEC-ATA",
+   "fecha": "2026-11-30",
+   "local": "LEC",
+   "visitante": "ATA",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 3.5,
+   "lado": "under",
+   "cuota": 1.6,
+   "casa": "Kambi (Unibet)",
+   "p": 0.649,
+   "p_modelo": 0.856,
+   "p_casa": 0.573,
+   "ev": 0.038,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 4,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -456,6 +502,46 @@
    ],
    "over25_modelo": 0.57,
    "goles": 1
+  },
+  "2026-11-30-CAG-MIL": {
+   "fecha": "2026-11-30",
+   "local": "CAG",
+   "visitante": "MIL",
+   "marcador": "0-1",
+   "resultado": 2,
+   "modelo": [
+    0.238,
+    0.31,
+    0.452
+   ],
+   "mercado": [
+    0.2023,
+    0.2542,
+    0.5435
+   ],
+   "pinnacle": [
+    0.2031074986073758,
+    0.2537511006223383,
+    0.5431414007702859
+   ],
+   "over25_modelo": 0.409,
+   "goles": 1
+  },
+  "2026-11-30-LEC-ATA": {
+   "fecha": "2026-11-30",
+   "local": "LEC",
+   "visitante": "ATA",
+   "marcador": "1-2",
+   "resultado": 2,
+   "modelo": [
+    0.216,
+    0.259,
+    0.525
+   ],
+   "mercado": null,
+   "pinnacle": null,
+   "over25_modelo": 0.603,
+   "goles": 3
   }
  }
 }

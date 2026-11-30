@@ -2,12 +2,13 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-11-30T13:47Z",
+ "actualizado": "2026-11-30T22:33Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
   "12": "2026-11-22T00:00Z",
-  "13": "2026-11-27T00:00Z"
+  "13": "2026-11-27T00:00Z",
+  "14": "2026-12-04T00:00Z"
  },
  "partidos": [
   {
@@ -522,6 +523,406 @@
    "bajas": {
     "CAG": 2,
     "MIL": 9
+   }
+  },
+  {
+   "id": "2026-12-04-BOL-ROM",
+   "fecha": "2026-12-04",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2026-12-04T19:45Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "BOL",
+   "visitante": "ROM",
+   "estadio": "Stadio Renato Dall'Ara",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.211,
+    0.263,
+    0.526
+   ],
+   "goles": 2.97,
+   "over25": 0.56,
+   "ambos": 0.605,
+   "corners": 9.38,
+   "amarillas": 3.47,
+   "marcador": [
+    "1-1",
+    0.123
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "BOL": "prevista (últimos 10)",
+    "ROM": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "BOL": 6,
+    "ROM": 3
+   }
+  },
+  {
+   "id": "2026-12-05-MON-COM",
+   "fecha": "2026-12-05",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2026-12-05T14:00Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "MON",
+   "visitante": "COM",
+   "estadio": "U-Power Stadium",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.195,
+    0.261,
+    0.545
+   ],
+   "goles": 2.87,
+   "over25": 0.543,
+   "ambos": 0.577,
+   "corners": 9.53,
+   "amarillas": 3.06,
+   "marcador": [
+    "1-1",
+    0.12
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "MON": "prevista (últimos 10)",
+    "COM": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "MON": 3,
+    "COM": 5
+   }
+  },
+  {
+   "id": "2026-12-05-FRO-INT",
+   "fecha": "2026-12-05",
+   "hora_local": "18:00",
+   "hora_bogota": "12:00",
+   "utc": "2026-12-05T17:00Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "FRO",
+   "visitante": "INT",
+   "estadio": "Stadio Benito Stirpe",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.134,
+    0.181,
+    0.684
+   ],
+   "goles": 4.58,
+   "over25": 0.824,
+   "ambos": 0.766,
+   "corners": 10.17,
+   "amarillas": 3.32,
+   "marcador": [
+    "1-2",
+    0.082
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "FRO": "prevista (últimos 10)",
+    "INT": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "FRO": 2,
+    "INT": 4
+   }
+  },
+  {
+   "id": "2026-12-05-NAP-LEC",
+   "fecha": "2026-12-05",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2026-12-05T19:45Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "NAP",
+   "visitante": "LEC",
+   "estadio": "Stadio Diego Armando Maradona",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.591,
+    0.265,
+    0.144
+   ],
+   "goles": 2.38,
+   "over25": 0.421,
+   "ambos": 0.451,
+   "corners": 11.84,
+   "amarillas": 2.66,
+   "marcador": [
+    "1-0",
+    0.165
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "NAP": "prevista (últimos 10)",
+    "LEC": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "NAP": 7,
+    "LEC": 3
+   }
+  },
+  {
+   "id": "2026-12-06-GEN-TOR",
+   "fecha": "2026-12-06",
+   "hora_local": "12:30",
+   "hora_bogota": "06:30",
+   "utc": "2026-12-06T11:30Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "GEN",
+   "visitante": "TOR",
+   "estadio": "Stadio Comunale Luigi Ferraris",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.372,
+    0.316,
+    0.312
+   ],
+   "goles": 2.33,
+   "over25": 0.405,
+   "ambos": 0.508,
+   "corners": 8.07,
+   "amarillas": 2.54,
+   "marcador": [
+    "1-1",
+    0.155
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "GEN": "prevista (últimos 10)",
+    "TOR": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "GEN": 4,
+    "TOR": 4
+   }
+  },
+  {
+   "id": "2026-12-06-LAZ-ATA",
+   "fecha": "2026-12-06",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2026-12-06T14:00Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "LAZ",
+   "visitante": "ATA",
+   "estadio": "Stadio Olimpico",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.4,
+    0.298,
+    0.302
+   ],
+   "goles": 2.62,
+   "over25": 0.482,
+   "ambos": 0.562,
+   "corners": 10.21,
+   "amarillas": 3.37,
+   "marcador": [
+    "1-1",
+    0.137
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "LAZ": "prevista (últimos 10)",
+    "ATA": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "LAZ": 4,
+    "ATA": 4
+   }
+  },
+  {
+   "id": "2026-12-06-JUV-UDI",
+   "fecha": "2026-12-06",
+   "hora_local": "18:00",
+   "hora_bogota": "12:00",
+   "utc": "2026-12-06T17:00Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "JUV",
+   "visitante": "UDI",
+   "estadio": "Allianz Stadium",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.627,
+    0.242,
+    0.131
+   ],
+   "goles": 2.76,
+   "over25": 0.513,
+   "ambos": 0.516,
+   "corners": 11.3,
+   "amarillas": 2.87,
+   "marcador": [
+    "1-0",
+    0.132
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "JUV": "prevista (últimos 10)",
+    "UDI": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "JUV": 5,
+    "UDI": 4
+   }
+  },
+  {
+   "id": "2026-12-06-MIL-PAR",
+   "fecha": "2026-12-06",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2026-12-06T19:45Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "MIL",
+   "visitante": "PAR",
+   "estadio": "Stadio Giuseppe Meazza",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.587,
+    0.275,
+    0.138
+   ],
+   "goles": 2.37,
+   "over25": 0.419,
+   "ambos": 0.451,
+   "corners": 8.35,
+   "amarillas": 2.85,
+   "marcador": [
+    "1-0",
+    0.161
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "MIL": "prevista (últimos 10)",
+    "PAR": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "MIL": 9,
+    "PAR": 2
+   }
+  },
+  {
+   "id": "2026-12-07-VEN-SAS",
+   "fecha": "2026-12-07",
+   "hora_local": "18:30",
+   "hora_bogota": "12:30",
+   "utc": "2026-12-07T17:30Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "VEN",
+   "visitante": "SAS",
+   "estadio": "Stadio Pier Luigi Penzo",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.424,
+    0.276,
+    0.3
+   ],
+   "goles": 3.14,
+   "over25": 0.598,
+   "ambos": 0.656,
+   "corners": 9.04,
+   "amarillas": 2.97,
+   "marcador": [
+    "1-1",
+    0.122
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "VEN": "prevista (últimos 10)",
+    "SAS": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "VEN": 2,
+    "SAS": 2
+   }
+  },
+  {
+   "id": "2026-12-07-FIO-CAG",
+   "fecha": "2026-12-07",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2026-12-07T19:45Z",
+   "picks_salen": "2026-12-04T00:00Z",
+   "jornada": 14,
+   "local": "FIO",
+   "visitante": "CAG",
+   "estadio": "Stadio Artemio Franchi",
+   "derbi": null,
+   "arbitro": "",
+   "1x2": [
+    0.432,
+    0.307,
+    0.261
+   ],
+   "goles": 2.38,
+   "over25": 0.426,
+   "ambos": 0.511,
+   "corners": 9.11,
+   "amarillas": 3.91,
+   "marcador": [
+    "1-1",
+    0.139
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-11-30T22:30Z",
+   "alineacion": {
+    "FIO": "prevista (últimos 10)",
+    "CAG": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "FIO": 4,
+    "CAG": 2
    }
   }
  ]
