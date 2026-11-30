@@ -137,6 +137,75 @@
    "estado": "ganado",
    "real": 13,
    "u": 0.95
+  },
+  "2026-11-29-ROM-MON|equipo|MON|remates_puerta|3.5|over": {
+   "id": "2026-11-29-ROM-MON",
+   "fecha": "2026-11-29",
+   "local": "ROM",
+   "visitante": "MON",
+   "tipo": "equipo",
+   "jugador": "MON",
+   "equipo": "MON",
+   "stat": "remates_puerta",
+   "linea": 3.5,
+   "lado": "over",
+   "cuota": 2.35,
+   "casa": "Kambi (Unibet)",
+   "p": 0.497,
+   "p_modelo": 0.726,
+   "p_casa": 0.383,
+   "ev": 0.167,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 3,
+   "u": -1.0
+  },
+  "2026-11-29-ROM-MON|equipo|MON|remates|9.5|over": {
+   "id": "2026-11-29-ROM-MON",
+   "fecha": "2026-11-29",
+   "local": "ROM",
+   "visitante": "MON",
+   "tipo": "equipo",
+   "jugador": "MON",
+   "equipo": "MON",
+   "stat": "remates",
+   "linea": 9.5,
+   "lado": "over",
+   "cuota": 2.15,
+   "casa": "Kambi (Unibet)",
+   "p": 0.507,
+   "p_modelo": 0.692,
+   "p_casa": 0.417,
+   "ev": 0.089,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 15,
+   "u": 1.15
+  },
+  "2026-11-29-ROM-MON|equipo|ROM|remates|20.5|under": {
+   "id": "2026-11-29-ROM-MON",
+   "fecha": "2026-11-29",
+   "local": "ROM",
+   "visitante": "MON",
+   "tipo": "equipo",
+   "jugador": "ROM",
+   "equipo": "ROM",
+   "stat": "remates",
+   "linea": 20.5,
+   "lado": "under",
+   "cuota": 1.85,
+   "casa": "Kambi (Unibet)",
+   "p": 0.562,
+   "p_modelo": 0.62,
+   "p_casa": 0.485,
+   "ev": 0.039,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 19,
+   "u": 0.85
   }
  },
  "partidos": {
@@ -291,6 +360,102 @@
    ],
    "over25_modelo": 0.511,
    "goles": 3
+  },
+  "2026-11-29-COM-JUV": {
+   "fecha": "2026-11-29",
+   "local": "COM",
+   "visitante": "JUV",
+   "marcador": "3-0",
+   "resultado": 0,
+   "modelo": [
+    0.361,
+    0.321,
+    0.318
+   ],
+   "mercado": [
+    0.4932,
+    0.2682,
+    0.2386
+   ],
+   "pinnacle": [
+    0.49757427949545013,
+    0.27241496866231346,
+    0.23001075184223635
+   ],
+   "over25_modelo": 0.412,
+   "goles": 3
+  },
+  "2026-11-29-ROM-MON": {
+   "fecha": "2026-11-29",
+   "local": "ROM",
+   "visitante": "MON",
+   "marcador": "4-0",
+   "resultado": 0,
+   "modelo": [
+    0.696,
+    0.189,
+    0.116
+   ],
+   "mercado": [
+    0.7981,
+    0.1262,
+    0.0756
+   ],
+   "pinnacle": [
+    0.8079480851786733,
+    0.12093814105190205,
+    0.07111377376942465
+   ],
+   "over25_modelo": 0.72,
+   "goles": 4
+  },
+  "2026-11-29-SAS-NAP": {
+   "fecha": "2026-11-29",
+   "local": "SAS",
+   "visitante": "NAP",
+   "marcador": "0-0",
+   "resultado": 1,
+   "modelo": [
+    0.241,
+    0.299,
+    0.46
+   ],
+   "mercado": [
+    0.2159,
+    0.2319,
+    0.5522
+   ],
+   "pinnacle": [
+    0.21652833236125446,
+    0.23664587913320476,
+    0.5468257885055409
+   ],
+   "over25_modelo": 0.444,
+   "goles": 0
+  },
+  "2026-11-29-UDI-FIO": {
+   "fecha": "2026-11-29",
+   "local": "UDI",
+   "visitante": "FIO",
+   "marcador": "1-0",
+   "resultado": 0,
+   "modelo": [
+    0.304,
+    0.283,
+    0.413
+   ],
+   "mercado": [
+    0.2893,
+    0.2776,
+    0.4332
+   ],
+   "pinnacle": [
+    0.2780343237761289,
+    0.28289789795297077,
+    0.4390677782709004
+   ],
+   "over25_modelo": 0.57,
+   "goles": 1
   }
  }
 }
