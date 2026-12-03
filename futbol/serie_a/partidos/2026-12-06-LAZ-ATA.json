@@ -1,7 +1,7 @@
 {
  "id": "2026-12-06-LAZ-ATA",
- "fuente": "fotmob",
- "fuente_id": "5749776",
+ "fuente": "espn",
+ "fuente_id": "401875029",
  "match": {
   "liga": "serie_a",
   "temporada": "2026-27",
@@ -12,7 +12,7 @@
   "utc": "2026-12-06T14:00:00Z",
   "local": "LAZ",
   "visitante": "ATA",
-  "estadio": "Stadio Olimpico",
+  "estadio": "Olimpico",
   "neutral": false,
   "competicion": "liga"
  },

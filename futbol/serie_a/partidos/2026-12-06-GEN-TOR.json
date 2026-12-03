@@ -1,7 +1,7 @@
 {
  "id": "2026-12-06-GEN-TOR",
- "fuente": "fotmob",
- "fuente_id": "5749774",
+ "fuente": "espn",
+ "fuente_id": "401875017",
  "match": {
   "liga": "serie_a",
   "temporada": "2026-27",
@@ -12,7 +12,7 @@
   "utc": "2026-12-06T11:30:00Z",
   "local": "GEN",
   "visitante": "TOR",
-  "estadio": "Stadio Comunale Luigi Ferraris",
+  "estadio": "Stadio Luigi Ferraris",
   "neutral": false,
   "competicion": "liga"
  },

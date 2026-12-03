@@ -1,7 +1,7 @@
 {
  "id": "2026-12-06-MIL-PAR",
- "fuente": "fotmob",
- "fuente_id": "5749770",
+ "fuente": "espn",
+ "fuente_id": "401874995",
  "match": {
   "liga": "serie_a",
   "temporada": "2026-27",
@@ -12,7 +12,7 @@
   "utc": "2026-12-06T19:45:00Z",
   "local": "MIL",
   "visitante": "PAR",
-  "estadio": "Stadio Giuseppe Meazza",
+  "estadio": "San Siro",
   "neutral": false,
   "competicion": "liga"
  },

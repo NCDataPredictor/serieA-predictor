@@ -1,7 +1,7 @@
 {
  "id": "2026-12-04-BOL-ROM",
- "fuente": "fotmob",
- "fuente_id": "5749771",
+ "fuente": "espn",
+ "fuente_id": "401874984",
  "match": {
   "liga": "serie_a",
   "temporada": "2026-27",
@@ -12,7 +12,7 @@
   "utc": "2026-12-04T19:45:00Z",
   "local": "BOL",
   "visitante": "ROM",
-  "estadio": "Stadio Renato Dall'Ara",
+  "estadio": "Renato Dall'Ara",
   "neutral": false,
   "competicion": "liga"
  },
