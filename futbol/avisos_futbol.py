@@ -9,7 +9,8 @@ Compara el index.json de antes y el de ahora y manda:
   · "Jornada N lista": cuando aparece una jornada nueva (dice cuándo salen sus picks) o la jornada pasa a tener picks
     (la víspera del primer partido, 7 pm Bogotá: ver build_site_futbol.HORA_PICKS).
   · "Alineaciones confirmadas": por cada partido cuyos dos equipos pasan a alineación oficial.
-Solo a los suscritos con el tag de la liga (serie_a = 1). Sin el secreto ONESIGNAL_REST_API_KEY no envía nada.
+A todos los suscritos del sitio salvo quien desactivó esta liga (tag serie_a = 0): NBA, Serie A, Premier y
+Champions comparten el mismo OneSignal y cada liga manda en paralelo (30-nov). Sin el secreto ONESIGNAL_REST_API_KEY no envía nada.
 A mano: python -m futbol.avisos_futbol --test "texto"
 """
 import argparse
@@ -54,7 +55,8 @@ def enviar(tag, titulo, texto, url, ident, icono=None):
         return
     uid = hashlib.md5(ident.encode()).hexdigest()
     payload = {"app_id": app, "target_channel": "push",
-               "filters": [{"field": "tag", "key": tag, "relation": "=", "value": "1"}],
+               "filters": [{"field": "tag", "key": tag, "relation": "not_exists"}, {"operator": "OR"},
+                           {"field": "tag", "key": tag, "relation": "=", "value": "1"}],
                "headings": {"en": titulo, "es": titulo}, "contents": {"en": texto, "es": texto}, "web_url": url,
                "chrome_web_icon": icono or conf.get("site", "") + "icons/icon-192.png", "firefox_icon": icono or conf.get("site", "") + "icons/icon-192.png", "web_push_topic": ident[:60],
                "idempotency_key": f"{uid[:8]}-{uid[8:12]}-4{uid[13:16]}-a{uid[17:20]}-{uid[20:32]}"}
@@ -62,31 +64,34 @@ def enviar(tag, titulo, texto, url, ident, icono=None):
                                  headers={"Content-Type": "application/json", "Authorization": f"Key {key}"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
-            resp = r.read().decode()
-        print(f"Enviado: {titulo} → {resp[:200]}")
-        _entregas(app, key, titulo, resp)
+            resp = json.loads(r.read().decode() or "{}")
     except Exception as e:  # no debe tumbar la acción
-        print(f"::warning::No se pudo enviar «{titulo}»: {e} {e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''}")
+        print(f"No se pudo enviar «{titulo}»: {e} {e.read().decode(errors='replace')[:300] if hasattr(e, 'read') else ''}")
+        return
+    if not resp.get("id") or resp.get("errors"):
+        # p. ej. "All included players are not subscribed": nadie tiene el tag de la liga (hay que suscribirse en la web)
+        print(f"OneSignal no lo mandó a nadie: {titulo} → {json.dumps(resp, ensure_ascii=False)[:300]}")
+    else:
+        print(f"Enviado: {titulo} → {resp['id']}")
+    return resp.get("id")
 
 
-def _entregas(app, key, titulo, resp):
-    """Deja en el log a cuántos celulares llegó (OneSignal acepta el envío aunque nadie tenga el tag de la liga)."""
+def entrega(nid, espera=20):
+    """Cuántos dispositivos lo recibieron (OneSignal tarda unos segundos en contarlo)."""
+    conf = _cargar(CONF, {})
+    key = os.environ.get("ONESIGNAL_REST_API_KEY")
+    if not nid or not key:
+        return
+    time.sleep(espera)
+    req = urllib.request.Request(f"https://api.onesignal.com/notifications/{nid}?app_id={conf.get('onesignal_app_id')}",
+                                 headers={"Authorization": f"Key {key}"})
     try:
-        d = json.loads(resp)
-        if not d.get("id") or d.get("errors"):
-            print(f"::warning::«{titulo}» no tiene destinatarios: {d.get('errors')}. ¿Alguien activó los avisos de esta liga en la web?")
-            return
-        time.sleep(8)
-        req = urllib.request.Request(f"https://api.onesignal.com/notifications/{d['id']}?app_id={app}",
-                                     headers={"Authorization": f"Key {key}"})
         with urllib.request.urlopen(req, timeout=30) as r:
-            n = json.loads(r.read().decode())
-        ok, total = n.get("successful"), n.get("recipients") or ((n.get("successful") or 0) + (n.get("failed") or 0) + (n.get("errored") or 0))
-        print(f"  Entregas: {ok} de {total} (fallidas {n.get('failed')}, con error {n.get('errored')}, pendientes {n.get('remaining')})")
-        if not total:
-            print(f"::warning::«{titulo}» salió a 0 celulares: nadie tiene activados los avisos de esta liga.")
+            d = json.loads(r.read().decode())
+        print(f"Entrega: {d.get('successful')} recibidos, {d.get('failed')} fallidos, {d.get('errored')} con error, "
+              f"{d.get('remaining')} pendientes")
     except Exception as e:
-        print(f"  (no se pudo leer el recuento de entregas: {e})")
+        print(f"No se pudo leer la entrega: {e}")
 
 
 DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo")
@@ -172,7 +177,7 @@ def main():
     a = ap.parse_args()
     site = _cargar(CONF, {}).get("site", "https://ncdatapredictor.pages.dev/")
     if a.test is not None:
-        enviar("serie_a", "⚽ Serie A · NCData Predictor", a.test or "Prueba: así te llegará un aviso de la Serie A.", site + "serie-a/", "prueba-" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"), site + "serie-a/icons/icon-192.png")
+        entrega(enviar("serie_a", "⚽ Serie A · NCData Predictor", a.test or "Prueba: así te llegará un aviso de la Serie A.", site + "serie-a/", "prueba-" + datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"), site + "serie-a/icons/icon-192.png"))
         return
     if a.manana:
         ahora = datetime.now(timezone.utc)

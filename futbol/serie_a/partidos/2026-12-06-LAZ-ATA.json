@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-06-LAZ-ATA",
+ "fuente": "fotmob",
+ "fuente_id": "5749776",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-06",
+  "hora_local": "15:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-06T14:00:00Z",
+  "local": "LAZ",
+  "visitante": "ATA",
+  "estadio": "Stadio Olimpico",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "",
+  "arbitro_fotmob": {
+   "nombre": ""
+  },
+  "clima": {
+   "temperature": 12,
+   "windSpeed": 3,
+   "windDirectionCardinal": "NNW",
+   "iconCode": 32,
+   "relativeHumidity": 54,
+   "precipChance": 1,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 6,
+   "description": "Sunny",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-30T14:00:09Z",
+   "localizedKey": "weather_condition_sunny",
+   "defaultTitle": "Sunny"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LAZ": [
+   {
+    "jugador": "LAZ-970565",
+    "nombre": "Kenneth Taylor",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LAZ-478447",
+    "nombre": "Adam Marušić",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LAZ-957118",
+    "nombre": "Nuno Tavares",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LAZ-1186228",
+    "nombre": "Josip Šutalo",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   }
+  ],
+  "ATA": [
+   {
+    "jugador": "ATA-951743",
+    "nombre": "Giacomo Raspadori",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ATA-1013021",
+    "nombre": "Marco Carnesecchi",
+    "motivo": "lesion",
+    "regreso": "Late January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ATA-2189043",
+    "nombre": "Thomas Pompei",
+    "motivo": "lesion",
+    "regreso": "Back in training",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ATA-1014496",
+    "nombre": "Odilon Kossounou",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "ATA-939780",
+    "nombre": "Isak Hien",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

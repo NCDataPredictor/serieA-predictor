@@ -1,0 +1,117 @@
+{
+ "id": "2026-12-04-BOL-ROM",
+ "fuente": "fotmob",
+ "fuente_id": "5749771",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-04",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2026-12-04T19:45:00Z",
+  "local": "BOL",
+  "visitante": "ROM",
+  "estadio": "Stadio Renato Dall'Ara",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "",
+  "arbitro_fotmob": {
+   "nombre": ""
+  },
+  "clima": {
+   "temperature": 0,
+   "windSpeed": 2,
+   "windDirectionCardinal": "WSW",
+   "iconCode": 31,
+   "relativeHumidity": 79,
+   "precipChance": 5,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 7,
+   "description": "Clear",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-30T20:00:18Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BOL": [
+   {
+    "jugador": "BOL-25587",
+    "nombre": "Lorenzo De Silvestri",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOL-1813717",
+    "nombre": "Ukko Happonen",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOL-1014630",
+    "nombre": "Emil Holm",
+    "motivo": "lesion",
+    "regreso": "Late February 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOL-873956",
+    "nombre": "Juan Miranda",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "BOL-1283469",
+    "nombre": "Oussama El Azzouzi",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "BOL-1344246",
+    "nombre": "Jay Enem",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   }
+  ],
+  "ROM": [
+   {
+    "jugador": "ROM-660301",
+    "nombre": "Donyell Malen",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "ROM-1180321",
+    "nombre": "Devyne Rensch",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ROM-540307",
+    "nombre": "Lorenzo Pellegrini",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

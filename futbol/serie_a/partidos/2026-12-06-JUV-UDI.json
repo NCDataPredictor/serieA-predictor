@@ -1,0 +1,124 @@
+{
+ "id": "2026-12-06-JUV-UDI",
+ "fuente": "fotmob",
+ "fuente_id": "5749775",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-06",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2026-12-06T17:00:00Z",
+  "local": "JUV",
+  "visitante": "UDI",
+  "estadio": "Allianz Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "",
+  "arbitro_fotmob": {
+   "nombre": ""
+  },
+  "clima": {
+   "temperature": 4,
+   "windSpeed": 2,
+   "windDirectionCardinal": "WNW",
+   "iconCode": 31,
+   "relativeHumidity": 75,
+   "precipChance": 4,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 13,
+   "description": "Clear",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-30T17:00:06Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "JUV": [
+   {
+    "jugador": "JUV-823825",
+    "nombre": "Randal Kolo Muani",
+    "motivo": "sancion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "JUV-841672",
+    "nombre": "Nicolás González",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "JUV-760722",
+    "nombre": "Kamil Grabara",
+    "motivo": "lesion",
+    "regreso": "Out for season",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "JUV-624166",
+    "nombre": "Manuel Locatelli",
+    "motivo": "lesion",
+    "regreso": "Late March 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "JUV-980793",
+    "nombre": "Khéphren Thuram-Ulien",
+    "motivo": "lesion",
+    "regreso": "Mid January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "JUV-1412132",
+    "nombre": "Kenan Yıldız",
+    "motivo": "lesion",
+    "regreso": "Late December 2026",
+    "p_juega": 0.0
+   }
+  ],
+  "UDI": [
+   {
+    "jugador": "UDI-689987",
+    "nombre": "Jakub Piotrowski",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "UDI-724368",
+    "nombre": "Keinan Davis",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "UDI-1258292",
+    "nombre": "Nicolò Bertola",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "UDI-1532261",
+    "nombre": "Idrissa Gueye",
+    "motivo": "lesion",
+    "regreso": "Late December 2026",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

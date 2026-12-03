@@ -1,0 +1,131 @@
+{
+ "id": "2026-12-05-NAP-LEC",
+ "fuente": "fotmob",
+ "fuente_id": "5749778",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 14,
+  "fecha": "2026-12-05",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2026-12-05T19:45:00Z",
+  "local": "NAP",
+  "visitante": "LEC",
+  "estadio": "Stadio Diego Armando Maradona",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": "",
+  "arbitro_fotmob": {
+   "nombre": ""
+  },
+  "clima": {
+   "temperature": 7,
+   "windSpeed": 4,
+   "windDirectionCardinal": "NE",
+   "iconCode": 31,
+   "relativeHumidity": 67,
+   "precipChance": 2,
+   "precipitation": 0,
+   "snow": 0,
+   "cloudCover": 9,
+   "description": "Clear",
+   "apiUsed": "forecast",
+   "lastUpdated": "2026-11-30T20:00:18Z",
+   "localizedKey": "weather_condition_clear",
+   "defaultTitle": "Clear"
+  }
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NAP": [
+   {
+    "jugador": "NAP-169200",
+    "nombre": "Kevin De Bruyne",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-1320863",
+    "nombre": "Antonio Vergara",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-577912",
+    "nombre": "Alex Meret",
+    "motivo": "lesion",
+    "regreso": "Early January 2027",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-414906",
+    "nombre": "Giovanni Di Lorenzo",
+    "motivo": "lesion",
+    "regreso": "About 1-2 weeks",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-308517",
+    "nombre": "Stanislav Lobotka",
+    "motivo": "lesion",
+    "regreso": "Late December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-955376",
+    "nombre": "Benoît Badiashile",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-1355552",
+    "nombre": "Alisson Santos",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "NAP-823018",
+    "nombre": "Alessandro Buongiorno",
+    "motivo": "lesion",
+    "regreso": "Doubtful",
+    "p_juega": 0.5
+   }
+  ],
+  "LEC": [
+   {
+    "jugador": "LEC-1299869",
+    "nombre": "Mohamed Kaba",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LEC-1039403",
+    "nombre": "Santiago Pierotti",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LEC-1036182",
+    "nombre": "Ivan Ilić",
+    "motivo": "lesion",
+    "regreso": "Mid December 2026",
+    "p_juega": 0.0
+   }
+  ]
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

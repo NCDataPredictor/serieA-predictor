@@ -5,11 +5,14 @@
 #   3. Re-simula solo los partidos que no han empezado y publica (Cloudflare redepliega; la acción de avisos avisa).
 #      Los picks de una jornada se publican desde las 7 pm (Bogotá) de la víspera de su primer partido: la corrida
 #      de las 00:15 UTC (7:15 pm Bogotá) es la que los saca; las siguientes los actualizan durante la jornada.
+#   4. Cada 10 minutos futbol/ventana.py mira si un partido empieza en ≤75 min sin alineación oficial (o si ya tocan
+#      los picks de una jornada); si no, la corrida termina en segundos. Así el aviso de alineaciones sí llega a tiempo.
 # Deja en futbol/serie_a/nube/estado.json qué pasos funcionaron en la última corrida.
 name: Jornada Serie A (nube)
 on:
   schedule:
-    - cron: "15 */3 * * *"        # cada 3 horas
+    - cron: "15 */3 * * *"        # cada 3 horas: corrida completa
+    - cron: "*/10 * * * *"        # cada 10 min: solo corre si hay alineaciones por salir o picks por publicar
   workflow_dispatch:
   push:
     branches: [main]
@@ -30,37 +33,67 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: ¿Hay que correr ahora?
+        id: gate
+        run: |
+          if [ "${{ github.event.schedule }}" = "*/10 * * * *" ]; then python -m futbol.ventana; else echo "go=true" >> "$GITHUB_OUTPUT"; fi
       - run: pip install numpy
+        if: steps.gate.outputs.go == 'true'
       - name: Caché de lo crudo de FotMob
+        if: steps.gate.outputs.go == 'true'
         uses: actions/cache@v4
         with:
           path: futbol/serie_a/raw
           key: fotmob-raw-${{ github.run_id }}
           restore-keys: fotmob-raw-
       - name: FotMob histórico
+        if: steps.gate.outputs.go == 'true'
         id: hist
         continue-on-error: true
         run: python -m futbol.datos.fotmob historico
       - name: FotMob próxima jornada
+        if: steps.gate.outputs.go == 'true'
         id: prox
         continue-on-error: true
         run: python -m futbol.datos.fotmob proximos
       - name: Cuotas de Kambi
+        if: steps.gate.outputs.go == 'true'
         id: kambi
         continue-on-error: true
         run: python -m futbol.datos.kambi
       - name: Consenso de casas (The Odds API)
+        # no en las corridas de 10 min: el plan gratis de The Odds API no alcanza para consultar tan seguido
+        if: steps.gate.outputs.go == 'true' && github.event.schedule != '*/10 * * * *'
         id: consenso
         continue-on-error: true
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python -m futbol.datos.oddsapi
+      - name: Resultados de los partidos terminados (ESPN, respaldo de FotMob)
+        id: espn
+        continue-on-error: true
+        run: python -m futbol.datos.espn serie_a
+      - name: Tabla de posiciones (contexto de cada partido)
+        id: tabla
+        continue-on-error: true
+        run: python -m futbol.tabla serie_a
+      - name: Liquidar picks de los partidos ya jugados
+        # el recuento nocturno sale con horas de retraso (GitHub atrasa los cron): así la sección Rendimiento
+        # se actualiza en la primera corrida después de cada partido
+        if: steps.gate.outputs.go == 'true'
+        id: recuento
+        continue-on-error: true
+        run: |
+          python -m futbol.recuento serie_a
+          # si no se liquidó nada nuevo, no se toca recuento.json (solo cambiaría la hora y forzaría un commit)
+          if git diff --quiet -- futbol/serie_a/recuento; then git checkout -- docs/serie-a/data/recuento.json; fi
       - name: Simular partidos por empezar
+        if: steps.gate.outputs.go == 'true'
         id: sim
         continue-on-error: true
         run: python -m futbol.build_site_futbol serie_a --solo-futuros
       - name: Estado, publicar y avisar
-        if: always()
+        if: always() && steps.gate.outputs.go == 'true'
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
         run: |
