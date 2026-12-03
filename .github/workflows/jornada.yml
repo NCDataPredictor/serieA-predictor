@@ -69,6 +69,10 @@ jobs:
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python -m futbol.datos.oddsapi
+      - name: Resultados de los partidos terminados (ESPN, respaldo de FotMob)
+        id: espn
+        continue-on-error: true
+        run: python -m futbol.datos.espn serie_a
       - name: Tabla de posiciones (contexto de cada partido)
         id: tabla
         continue-on-error: true
