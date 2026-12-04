@@ -1,0 +1,12 @@
+name: Sonda redirección (temporal)
+on:
+  push:
+    branches: [claude/sonda-redir-cpxa74]
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://seriea-predictor.pages.dev/ https://seriea-predictor.pages.dev/serie-a/; do echo "== $u"; curl -s "$u?t=$(date +%s)" | grep -c "sitio-viejo.js"; done
+          curl -s "https://seriea-predictor.pages.dev/sitio-viejo.js" | head -3
+          curl -s "https://ncdatapredictor.pages.dev/version.json?t=$(date +%s)"
