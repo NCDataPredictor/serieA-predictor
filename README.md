@@ -1,10 +1,15 @@
 # NCDataPredictor · portada y modelos de fútbol (empezando por Serie A)
 
-Web estática en `docs/` (Cloudflare Pages, carpeta de salida `docs`, sin paso de build):
+Web estática en `docs/`, publicada en https://ncdatapredictor.pages.dev (Cloudflare Pages, proyecto `ncdatapredictor`,
+carpeta de salida `docs`, build `bash scripts/pages_build.sh`, que trae /nba, /champions y /premier de sus repos y
+escribe `docs/version.json`). Cada repo comprueba con `scripts/verificar_publicacion.sh` (acción "Actualizar NCData
+Predictor") que su cambio salió y, si no, vuelve a pedir el build. Las direcciones viejas (`seriea-predictor.pages.dev`,
+`nba-predictor-9hf.pages.dev`) ya no se construyen y redirigen al sitio nuevo con lo guardado en el navegador
+(`docs/sitio-viejo.js`).
 
 | Ruta | Qué es |
 |---|---|
-| `docs/index.html` | **Portada**: una tarjeta por modelo. NBA enlaza a su web actual (https://nba-predictor-9hf.pages.dev/). Para añadir un modelo: una entrada en `MODELOS` del script. |
+| `docs/index.html` | **Portada**: una tarjeta por modelo. Cada liga vive en su carpeta (`/nba/`, `/serie-a/`, `/champions/`, `/premier/`). Para añadir un modelo: una entrada en `MODELOS` del script. |
 | `docs/serie-a/` | **Serie A Predictor**: jornada, panel de cada partido (Resumen, Contexto, Distribución, Jugadores, Bajas). Lee `data/index.json` y `data/<id>.json`. |
 | `/premier/` | **Premier League Predictor**: vive en [NCDataPredictor/premier-league-predictor](https://github.com/NCDataPredictor/premier-league-predictor); `scripts/pages_build.sh` la copia en `docs/premier/` en cada build (igual que `/nba/` y `/champions/`). |
 
