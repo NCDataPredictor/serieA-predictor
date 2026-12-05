@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-05T11:57Z",
+ "actualizado": "2026-12-05T20:30Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -699,23 +699,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.377,
-    0.315,
-    0.308
+    0.379,
+    0.312,
+    0.309
    ],
-   "goles": 2.33,
-   "over25": 0.409,
-   "ambos": 0.505,
-   "corners": 8.07,
-   "amarillas": 2.52,
+   "goles": 2.32,
+   "over25": 0.407,
+   "ambos": 0.497,
+   "corners": 8.05,
+   "amarillas": 2.53,
    "marcador": [
     "1-1",
-    0.145
+    0.142
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "GEN": "prevista (últimos 10)",
     "TOR": "prevista (últimos 10)"
@@ -739,23 +739,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.4,
-    0.301,
-    0.299
+    0.399,
+    0.3,
+    0.301
    ],
-   "goles": 2.64,
-   "over25": 0.489,
-   "ambos": 0.57,
-   "corners": 10.16,
+   "goles": 2.63,
+   "over25": 0.487,
+   "ambos": 0.569,
+   "corners": 10.19,
    "amarillas": 3.34,
    "marcador": [
     "1-1",
-    0.141
+    0.139
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "LAZ": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -779,23 +779,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.626,
-    0.236,
-    0.137
+    0.639,
+    0.231,
+    0.131
    ],
-   "goles": 2.74,
-   "over25": 0.514,
-   "ambos": 0.517,
-   "corners": 11.3,
-   "amarillas": 2.87,
+   "goles": 2.76,
+   "over25": 0.518,
+   "ambos": 0.507,
+   "corners": 11.28,
+   "amarillas": 2.88,
    "marcador": [
     "1-0",
-    0.131
+    0.135
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "JUV": "prevista (últimos 10)",
     "UDI": "prevista (últimos 10)"
@@ -820,14 +820,14 @@
    "arbitro": "",
    "1x2": [
     0.57,
-    0.275,
-    0.155
+    0.276,
+    0.154
    ],
-   "goles": 2.31,
-   "over25": 0.403,
-   "ambos": 0.443,
-   "corners": 8.33,
-   "amarillas": 2.87,
+   "goles": 2.28,
+   "over25": 0.402,
+   "ambos": 0.432,
+   "corners": 8.34,
+   "amarillas": 2.89,
    "marcador": [
     "1-0",
     0.167
@@ -835,7 +835,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "MIL": "prevista (últimos 10)",
     "PAR": "prevista (últimos 10)"
@@ -859,23 +859,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.43,
-    0.275,
-    0.295
+    0.428,
+    0.271,
+    0.301
    ],
    "goles": 3.14,
-   "over25": 0.6,
-   "ambos": 0.659,
+   "over25": 0.598,
+   "ambos": 0.654,
    "corners": 9.03,
-   "amarillas": 2.97,
+   "amarillas": 2.96,
    "marcador": [
     "1-1",
-    0.122
+    0.119
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "VEN": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -899,23 +899,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.431,
-    0.303,
-    0.266
+    0.432,
+    0.306,
+    0.262
    ],
-   "goles": 2.42,
-   "over25": 0.433,
-   "ambos": 0.518,
-   "corners": 9.13,
-   "amarillas": 3.79,
+   "goles": 2.4,
+   "over25": 0.431,
+   "ambos": 0.512,
+   "corners": 9.1,
+   "amarillas": 3.82,
    "marcador": [
     "1-1",
-    0.141
+    0.14
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-05T11:54Z",
+   "cuotas_capturadas": "2026-12-05T20:27Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "CAG": "prevista (últimos 10)"
