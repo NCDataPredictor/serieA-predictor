@@ -359,6 +359,30 @@
    "estado": "perdido",
    "real": 24,
    "u": -1.0
+  },
+  "2026-12-06-JUV-UDI|equipo|UDI|remates|10.5|over": {
+   "id": "2026-12-06-JUV-UDI",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "JUV",
+   "visitante": "UDI",
+   "tipo": "equipo",
+   "jugador": "UDI",
+   "equipo": "UDI",
+   "stat": "remates",
+   "linea": 10.5,
+   "lado": "over",
+   "cuota": 2.18,
+   "casa": "Kambi (Unibet)",
+   "p": 0.502,
+   "p_modelo": 0.643,
+   "p_casa": 0.412,
+   "ev": 0.094,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 4,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -822,6 +846,32 @@
    "mercado": null,
    "pinnacle": null,
    "over25_modelo": 0.482,
+   "goles": 4
+  },
+  "2026-12-06-JUV-UDI": {
+   "id": "2026-12-06-JUV-UDI",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "JUV",
+   "visitante": "UDI",
+   "marcador": "4-0",
+   "resultado": 0,
+   "modelo": [
+    0.636,
+    0.231,
+    0.133
+   ],
+   "mercado": [
+    0.6368,
+    0.2292,
+    0.134
+   ],
+   "pinnacle": [
+    0.6338553693787792,
+    0.23200926199749577,
+    0.13413536862372505
+   ],
+   "over25_modelo": 0.529,
    "goles": 4
   }
  }
