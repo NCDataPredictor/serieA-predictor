@@ -779,6 +779,50 @@
    ],
    "over25_modelo": 0.432,
    "goles": 1
+  },
+  "2026-12-06-GEN-TOR": {
+   "id": "2026-12-06-GEN-TOR",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "GEN",
+   "visitante": "TOR",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.378,
+    0.316,
+    0.306
+   ],
+   "mercado": [
+    0.4187,
+    0.3041,
+    0.2771
+   ],
+   "pinnacle": [
+    0.41686900003735383,
+    0.3133241193829143,
+    0.2698068805797318
+   ],
+   "over25_modelo": 0.41,
+   "goles": 4
+  },
+  "2026-12-06-LAZ-ATA": {
+   "id": "2026-12-06-LAZ-ATA",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "LAZ",
+   "visitante": "ATA",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.399,
+    0.301,
+    0.301
+   ],
+   "mercado": null,
+   "pinnacle": null,
+   "over25_modelo": 0.482,
+   "goles": 4
   }
  }
 }

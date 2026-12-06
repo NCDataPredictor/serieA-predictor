@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-06T11:51Z",
+ "actualizado": "2026-12-06T16:29Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -779,26 +779,26 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.626,
-    0.239,
-    0.135
+    0.636,
+    0.231,
+    0.133
    ],
-   "goles": 2.77,
-   "over25": 0.517,
-   "ambos": 0.517,
-   "corners": 11.29,
-   "amarillas": 2.86,
+   "goles": 2.81,
+   "over25": 0.529,
+   "ambos": 0.522,
+   "corners": 11.42,
+   "amarillas": 2.88,
    "marcador": [
     "1-0",
-    0.13
+    0.131
    ],
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-06T11:50Z",
+   "cuotas_capturadas": "2026-12-06T16:28Z",
    "alineacion": {
-    "JUV": "prevista (últimos 10)",
-    "UDI": "prevista (últimos 10)"
+    "JUV": "oficial",
+    "UDI": "oficial"
    },
    "bajas": {
     "JUV": 5,
@@ -832,10 +832,10 @@
     "1-0",
     0.168
    ],
-   "n_picks": 3,
+   "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T11:50Z",
+   "cuotas_capturadas": "2026-12-06T16:28Z",
    "alineacion": {
     "MIL": "prevista (últimos 10)",
     "PAR": "prevista (últimos 10)"
@@ -859,15 +859,15 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.426,
-    0.277,
-    0.297
+    0.429,
+    0.273,
+    0.299
    ],
-   "goles": 3.14,
-   "over25": 0.598,
-   "ambos": 0.655,
-   "corners": 9.05,
-   "amarillas": 2.96,
+   "goles": 3.11,
+   "over25": 0.595,
+   "ambos": 0.652,
+   "corners": 9.04,
+   "amarillas": 2.98,
    "marcador": [
     "1-1",
     0.122
@@ -875,7 +875,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T11:50Z",
+   "cuotas_capturadas": "2026-12-06T16:28Z",
    "alineacion": {
     "VEN": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -899,15 +899,15 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.434,
-    0.309,
-    0.257
+    0.431,
+    0.307,
+    0.262
    ],
-   "goles": 2.39,
-   "over25": 0.427,
-   "ambos": 0.513,
-   "corners": 9.09,
-   "amarillas": 3.82,
+   "goles": 2.4,
+   "over25": 0.428,
+   "ambos": 0.514,
+   "corners": 9.11,
+   "amarillas": 3.8,
    "marcador": [
     "1-1",
     0.142
@@ -915,7 +915,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T11:50Z",
+   "cuotas_capturadas": "2026-12-06T16:28Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "CAG": "prevista (últimos 10)"
