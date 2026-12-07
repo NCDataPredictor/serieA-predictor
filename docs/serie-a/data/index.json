@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-07T02:33Z",
+ "actualizado": "2026-12-07T13:18Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -875,7 +875,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-07T02:32Z",
+   "cuotas_capturadas": "2026-12-07T13:17Z",
    "alineacion": {
     "VEN": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -915,7 +915,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-07T02:32Z",
+   "cuotas_capturadas": "2026-12-07T13:17Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "CAG": "prevista (últimos 10)"
