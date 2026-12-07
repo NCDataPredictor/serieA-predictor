@@ -383,6 +383,30 @@
    "estado": "perdido",
    "real": 4,
    "u": -1.0
+  },
+  "2026-12-06-MIL-PAR|equipo|PAR|remates_puerta|2.5|over": {
+   "id": "2026-12-06-MIL-PAR",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "MIL",
+   "visitante": "PAR",
+   "tipo": "equipo",
+   "jugador": "PAR",
+   "equipo": "PAR",
+   "stat": "remates_puerta",
+   "linea": 2.5,
+   "lado": "over",
+   "cuota": 1.91,
+   "casa": "Kambi (Unibet)",
+   "p": 0.543,
+   "p_modelo": 0.607,
+   "p_casa": 0.471,
+   "ev": 0.037,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 0,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -873,6 +897,32 @@
    ],
    "over25_modelo": 0.529,
    "goles": 4
+  },
+  "2026-12-06-MIL-PAR": {
+   "id": "2026-12-06-MIL-PAR",
+   "jornada": 14,
+   "fecha": "2026-12-06",
+   "local": "MIL",
+   "visitante": "PAR",
+   "marcador": "1-0",
+   "resultado": 0,
+   "modelo": [
+    0.571,
+    0.279,
+    0.151
+   ],
+   "mercado": [
+    0.7596,
+    0.1558,
+    0.0846
+   ],
+   "pinnacle": [
+    0.7624129949642855,
+    0.15566953434158243,
+    0.0819174706941322
+   ],
+   "over25_modelo": 0.401,
+   "goles": 1
   }
  }
 }
