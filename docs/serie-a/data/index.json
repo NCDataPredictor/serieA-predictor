@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-06T20:29Z",
+ "actualizado": "2026-12-07T02:33Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -859,23 +859,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.434,
+    0.428,
     0.272,
-    0.294
+    0.3
    ],
-   "goles": 3.11,
-   "over25": 0.594,
-   "ambos": 0.652,
-   "corners": 9.02,
+   "goles": 3.1,
+   "over25": 0.591,
+   "ambos": 0.647,
+   "corners": 9.03,
    "amarillas": 2.97,
    "marcador": [
     "1-1",
-    0.121
+    0.118
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T20:28Z",
+   "cuotas_capturadas": "2026-12-07T02:32Z",
    "alineacion": {
     "VEN": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -899,23 +899,23 @@
    "derbi": null,
    "arbitro": "",
    "1x2": [
-    0.435,
-    0.308,
-    0.257
+    0.43,
+    0.31,
+    0.26
    ],
-   "goles": 2.39,
-   "over25": 0.426,
-   "ambos": 0.511,
-   "corners": 9.11,
+   "goles": 2.41,
+   "over25": 0.434,
+   "ambos": 0.519,
+   "corners": 9.12,
    "amarillas": 3.82,
    "marcador": [
     "1-1",
-    0.144
+    0.145
    ],
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-06T20:28Z",
+   "cuotas_capturadas": "2026-12-07T02:32Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "CAG": "prevista (últimos 10)"
