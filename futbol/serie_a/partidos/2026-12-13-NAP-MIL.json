@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-13-NAP-MIL",
+ "fuente": "espn",
+ "fuente_id": "401875028",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-13",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2026-12-13T19:45:00Z",
+  "local": "NAP",
+  "visitante": "MIL",
+  "estadio": "Stadio Diego Armando Maradona",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "NAP": [],
+  "MIL": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

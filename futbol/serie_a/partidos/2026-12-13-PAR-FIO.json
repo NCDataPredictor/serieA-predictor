@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-13-PAR-FIO",
+ "fuente": "espn",
+ "fuente_id": "401874761",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-13",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2026-12-13T17:00:00Z",
+  "local": "PAR",
+  "visitante": "FIO",
+  "estadio": "Ennio Tardini",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "PAR": [],
+  "FIO": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

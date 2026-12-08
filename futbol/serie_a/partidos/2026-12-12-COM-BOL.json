@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-12-COM-BOL",
+ "fuente": "espn",
+ "fuente_id": "401874821",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2026-12-12T19:45:00Z",
+  "local": "COM",
+  "visitante": "BOL",
+  "estadio": "Giuseppe Sinigaglia",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "COM": [],
+  "BOL": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

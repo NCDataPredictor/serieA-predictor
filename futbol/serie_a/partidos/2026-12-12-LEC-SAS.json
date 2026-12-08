@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-12-LEC-SAS",
+ "fuente": "espn",
+ "fuente_id": "401874982",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-12",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2026-12-12T17:00:00Z",
+  "local": "LEC",
+  "visitante": "SAS",
+  "estadio": "Via Del Mare",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "LEC": [],
+  "SAS": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

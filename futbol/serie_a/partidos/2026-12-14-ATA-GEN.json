@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-14-ATA-GEN",
+ "fuente": "espn",
+ "fuente_id": "401875032",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 15,
+  "fecha": "2026-12-14",
+  "hora_local": "18:30",
+  "hora_bogota": "12:30",
+  "utc": "2026-12-14T17:30:00Z",
+  "local": "ATA",
+  "visitante": "GEN",
+  "estadio": "New Balance Arena",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "ATA": [],
+  "GEN": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
