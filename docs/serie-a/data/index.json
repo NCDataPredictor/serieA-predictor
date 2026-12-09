@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-09T05:45Z",
+ "actualizado": "2026-12-09T20:56Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -956,7 +956,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "UDI": "prevista (últimos 10)",
     "FRO": "prevista (últimos 10)"
@@ -996,7 +996,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "VEN": "prevista (últimos 10)"
@@ -1036,7 +1036,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "LEC": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -1076,7 +1076,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "BOL": "prevista (últimos 10)"
@@ -1116,7 +1116,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "LAZ": "prevista (últimos 10)",
     "ROM": "prevista (últimos 10)"
@@ -1156,7 +1156,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "INT": "prevista (últimos 10)",
     "TOR": "prevista (últimos 10)"
@@ -1196,7 +1196,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "PAR": "prevista (últimos 10)",
     "FIO": "prevista (últimos 10)"
@@ -1236,7 +1236,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "NAP": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
@@ -1276,7 +1276,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "ATA": "prevista (últimos 10)",
     "GEN": "prevista (últimos 10)"
@@ -1316,7 +1316,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-09T05:41Z",
+   "cuotas_capturadas": "2026-12-09T20:52Z",
    "alineacion": {
     "JUV": "prevista (últimos 10)",
     "MON": "prevista (últimos 10)"
