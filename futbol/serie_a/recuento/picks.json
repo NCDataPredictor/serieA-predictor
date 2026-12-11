@@ -407,6 +407,54 @@
    "estado": "perdido",
    "real": 0,
    "u": -1.0
+  },
+  "2026-12-11-UDI-FRO|equipo|FRO|tarjetas|1.5|under": {
+   "id": "2026-12-11-UDI-FRO",
+   "jornada": 15,
+   "fecha": "2026-12-11",
+   "local": "UDI",
+   "visitante": "FRO",
+   "tipo": "equipo",
+   "jugador": "FRO",
+   "equipo": "FRO",
+   "stat": "tarjetas",
+   "linea": 1.5,
+   "lado": "under",
+   "cuota": 2.12,
+   "casa": "Kambi (Unibet)",
+   "p": 0.509,
+   "p_modelo": 0.689,
+   "p_casa": 0.432,
+   "ev": 0.078,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 5,
+   "u": -1.0
+  },
+  "2026-12-11-UDI-FRO|equipo|partido|tarjetas|3.5|under": {
+   "id": "2026-12-11-UDI-FRO",
+   "jornada": 15,
+   "fecha": "2026-12-11",
+   "local": "UDI",
+   "visitante": "FRO",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 3.5,
+   "lado": "under",
+   "cuota": 1.93,
+   "casa": "Kambi (Unibet)",
+   "p": 0.541,
+   "p_modelo": 0.702,
+   "p_casa": 0.465,
+   "ev": 0.044,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 7,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -975,6 +1023,32 @@
    ],
    "over25_modelo": 0.591,
    "goles": 3
+  },
+  "2026-12-11-UDI-FRO": {
+   "id": "2026-12-11-UDI-FRO",
+   "jornada": 15,
+   "fecha": "2026-12-11",
+   "local": "UDI",
+   "visitante": "FRO",
+   "marcador": "2-3",
+   "resultado": 2,
+   "modelo": [
+    0.27,
+    0.244,
+    0.486
+   ],
+   "mercado": [
+    0.3107,
+    0.2571,
+    0.4322
+   ],
+   "pinnacle": [
+    0.311754031365722,
+    0.2592393148522447,
+    0.4290066537820334
+   ],
+   "over25_modelo": 0.74,
+   "goles": 5
   }
  }
 }
