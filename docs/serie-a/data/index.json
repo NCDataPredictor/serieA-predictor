@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-12T14:48Z",
+ "actualizado": "2026-12-12T15:02Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1020,18 +1020,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.356,
-    0.298,
-    0.346
+    0.348,
+    0.295,
+    0.357
    ],
-   "goles": 2.71,
+   "goles": 2.72,
    "over25": 0.504,
    "ambos": 0.586,
-   "corners": 10.08,
-   "amarillas": 2.89,
+   "corners": 10.13,
+   "amarillas": 2.88,
    "marcador": [
     "1-1",
-    0.138
+    0.137
    ],
    "n_picks": 0,
    "ejemplo": false,
@@ -1060,17 +1060,17 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.478,
-    0.302,
-    0.22
+    0.484,
+    0.298,
+    0.218
    ],
    "goles": 2.36,
    "over25": 0.419,
-   "ambos": 0.495,
-   "corners": 9.53,
-   "amarillas": 4.46,
+   "ambos": 0.488,
+   "corners": 9.56,
+   "amarillas": 4.43,
    "marcador": [
-    "1-1",
+    "1-0",
     0.14
    ],
    "n_picks": 1,
@@ -1100,18 +1100,18 @@
    "derbi": "Derby della Capitale",
    "arbitro": null,
    "1x2": [
-    0.301,
-    0.313,
-    0.386
+    0.303,
+    0.307,
+    0.391
    ],
    "goles": 2.52,
-   "over25": 0.454,
-   "ambos": 0.545,
-   "corners": 9.49,
-   "amarillas": 3.45,
+   "over25": 0.457,
+   "ambos": 0.542,
+   "corners": 9.5,
+   "amarillas": 3.46,
    "marcador": [
     "1-1",
-    0.147
+    0.14
    ],
    "n_picks": 3,
    "ejemplo": false,
@@ -1140,18 +1140,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.73,
-    0.169,
-    0.101
+    0.731,
+    0.17,
+    0.099
    ],
-   "goles": 3.99,
-   "over25": 0.751,
-   "ambos": 0.67,
-   "corners": 9.7,
-   "amarillas": 2.17,
+   "goles": 4.02,
+   "over25": 0.756,
+   "ambos": 0.673,
+   "corners": 9.67,
+   "amarillas": 2.18,
    "marcador": [
     "2-1",
-    0.096
+    0.1
    ],
    "n_picks": 0,
    "ejemplo": false,
@@ -1180,20 +1180,20 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.218,
-    0.33,
-    0.452
+    0.222,
+    0.321,
+    0.457
    ],
-   "goles": 2.05,
-   "over25": 0.336,
-   "ambos": 0.43,
-   "corners": 9.92,
-   "amarillas": 3.25,
+   "goles": 2.03,
+   "over25": 0.327,
+   "ambos": 0.413,
+   "corners": 9.91,
+   "amarillas": 3.27,
    "marcador": [
     "0-1",
-    0.164
+    0.171
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
    "cuotas_capturadas": "2026-12-12T14:46Z",
@@ -1220,18 +1220,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.39,
-    0.312,
-    0.298
+    0.389,
+    0.31,
+    0.301
    ],
-   "goles": 2.41,
-   "over25": 0.429,
-   "ambos": 0.519,
-   "corners": 8.78,
-   "amarillas": 2.25,
+   "goles": 2.42,
+   "over25": 0.432,
+   "ambos": 0.522,
+   "corners": 8.74,
+   "amarillas": 2.24,
    "marcador": [
     "1-1",
-    0.145
+    0.143
    ],
    "n_picks": 1,
    "ejemplo": false,
@@ -1260,18 +1260,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.465,
-    0.299,
-    0.236
+    0.467,
+    0.294,
+    0.239
    ],
-   "goles": 2.46,
-   "over25": 0.448,
-   "ambos": 0.522,
-   "corners": 10.54,
+   "goles": 2.45,
+   "over25": 0.446,
+   "ambos": 0.518,
+   "corners": 10.57,
    "amarillas": 3.15,
    "marcador": [
     "1-1",
-    0.14
+    0.137
    ],
    "n_picks": 0,
    "ejemplo": false,
@@ -1300,18 +1300,18 @@
    "derbi": null,
    "arbitro": null,
    "1x2": [
-    0.653,
-    0.217,
-    0.13
+    0.65,
+    0.223,
+    0.128
    ],
-   "goles": 3.1,
-   "over25": 0.592,
-   "ambos": 0.569,
-   "corners": 10.56,
-   "amarillas": 2.57,
+   "goles": 3.11,
+   "over25": 0.593,
+   "ambos": 0.574,
+   "corners": 10.51,
+   "amarillas": 2.55,
    "marcador": [
     "2-1",
-    0.109
+    0.112
    ],
    "n_picks": 0,
    "ejemplo": false,

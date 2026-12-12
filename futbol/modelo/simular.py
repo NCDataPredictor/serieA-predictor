@@ -74,7 +74,7 @@ class Equipo:
         self.salida = [x["salida"] for x in self.jug]
         self.p_tit = np.array([x["p_titular"] for x in self.jug])
         self.es_por = np.array([x["grupo"] == "POR" for x in self.jug])
-        # el esperado de pases del equipo es de pases TOTALES; los de jugador se miden como ACERTADOS (FotMob)
+        # pases del equipo y del jugador son TOTALES (intentados); prec_pase queda para referencia
         self.prec_pase = float(prep.get("precision_pase", 0.84))
 
 
@@ -229,7 +229,8 @@ def simular(pid, A, B, N=None, local_es_A=True):
             den = w.sum(1, keepdims=True)
             den[den == 0] = 1
             pa = rng.poisson(lam("pases")[:, None] * w / den)
-            jug[t]["pases"] += rng.binomial(pa, e.prec_pase)
+            # pases TOTALES (intentados) por jugador: así liquida Betano (Opta) sus props de pases (12-dic-2026)
+            jug[t]["pases"] += pa
             team[t]["pases"] += pa.sum(1)
             tramos[t]["pases"][:, k] += np.minimum(pa.sum(1), 32000).astype(np.int16)
             # ---- faltas cometidas por jugador (y recibidas por los del rival)
