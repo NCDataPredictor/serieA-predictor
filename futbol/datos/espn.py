@@ -33,9 +33,14 @@ from futbol.modelo.contexto import nombre_derbi  # noqa: E402
 LIGAS = {"premier": ("eng.1", "premier", "liga"), "serie_a": ("ita.1", "serie-a", "liga"),
          "champions": ("uefa.champions", "champions", "Champions League")}
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
+# API "core" de ESPN: estadísticas detalladas por jugador y partido (datos de Stats Perform/Opta). La usamos solo para
+# los pases TOTALES (intentados), que es como Betano liquida sus props de pases; el resumen no trae pases por jugador.
+CORE = "https://sports.core.api.espn.com/v2/sports/soccer/leagues"
+PAUSA_CORE = 0.25
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0.0.0 Safari/537.36")
 PAUSA = 1.0
+MAX_RELLENO = 12   # partidos viejos de ESPN a los que se les añaden pases totales por corrida
 TERMINADO = {"STATUS_FULL_TIME", "STATUS_FINAL", "STATUS_FINAL_AET", "STATUS_FINAL_PEN", "STATUS_END_OF_EXTRATIME"}
 
 STAT_EQ = {"wonCorners": "corners", "offsides": "offsides", "yellowCards": "amarillas", "redCards": "rojas",
@@ -80,6 +85,51 @@ def _min(ev):
 def _temporada(fecha):
     a = fecha.year if fecha.month >= 7 else fecha.year - 1
     return f"{a}-{str(a + 1)[-2:]}"
+
+
+def pases_core(slug, ev_id):
+    """{id de atleta ESPN: (pases totales, pases acertados)} de un partido, o {} si la API core no responde."""
+    out = {}
+    base = f"{CORE}/{slug}/events/{ev_id}/competitions/{ev_id}/competitors"
+    try:
+        comps = _get(base).get("items") or []
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::ESPN core {ev_id}: {e}")
+        return out
+    for c in comps:
+        cid = c.get("id") or (c.get("$ref") or "").rstrip("/").split("/")[-1].split("?")[0]
+        try:
+            entradas = _get(f"{base}/{cid}/roster").get("entries") or []
+        except Exception as e:  # noqa: BLE001
+            print(f"::warning::ESPN core roster {ev_id}/{cid}: {e}")
+            continue
+        for en in entradas:
+            ref = (en.get("statistics") or {}).get("$ref")
+            if not ref or en.get("playerId") is None:
+                continue
+            try:
+                time.sleep(PAUSA_CORE)
+                st = _get(ref.replace("http://", "https://"))
+            except Exception:  # noqa: BLE001
+                continue
+            v = {x.get("name"): x.get("value") for cat in ((st.get("splits") or {}).get("categories") or [])
+                 for x in cat.get("stats") or []}
+            if v.get("totalPasses") is not None:
+                out[str(en["playerId"])] = (int(v["totalPasses"] or 0), int(v.get("accuratePasses") or 0))
+    return out
+
+
+def poner_pases(h, pases, aids):
+    """Escribe en cada jugador "pases" (TOTALES, como Betano/Opta) y "pases_ok" (acertados). aids: id nuestro → atleta."""
+    n = 0
+    for js in h["jugadores"].values():
+        for j in js:
+            x = pases.get(aids.get(j["id"]) or "")
+            if x and j.get("jugo"):
+                j["pases"], j["pases_ok"] = x
+                n += 1
+    h["pases_totales"] = bool(n)
+    return n
 
 
 # --------------------------------------------------------------------------------------- jugadores FotMob
@@ -164,7 +214,7 @@ def normalizar(s, ev, liga, plant, jornada=None, competicion="liga"):
             info[jid] = {"t": t, "nombre": fm[1] if fm else nom, "pos": pos, "lado": lado,
                          **({"xy": xy[aid], "pos_xi": pos_xi.get(aid)} if p.get("starter") and aid in xy else {}),
                          "dorsal": _num(p.get("jersey")), "titular": bool(p.get("starter")),
-                         "entro": bool(p.get("subbedIn")), "st": st}
+                         "entro": bool(p.get("subbedIn")), "st": st, "aid": aid}
 
     def jid_de(nom, t=None):
         n = _norm(nom)
@@ -220,11 +270,13 @@ def normalizar(s, ev, liga, plant, jornada=None, competicion="liga"):
             j[campo] = int(st.get(k) or 0)
         jugadores[inf["t"]].append(j)
 
-    return {"id": f"{fecha}-{L}-{V}", "fuente": "espn", "fuente_id": str(ev["id"]), "liga": liga,
+    h = {"id": f"{fecha}-{L}-{V}", "fuente": "espn", "fuente_id": str(ev["id"]), "liga": liga,
             "temporada": _temporada(utc), "jornada": jornada, "fecha": fecha, "competicion": competicion,
             "local": L, "visitante": V, "arbitro": None, "derbi": bool(nombre_derbi(L, V)),
             "equipos": equipos, "eventos": eventos, "jugadores": jugadores, "cambios": cambios,
             **({"formaciones": formaciones} if formaciones else {})}
+    h["_aids"] = {jid: inf["aid"] for jid, inf in info.items()}
+    return h
 
 
 # ---------------------------------------------------------------------------------------------- comandos
@@ -300,7 +352,7 @@ def main():
 
     hoy = datetime.fromisoformat(a.hasta + "T12:00:00+00:00") if a.hasta else datetime.now(timezone.utc)
     dif = []
-    nuevos = 0
+    nuevos = rellenos = 0
     for i in range(a.dias - 1, -1, -1):
         dia = (hoy - timedelta(days=i)).strftime("%Y%m%d")
         try:
@@ -344,12 +396,26 @@ def main():
                         if o["id"] != j["id"]:
                             print(f"{pid} id distinto {j['nombre']}: {o['id']} {j['id']}")
                 continue
-            if pid in ya or pid in propios:
+            if pid in ya:
+                continue
+            if pid in propios:
+                p = propios[pid]
+                if not p.get("pases_totales") and rellenos < MAX_RELLENO:
+                    # partido de ESPN guardado antes de leer la API core: se le añaden los pases totales
+                    try:
+                        hh = normalizar(_get(f"{BASE}/{slug}/summary?event={ev['id']}"), ev, a.liga, plant)
+                        n = poner_pases(p, pases_core(slug, ev["id"]), {j: hh["_aids"].get(j) for js in p["jugadores"].values()
+                                                                        for j in (x["id"] for x in js)})
+                        rellenos += 1
+                        print(f"{pid}: pases totales añadidos a {n} jugadores")
+                    except Exception as e:  # noqa: BLE001
+                        print(f"::warning::ESPN pases {pid}: {e}")
                 continue
             try:
                 s = _get(f"{BASE}/{slug}/summary?event={ev['id']}")
                 time.sleep(PAUSA)
                 h = normalizar(s, ev, a.liga, plant, jornadas.get(pid), competicion)
+                poner_pases(h, pases_core(slug, ev["id"]), h.pop("_aids"))
             except Exception as e:  # noqa: BLE001
                 print(f"::warning::ESPN {pid} ({ev['id']}): {e}")
                 continue
