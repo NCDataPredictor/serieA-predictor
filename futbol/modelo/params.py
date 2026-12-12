@@ -83,5 +83,6 @@ SUPLENTE_ORO = True
 MKT_W = 0.20            # peso del modelo en la mezcla con la casa (README §3.4: empezar entre 0,15 y 0,25)
 VALUE_EV = 0.03
 MIN_P = 0.50
+MARGEN_UN_LADO = 0.08  # escaleras "N+" de Betano (solo lado Más): margen supuesto, igual que Premier/Champions (24-nov)
 MAX_PICKS_JORNADA = 12
 MAX_PICKS_JUGADOR = 2
