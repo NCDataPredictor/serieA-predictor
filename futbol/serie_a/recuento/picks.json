@@ -503,6 +503,30 @@
    "estado": "perdido",
    "real": 1,
    "u": -1.0
+  },
+  "2026-12-12-COM-BOL|equipo|COM|tarjetas|1.5|over": {
+   "id": "2026-12-12-COM-BOL",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "COM",
+   "visitante": "BOL",
+   "tipo": "equipo",
+   "jugador": "COM",
+   "equipo": "COM",
+   "stat": "tarjetas",
+   "linea": 1.5,
+   "lado": "over",
+   "cuota": 1.95,
+   "casa": "Kambi (Unibet)",
+   "p": 0.538,
+   "p_modelo": 0.659,
+   "p_casa": 0.472,
+   "ev": 0.048,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 1,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -1149,6 +1173,32 @@
    ],
    "over25_modelo": 0.504,
    "goles": 1
+  },
+  "2026-12-12-COM-BOL": {
+   "id": "2026-12-12-COM-BOL",
+   "jornada": 15,
+   "fecha": "2026-12-12",
+   "local": "COM",
+   "visitante": "BOL",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.494,
+    0.297,
+    0.21
+   ],
+   "mercado": [
+    0.6033,
+    0.2342,
+    0.1626
+   ],
+   "pinnacle": [
+    0.6131995756306861,
+    0.2317835716498766,
+    0.15501685271943744
+   ],
+   "over25_modelo": 0.417,
+   "goles": 3
   }
  }
 }
