@@ -527,6 +527,30 @@
    "estado": "perdido",
    "real": 1,
    "u": -1.0
+  },
+  "2026-12-13-PAR-FIO|jugador|Cher Ndour|pases|37.5|over": {
+   "id": "2026-12-13-PAR-FIO",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "PAR",
+   "visitante": "FIO",
+   "tipo": "jugador",
+   "jugador": "Cher Ndour",
+   "equipo": "FIO",
+   "stat": "pases",
+   "linea": 37.5,
+   "lado": "over",
+   "cuota": 1.87,
+   "casa": null,
+   "p": 0.553,
+   "p_modelo": 0.783,
+   "p_casa": 0.495,
+   "ev": 0.034,
+   "error_cuota": null,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 29,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -1251,6 +1275,32 @@
    ],
    "over25_modelo": 0.461,
    "goles": 3
+  },
+  "2026-12-13-PAR-FIO": {
+   "id": "2026-12-13-PAR-FIO",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "PAR",
+   "visitante": "FIO",
+   "marcador": "1-0",
+   "resultado": 0,
+   "modelo": [
+    0.214,
+    0.324,
+    0.462
+   ],
+   "mercado": [
+    0.1773,
+    0.235,
+    0.5877
+   ],
+   "pinnacle": [
+    0.17572610993493354,
+    0.23387702071050334,
+    0.5903968693545633
+   ],
+   "over25_modelo": 0.336,
+   "goles": 1
   }
  }
 }
