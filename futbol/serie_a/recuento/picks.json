@@ -551,6 +551,30 @@
    "estado": "perdido",
    "real": 29,
    "u": -1.0
+  },
+  "2026-12-13-NAP-MIL|equipo|partido|tarjetas|3.5|under": {
+   "id": "2026-12-13-NAP-MIL",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "NAP",
+   "visitante": "MIL",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 3.5,
+   "lado": "under",
+   "cuota": 1.78,
+   "casa": "Kambi (Unibet)",
+   "p": 0.592,
+   "p_modelo": 0.796,
+   "p_casa": 0.516,
+   "ev": 0.054,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 3,
+   "u": 0.78
   }
  },
  "partidos": {
@@ -1301,6 +1325,32 @@
    ],
    "over25_modelo": 0.336,
    "goles": 1
+  },
+  "2026-12-13-NAP-MIL": {
+   "id": "2026-12-13-NAP-MIL",
+   "jornada": 15,
+   "fecha": "2026-12-13",
+   "local": "NAP",
+   "visitante": "MIL",
+   "marcador": "1-1",
+   "resultado": 1,
+   "modelo": [
+    0.391,
+    0.312,
+    0.297
+   ],
+   "mercado": [
+    0.4134,
+    0.2782,
+    0.3084
+   ],
+   "pinnacle": [
+    0.4199003744391846,
+    0.27792832806719664,
+    0.3021712974936188
+   ],
+   "over25_modelo": 0.43,
+   "goles": 2
   }
  }
 }
