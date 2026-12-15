@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-20-ATA-NAP",
+ "fuente": "espn",
+ "fuente_id": "401874777",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2026-12-20T19:45:00Z",
+  "local": "ATA",
+  "visitante": "NAP",
+  "estadio": "New Balance Arena",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "ATA": [],
+  "NAP": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

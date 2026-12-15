@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-20-TOR-CAG",
+ "fuente": "espn",
+ "fuente_id": "401874785",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "15:00",
+  "hora_bogota": "09:00",
+  "utc": "2026-12-20T14:00:00Z",
+  "local": "TOR",
+  "visitante": "CAG",
+  "estadio": "Stadio Olimpico Grande Torino",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "TOR": [],
+  "CAG": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

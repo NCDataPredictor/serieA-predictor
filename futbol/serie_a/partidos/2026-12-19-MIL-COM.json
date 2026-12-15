@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-19-MIL-COM",
+ "fuente": "espn",
+ "fuente_id": "401875044",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-19",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2026-12-19T17:00:00Z",
+  "local": "MIL",
+  "visitante": "COM",
+  "estadio": "San Siro",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "MIL": [],
+  "COM": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

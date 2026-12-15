@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-20-GEN-UDI",
+ "fuente": "espn",
+ "fuente_id": "401875045",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2026-12-20T17:00:00Z",
+  "local": "GEN",
+  "visitante": "UDI",
+  "estadio": "Stadio Luigi Ferraris",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "GEN": [],
+  "UDI": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

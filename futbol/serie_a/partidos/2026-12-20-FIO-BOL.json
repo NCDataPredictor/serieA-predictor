@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-20-FIO-BOL",
+ "fuente": "espn",
+ "fuente_id": "401874836",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 16,
+  "fecha": "2026-12-20",
+  "hora_local": "12:30",
+  "hora_bogota": "06:30",
+  "utc": "2026-12-20T11:30:00Z",
+  "local": "FIO",
+  "visitante": "BOL",
+  "estadio": "Stadio Artemio Franchi",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "FIO": [],
+  "BOL": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
