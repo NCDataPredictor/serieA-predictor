@@ -575,6 +575,30 @@
    "estado": "ganado",
    "real": 3,
    "u": 0.78
+  },
+  "2026-12-14-JUV-MON|equipo|JUV|remates|17.5|under": {
+   "id": "2026-12-14-JUV-MON",
+   "jornada": 15,
+   "fecha": "2026-12-14",
+   "local": "JUV",
+   "visitante": "MON",
+   "tipo": "equipo",
+   "jugador": "JUV",
+   "equipo": "JUV",
+   "stat": "remates",
+   "linea": 17.5,
+   "lado": "under",
+   "cuota": 2.0,
+   "casa": "Kambi (Unibet)",
+   "p": 0.518,
+   "p_modelo": 0.593,
+   "p_casa": 0.449,
+   "ev": 0.036,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 13,
+   "u": 1.0
   }
  },
  "partidos": {
@@ -1351,6 +1375,46 @@
    ],
    "over25_modelo": 0.43,
    "goles": 2
+  },
+  "2026-12-14-ATA-GEN": {
+   "id": "2026-12-14-ATA-GEN",
+   "jornada": 15,
+   "fecha": "2026-12-14",
+   "local": "ATA",
+   "visitante": "GEN",
+   "marcador": "3-0",
+   "resultado": 0,
+   "modelo": [
+    0.464,
+    0.298,
+    0.238
+   ],
+   "mercado": null,
+   "pinnacle": null,
+   "over25_modelo": 0.444,
+   "goles": 3
+  },
+  "2026-12-14-JUV-MON": {
+   "id": "2026-12-14-JUV-MON",
+   "jornada": 15,
+   "fecha": "2026-12-14",
+   "local": "JUV",
+   "visitante": "MON",
+   "marcador": "1-2",
+   "resultado": 2,
+   "modelo": [
+    0.652,
+    0.22,
+    0.128
+   ],
+   "mercado": [
+    0.6884,
+    0.1917,
+    0.1198
+   ],
+   "pinnacle": null,
+   "over25_modelo": 0.594,
+   "goles": 3
   }
  }
 }
