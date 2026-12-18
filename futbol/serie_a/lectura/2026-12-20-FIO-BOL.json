@@ -1,0 +1,80 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Derbi del Apenino entre dos equipos duros: muchas faltas, muchas tarjetas y goles de los dos lados.",
+ "como_juegan": {
+  "FIO": "Vanoli juega 4-3-3 con Mastantuono y Pellegrino arriba. Ahora marca más pero recibe mucho (31 goles), está a un punto del descenso y llega con el medio diezmado y tras jugar Copa Italia.",
+  "BOL": "Palladino en 3-4-3 con Cambiaghi, Odgaard y Orsolini (en duda). Es de los que más pegan de la liga y de los que más usan el balón parado. Muy fuerte fuera (13 puntos en 8). Sin Ferguson ni Pobega en el medio."
+ },
+ "desarrollo": "Dos equipos con mucha dureza (más de 14 faltas cada uno) y medio campo en emergencia: partido cortado, con tarjetas, y con espacios porque ninguno controla el balón. Fiorentina está obligada a ganar y se va a exponer; Bologna sabe sufrir y salir fuera de casa.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 3.5,
+   "por": "de los equipos que más faltas hacen"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "FIO",
+   "equipo": "FIO",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Fiorentina, obligada, va al choque"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BOL",
+   "equipo": "BOL",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Bologna corta mucho con faltas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "defensas que conceden y partido abierto"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Nicolò Cambiaghi",
+   "equipo": "BOL",
+   "stat": "faltas_recibidas",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "encara y le cometen muchas faltas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Mateo Pellegrino",
+   "equipo": "FIO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "la referencia del área viola"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Assopoker",
+   "u": "https://www.assopoker.com/scommesse/pronostico-fiorentina-bologna-serie-a-20-dicembre-2026_471979/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Mateo Pellegrino",
+  "equipo": "FIO",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "3 en sus últimos 5 y Fiorentina está obligada a atacar"
+ }
+}

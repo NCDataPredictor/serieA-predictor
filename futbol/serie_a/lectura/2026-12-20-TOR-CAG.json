@@ -1,0 +1,77 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Espejo de 3-5-2 directos: Torino tiene más gol arriba, Cagliari sufre en el balón parado.",
+ "como_juegan": {
+  "TOR": "Abate juega 3-5-2 directo con Ché Adams y Simeone arriba. Lleva cinco sin ganar y atrás es frágil en casa, pero 10 de sus 15 partidos tuvieron más de 2,5 goles. Sin Comuzzo (suspendido).",
+  "CAG": "Pisacane en 3-5-2 de bloque bajo (42% de posesión) y presión fuerte, con Maldini y Nzola arriba. Le cuesta mucho hacer goles (11 en 15) y defiende mal el balón parado."
+ },
+ "desarrollo": "Partido directo, de segundas pelotas, con Torino empujando y Cagliari esperando. Los dos delanteros de Torino deberían tener volumen de remate y los centros y pelotas paradas son la vía más clara hacia el gol local. Cagliari ganó los dos cruces del año pasado, así que no es un partido para confiarse.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Cagliari casi no marca: 11 goles en 15"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "CAG",
+   "equipo": "CAG",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "ataque de los más pobres"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Ché Adams",
+   "equipo": "TOR",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "titular fijo y el que más remata"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Giovanni Simeone",
+   "equipo": "TOR",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "vuelve al once y ataca el área"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "TOR",
+   "equipo": "TOR",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 12.5,
+   "por": "Torino tendrá la iniciativa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "under",
+   "linea": 3.5,
+   "por": "Torino es de los que menos tarjetas ve"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Assopoker",
+   "u": "https://www.assopoker.com/scommesse/torino-cagliari-pronostico-serie-a-20-dicembre-2026_471804/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Ché Adams",
+  "equipo": "TOR",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en su último partido y Cagliari sufre el juego aéreo"
+ }
+}

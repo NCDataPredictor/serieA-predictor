@@ -1,0 +1,77 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Sarri contra Allegri, los dos con bajas: Napoli tendrá más pelota y córners, Atalanta lo espera con Krstović.",
+ "como_juegan": {
+  "ATA": "Sarri juega 4-2-3-1 con Krstović solo arriba y De Ketelaere detrás; presiona y deja tener la pelota al rival (49%). Sin Carnesecchi, Hien ni Raspadori. Viene de golear 3-0 al Genoa.",
+  "NAP": "Allegri en 4-3-3 con McTominay llegando desde el medio, Højlund de 9 y Politano y Lang por fuera. Tiene más la pelota, saca muchos córners y es limpio (pocas faltas). Sin Buongiorno, Meret ni Beukema; De Bruyne y Neres en duda."
+ },
+ "desarrollo": "Napoli llevará la iniciativa y cargará el área (córners y llegadas de McTominay); Atalanta esperará para salir rápido hacia Krstović. Con defensas debilitadas por las bajas, el modelo ve goles de los dos lados y un resultado muy abierto.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "las dos defensas llegan con bajas"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "los dos llegan bien al área"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "NAP",
+   "equipo": "NAP",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 4.5,
+   "por": "Napoli tiene la pelota y carga por fuera"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Nikola Krstović",
+   "equipo": "ATA",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "único 9 de Atalanta, termina todo"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Scott McTominay",
+   "equipo": "NAP",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "llega desde segunda línea"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "faltas",
+   "lado": "under",
+   "linea": 18.5,
+   "por": "dos equipos que pegan poco"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Spaziocalcio",
+   "u": "https://www.spaziocalcio.it/calcio-italiano/serie-a/serie-a-atalanta-napoli-quote-scommesse-probabili-formazioni-e-pronostico/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Nikola Krstović",
+  "equipo": "ATA",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en sus últimos 3 partidos y la defensa de Napoli llega con bajas"
+ }
+}

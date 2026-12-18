@@ -7,16 +7,79 @@
  },
  "desarrollo": "Frosinone en casa saldrá a morder arriba y a llenar el área: más remates, más córners y más faltas que Lazio. Si Lazio supera la primera línea, la presión individual le deja espacios a la espalda para Isaksen y Zaccagni, que reciben muchas faltas. Con dos equipos que llegan, lo más probable es que marquen los dos y que haya goles.",
  "lineas": [
-  {"tipo": "resultado", "stat": "btts", "lado": "si", "por": "Frosinone siempre ataca y Lazio castiga los espacios"},
-  {"tipo": "equipo", "jugador": "partido", "equipo": "partido", "stat": "goles", "lado": "over", "linea": 2.5, "por": "Frosinone juega partidos abiertos (4-4 con Inter y Atalanta)"},
-  {"tipo": "equipo", "jugador": "FRO", "equipo": "FRO", "stat": "corners", "lado": "over", "linea": 5.5, "por": "empuja en casa y vive del centro y del balón parado"},
-  {"tipo": "equipo", "jugador": "FRO", "equipo": "FRO", "stat": "faltas", "lado": "over", "linea": 13.5, "por": "la presión hombre a hombre se paga con faltas"},
-  {"tipo": "jugador", "jugador": "Mattia Zaccagni", "equipo": "LAZ", "stat": "faltas_recibidas", "lado": "over", "linea": 1.5, "por": "encara en uno contra uno ante marcas individuales"},
-  {"tipo": "jugador", "jugador": "Farès Ghedjemis", "equipo": "FRO", "stat": "remates", "lado": "over", "linea": 2.5, "por": "el que más remata de Frosinone"}
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Frosinone siempre ataca y Lazio castiga los espacios"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "Frosinone juega partidos abiertos (4-4 con Inter y Atalanta)"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "FRO",
+   "equipo": "FRO",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "empuja en casa y vive del centro y del balón parado"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "FRO",
+   "equipo": "FRO",
+   "stat": "faltas",
+   "lado": "over",
+   "linea": 13.5,
+   "por": "la presión hombre a hombre se paga con faltas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Mattia Zaccagni",
+   "equipo": "LAZ",
+   "stat": "faltas_recibidas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "encara en uno contra uno ante marcas individuales"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Farès Ghedjemis",
+   "equipo": "FRO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "el que más remata de Frosinone"
+  }
  ],
  "fuentes": [
-  {"t": "Calcionews24", "u": "https://www.calcionews24.com/dove-vuole-arrivare-frosinone-alvini-rivelazione-serie-a-2026-2027-focus-numeri/"},
-  {"t": "Solo la Lazio", "u": "https://www.sololalazio.it/2026/12/17/lazio-gattuso-servira-lelmetto-e-la-voglia-di-battagliare/"},
-  {"t": "Lazio Channel", "u": "https://www.laziochannel.it/2026/12/gattuso-trasforma-la-lazio-isaksen-provsgaard-e-la-tattica-che-spinge-la-squadra-verso-la-champions"}
- ]
+  {
+   "t": "Calcionews24",
+   "u": "https://www.calcionews24.com/dove-vuole-arrivare-frosinone-alvini-rivelazione-serie-a-2026-2027-focus-numeri/"
+  },
+  {
+   "t": "Solo la Lazio",
+   "u": "https://www.sololalazio.it/2026/12/17/lazio-gattuso-servira-lelmetto-e-la-voglia-di-battagliare/"
+  },
+  {
+   "t": "Lazio Channel",
+   "u": "https://www.laziochannel.it/2026/12/gattuso-trasforma-la-lazio-isaksen-provsgaard-e-la-tattica-che-spinge-la-squadra-verso-la-champions"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Tijjani Noslin",
+  "equipo": "LAZ",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "3 goles en sus últimos 5; la marca hombre a hombre de Frosinone deja espacio a la espalda"
+ }
 }
