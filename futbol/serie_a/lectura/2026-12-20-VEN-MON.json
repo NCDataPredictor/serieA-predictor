@@ -1,0 +1,68 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Venezia tendrá la pelota, Monza la contra: partido de descenso con goles de los dos lados.",
+ "como_juegan": {
+  "VEN": "Nicola juega 3-5-2 compacto con Akor Adams y Yeboah arriba. Está en racha (cuatro sin perder, un gol recibido en tres partidos) y remata mucho, pero le falta puntería y es de los que más ataca a la contra.",
+  "MON": "Juric en 3-4-2-1 intenso y vertical, con Varela (en gran momento) y Mota detrás de Robinson. Sale rapidísimo al contraataque y viene de ganarle a Juventus en Turín."
+ },
+ "desarrollo": "Venezia en casa llevará el control y rematará más; Monza esperará para correr con Varela. Contra rivales de estilo parecido los dos tuvieron partidos de muchos goles (3,5 a 4 por partido) y ambos marcaron casi siempre.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "los dos marcaron casi siempre ante rivales parecidos"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Monza corre y Venezia remata mucho"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Akor Adams",
+   "equipo": "VEN",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "referencia del área de Venezia"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "MON",
+   "equipo": "MON",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 10.5,
+   "por": "la contra de Monza termina en remate"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "partido de descenso, con tensión"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "PokerStarsNews",
+   "u": "https://www.pokerstarsnews.it/featured/venezia-monza-preview/127761/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Gustavo Varela",
+  "equipo": "MON",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "12 goles en la temporada y la contra de Monza pasa por él"
+ }
+}

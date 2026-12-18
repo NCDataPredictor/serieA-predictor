@@ -1,0 +1,68 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Dos ataques que no hacen goles: partido trabado, con Genoa un poco más cerca del triunfo.",
+ "como_juegan": {
+  "GEN": "De Rossi pasa a línea de cuatro (4-4-2) por la baja de Østigård, con Osmajić y Traoré arriba. Defiende bajo, cede la pelota (43%) y saca mucho del balón parado (33% de sus remates). Viene de dos derrotas sin marcar.",
+  "UDI": "Zanetti en 3-5-2 con Zaniolo y Bayo arriba y Ekkelenkamp llegando. Es último: una victoria en 13 fechas, 33 goles recibidos y errores individuales atrás."
+ },
+ "desarrollo": "Partido de miedo a perder entre dos equipos de abajo: pocos córners, pocos goles y mucho balón parado. Genoa en Marassi y con mejor historial (3 de los últimos 4) es algo favorito, pero contra equipos como Genoa Udinese casi no marcó.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Udinese ganó 1 de sus últimos 13"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 3.5,
+   "por": "dos de los ataques más pobres"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "UDI",
+   "equipo": "UDI",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "contra rivales como Genoa promedió 1,5 goles totales"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "lado": "under",
+   "linea": 10.5,
+   "por": "equipos que juegan directo y centran poco"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Milutin Osmajić",
+   "equipo": "GEN",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el 9 que termina las jugadas de Genoa"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Assopoker",
+   "u": "https://www.assopoker.com/scommesse/pronostico-genoa-udinese-serie-a-20-dicembre-2026_471869/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Milutin Osmajić",
+  "equipo": "GEN",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "el gol de Genoa ante la defensa más goleada de la liga"
+ }
+}

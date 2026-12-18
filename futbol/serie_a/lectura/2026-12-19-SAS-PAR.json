@@ -1,0 +1,74 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Duelo por no descender: Sassuolo ataca por fuera, Parma se encierra y espera el balón parado.",
+ "como_juegan": {
+  "SAS": "D'Aversa juega 4-3-3 con Berardi y Laurienté abiertos, que concentran casi todos los remates. Viene de ganar en Lecce, su primera victoria en tres meses, y en casa es mucho mejor que fuera.",
+  "PAR": "Gilardino defiende en 3-5-2 bajo (40% de posesión) y vive del balón parado (35% de sus remates). Es el segundo peor ataque de la liga y perdió 6 de 7 fuera; sufre al final de los partidos."
+ },
+ "desarrollo": "Sassuolo tendrá la iniciativa y llegará por las bandas con Berardi y Laurienté; Parma se cerrará y buscará córners y tiros libres. Con un Parma que casi no genera fuera de casa, lo más probable es un partido de pocos goles en el que Sassuolo no pierda.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Parma perdió 6 de 7 fuera"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "PAR",
+   "equipo": "PAR",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "segundo peor ataque de la liga"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 3.5,
+   "por": "dos ataques flojos"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Domenico Berardi",
+   "equipo": "SAS",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Sassuolo ataca por sus bandas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Armand Laurienté",
+   "equipo": "SAS",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "el que más remata de Sassuolo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "PAR",
+   "equipo": "PAR",
+   "stat": "faltas",
+   "lado": "over",
+   "linea": 8.5,
+   "por": "Parma defiende bajo y corta con faltas"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Assopoker",
+   "u": "https://www.assopoker.com/scommesse/pronostico-sassuolo-parma-serie-a-19-dicembre-2026_471673/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "resultado",
+  "stat": "1x2",
+  "lado": "1",
+  "por": "Parma perdió 6 de sus 7 partidos fuera y es el segundo peor ataque"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Roma sin Gasperini en el banco y sin laterales, contra una Juventus irregular: partido de duelos individuales.",
+ "como_juegan": {
+  "ROM": "3-4-2-1 de Gasperini (suspendido: dirige Gritti): presión alta, duelos hombre a hombre y Malen como referencia, con Soulé y Dybala (en duda) por detrás. Sin Wesley ni Molina, las bandas quedan improvisadas. Viene de perder con Bologna y Lazio.",
+  "JUV": "Spalletti busca tener la pelota (55%) y sobrevivir a la presión ganando los uno contra uno. Muy irregular (7-3-5), con Kolo Muani de vuelta y Conceição como desequilibrio."
+ },
+ "desarrollo": "Roma impondrá ritmo alto y presión, Juventus intentará salir de esa presión y castigar a la espalda de unos carrileros que no son titulares habituales. Contra rivales parecidos ninguno de los dos ganó mucho y los partidos fueron cerrados. El mercado da favorita a Roma (50%); el modelo lo ve bastante más parejo por las bajas en banda.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "los dos tienen gol y el partido será de ritmo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ROM",
+   "equipo": "ROM",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 12.5,
+   "por": "la presión alta de Roma recupera y remata"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "faltas",
+   "lado": "under",
+   "linea": 22.5,
+   "por": "mucho duelo pero pocos equipos pitan tan poco"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "duelos individuales en todo el campo"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "12",
+   "por": "pocas veces se queda en empate con estas presiones"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "TuttoJuve",
+   "u": "https://www.tuttojuve.com/l-avversario/roma-juventus-probabile-formazione-giallorossa-gasperini-emergenza-fasce-dubbio-dybala-804636"
+  },
+  {
+   "t": "Calciomercato.com",
+   "u": "https://www.calciomercato.com/notizie/roma-juve-probabili-formazioni-da-ghilardi-a-dybala-chi-gioca-e-chi-no/bltdaca34f012c30c95"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Donyell Malen",
+  "equipo": "ROM",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "14 goles en la temporada, 6 en sus últimos 5, y ya le marcó a Juventus"
+ }
+}

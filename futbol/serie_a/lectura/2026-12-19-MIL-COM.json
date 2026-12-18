@@ -1,0 +1,80 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Como pone la pelota, Milan la eficacia: partido parejo que se decide en pocas jugadas.",
+ "como_juegan": {
+  "MIL": "Amorim juega 3-4-2-1 con Pulisic y Hutchinson detrás de Gonçalo Ramos y Modric manejando. Le cede la pelota a quien la quiera y castiga con muy pocas llegadas: convierte casi el doble que Como. En San Siro ganó 6 de 7. No tiene a Rabiot.",
+  "COM": "Fàbregas arma un 4-2-3-1 de posesión (63%, la más alta de la liga), con Nico Paz entre líneas y Diao y Baturina por fuera. Genera mucho volumen pero le cuesta convertir."
+ },
+ "desarrollo": "Como tendrá la pelota y rematará más, Milan esperará en bloque medio para salir rápido por Pulisic. Son dos equipos limpios (pocas faltas) y con pocos córners, así que el partido debería ser de ritmo controlado. El modelo lo ve casi un tercio para cada lado: pesa más en qué lado hay goles que el ganador.",
+ "lineas": [
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "los dos marcan en casi 3 de cada 4 simulaciones"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "COM",
+   "equipo": "COM",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 10.5,
+   "por": "Como tiene la pelota y es el que más llega"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "MIL",
+   "equipo": "MIL",
+   "stat": "remates",
+   "lado": "under",
+   "linea": 11.5,
+   "por": "Milan remata poco: vive de la eficacia"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "faltas",
+   "lado": "under",
+   "linea": 20.5,
+   "por": "dos de los equipos más limpios de la liga"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Nico Paz",
+   "equipo": "COM",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "el que más remata de Como"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Mike Maignan",
+   "equipo": "MIL",
+   "stat": "atajadas",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "Como le llegará con volumen"
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Assopoker",
+   "u": "https://www.assopoker.com/scommesse/pronostico-milan-como-serie-a-19-dicembre-2026_471776/"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Christian Pulisic",
+  "equipo": "MIL",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "Milan vive de su eficacia y Pulisic es quien la pone: 3 en sus últimos 5"
+ }
+}
