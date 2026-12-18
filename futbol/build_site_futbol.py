@@ -29,6 +29,7 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, RAIZ)
 
 from comun import mercado as MK  # noqa: E402
+from futbol import sims_web  # noqa: E402
 from futbol.modelo import base, contexto, fuerza, jugadores, mercados, simular  # noqa: E402
 from futbol.modelo import params as P  # noqa: E402
 from futbol.datos import betano_props  # noqa: E402
@@ -43,6 +44,9 @@ def cargar(patron):
             d = json.load(fh)
         out.extend(d if isinstance(d, list) else [d])
     return out
+
+
+_SIMS_WEB = {}
 
 
 def predecir(liga, partido, historico, sims):
@@ -90,6 +94,7 @@ def predecir(liga, partido, historico, sims):
     if P.MARGEN_UN_LADO:   # escaleras de Betano: solo para jugadores sin cuota a dos lados
         partido = {**partido, "props": {**betano_props.props_para(L, V), **(partido.get("props") or {})}}
     res["picks"] = picks(res, partido, sim, eqs)
+    _SIMS_WEB[res["id"]] = (sim, eqs)   # para sims_web.exportar (Mi combinada en la web)
     res["ult_cols"] = list(ULT_COLS)
     _recientes_jugadores(res, historico, m["fecha"])
     return res
@@ -403,8 +408,10 @@ def main():
                                   "1x2": mk.get("Resultado del partido"), "ambos": mk.get("Ambos equipos anotan")}
         with open(os.path.join(outdir, res["id"] + ".json"), "w", encoding="utf-8") as fh:
             json.dump(res, fh, ensure_ascii=False, separators=(",", ":"))
+        sims_web.exportar(*_SIMS_WEB.pop(res["id"]), res, outdir)
         viejos[res["id"]] = resumen(res)
         print(f'{res["id"]}: 1X2 {res["partido"]["1x2"]}  goles {res["partido"]["total_goles"]["dist"]["media"]}  picks {len(res["picks"])}')
+    sims_web.podar(outdir)
     lista = sorted(viejos.values(), key=lambda x: (x["fecha"], x.get("hora_local") or "", x["id"]))
     idx = {"liga": cfg["nombre"], "temporada": cfg["temporada"], "version": P.MODEL_VERSION,
            "actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
