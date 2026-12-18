@@ -1415,6 +1415,58 @@
    "pinnacle": null,
    "over25_modelo": 0.594,
    "goles": 3
+  },
+  "2026-12-18-FRO-LAZ": {
+   "id": "2026-12-18-FRO-LAZ",
+   "jornada": 16,
+   "fecha": "2026-12-18",
+   "local": "FRO",
+   "visitante": "LAZ",
+   "marcador": "2-6",
+   "resultado": 2,
+   "modelo": [
+    0.344,
+    0.259,
+    0.397
+   ],
+   "mercado": [
+    0.3012,
+    0.2422,
+    0.4566
+   ],
+   "pinnacle": [
+    0.29835472599251983,
+    0.24574809924320906,
+    0.455897174764271
+   ],
+   "over25_modelo": 0.72,
+   "goles": 8
+  },
+  "2026-12-18-LEC-INT": {
+   "id": "2026-12-18-LEC-INT",
+   "jornada": 16,
+   "fecha": "2026-12-18",
+   "local": "LEC",
+   "visitante": "INT",
+   "marcador": "1-5",
+   "resultado": 2,
+   "modelo": [
+    0.131,
+    0.223,
+    0.646
+   ],
+   "mercado": [
+    0.095,
+    0.1583,
+    0.7468
+   ],
+   "pinnacle": [
+    0.08854669232400646,
+    0.15534756775303218,
+    0.7561057399229614
+   ],
+   "over25_modelo": 0.589,
+   "goles": 6
   }
  }
 }
