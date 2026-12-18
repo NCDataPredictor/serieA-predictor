@@ -1,0 +1,20 @@
+{
+ "escrita": "2026-12-18",
+ "titulo": "Inter encierra a un Lecce sin gol; el riesgo está en las contras a la espalda de los carrileros.",
+ "como_juegan": {
+  "LEC": "Di Francesco juega 4-3-3 de presión e intensidad, con extremos rápidos (N'Dri, Fatah), pero le cuesta mucho hacer goles (14 en 15) y perdió sus últimos cinco partidos en casa.",
+  "INT": "Chivu volvió al 3-5-2 clásico: carrileros muy altos, interiores que pisan el área y dos puntas (Lautaro, Thuram, Pio Esposito). Es el equipo que más goles hace, pero también el que más recibe entre los de arriba."
+ },
+ "desarrollo": "Inter tendrá la pelota y el campo: muchos remates y córners contra un bloque que se irá metiendo atrás. Contra equipos grandes este año Lecce no marcó ni sacó puntos. Su única vía es correr a la espalda de los carrileros, justo donde Inter sufre, así que un gol local no es imposible, pero el guion favorece a Inter.",
+ "lineas": [
+  {"tipo": "resultado", "stat": "1x2", "lado": "2", "por": "Lecce perdió sus 4 partidos ante rivales como Inter"},
+  {"tipo": "equipo", "jugador": "INT", "equipo": "INT", "stat": "remates", "lado": "over", "linea": 15.5, "por": "dominio territorial ante bloque bajo"},
+  {"tipo": "equipo", "jugador": "INT", "equipo": "INT", "stat": "corners", "lado": "over", "linea": 4.5, "por": "carrileros que llegan al fondo y centran"},
+  {"tipo": "equipo", "jugador": "LEC", "equipo": "LEC", "stat": "goles", "lado": "under", "linea": 1.5, "por": "el ataque más pobre entre los de abajo"},
+  {"tipo": "jugador", "jugador": "Marcus Thuram", "equipo": "INT", "stat": "remates", "lado": "over", "linea": 2.5, "por": "la referencia del área de Inter"}
+ ],
+ "fuentes": [
+  {"t": "Internews24", "u": "https://www.internews24.com/feyenoord-inter-modulo-3-5-2-chivu-inzaghi-certezza-analisi/"},
+  {"t": "Tuttosport", "u": "https://www.tuttosport.com/news/calcio/serie-a/2026/12/17-153358099/lecce-inter_probabili_formazioni_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a"}
+ ]
+}
