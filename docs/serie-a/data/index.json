@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-19T12:03Z",
+ "actualizado": "2026-12-19T15:52Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1477,7 +1477,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "MIL": "prevista (últimos 10)",
     "COM": "prevista (últimos 10)"
@@ -1514,10 +1514,10 @@
     "1-1",
     0.124
    ],
-   "n_picks": 1,
+   "n_picks": 2,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
@@ -1554,10 +1554,10 @@
     "1-1",
     0.133
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "BOL": "prevista (últimos 10)"
@@ -1597,7 +1597,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "TOR": "prevista (últimos 10)",
     "CAG": "prevista (últimos 10)"
@@ -1637,7 +1637,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "VEN": "prevista (últimos 10)",
     "MON": "prevista (últimos 10)"
@@ -1677,7 +1677,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "GEN": "prevista (últimos 10)",
     "UDI": "prevista (últimos 10)"
@@ -1717,7 +1717,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-19T11:59Z",
+   "cuotas_capturadas": "2026-12-19T15:49Z",
    "alineacion": {
     "ATA": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"
