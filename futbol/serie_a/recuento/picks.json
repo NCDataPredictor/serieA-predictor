@@ -599,6 +599,30 @@
    "estado": "ganado",
    "real": 13,
    "u": 1.0
+  },
+  "2026-12-19-ROM-JUV|equipo|JUV|tarjetas|2.5|under": {
+   "id": "2026-12-19-ROM-JUV",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "ROM",
+   "visitante": "JUV",
+   "tipo": "equipo",
+   "jugador": "JUV",
+   "equipo": "JUV",
+   "stat": "tarjetas",
+   "linea": 2.5,
+   "lado": "under",
+   "cuota": 1.52,
+   "casa": "Kambi (Unibet)",
+   "p": 0.683,
+   "p_modelo": 0.891,
+   "p_casa": 0.604,
+   "ev": 0.038,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 1,
+   "u": 0.52
   }
  },
  "partidos": {
@@ -1519,6 +1543,32 @@
    ],
    "over25_modelo": 0.481,
    "goles": 2
+  },
+  "2026-12-19-ROM-JUV": {
+   "id": "2026-12-19-ROM-JUV",
+   "jornada": 16,
+   "fecha": "2026-12-19",
+   "local": "ROM",
+   "visitante": "JUV",
+   "marcador": "0-3",
+   "resultado": 2,
+   "modelo": [
+    0.399,
+    0.282,
+    0.319
+   ],
+   "mercado": [
+    0.4573,
+    0.2717,
+    0.271
+   ],
+   "pinnacle": [
+    0.4574968915716426,
+    0.27841953687074245,
+    0.26408357155761486
+   ],
+   "over25_modelo": 0.592,
+   "goles": 3
   }
  }
 }
