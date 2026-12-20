@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-20T13:12Z",
+ "actualizado": "2026-12-20T17:19Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1717,7 +1717,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-20T13:10Z",
+   "cuotas_capturadas": "2026-12-20T17:18Z",
    "alineacion": {
     "ATA": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"

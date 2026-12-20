@@ -623,6 +623,30 @@
    "estado": "ganado",
    "real": 1,
    "u": 0.52
+  },
+  "2026-12-20-VEN-MON|equipo|partido|tarjetas|4.5|under": {
+   "id": "2026-12-20-VEN-MON",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "VEN",
+   "visitante": "MON",
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "linea": 4.5,
+   "lado": "under",
+   "cuota": 1.71,
+   "casa": "Kambi (Unibet)",
+   "p": 0.618,
+   "p_modelo": 0.823,
+   "p_casa": 0.537,
+   "ev": 0.056,
+   "error_cuota": false,
+   "suplente_oro": false,
+   "estado": "perdido",
+   "real": 6,
+   "u": -1.0
   }
  },
  "partidos": {
@@ -1595,6 +1619,58 @@
    ],
    "over25_modelo": 0.52,
    "goles": 4
+  },
+  "2026-12-20-TOR-CAG": {
+   "id": "2026-12-20-TOR-CAG",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "TOR",
+   "visitante": "CAG",
+   "marcador": "1-0",
+   "resultado": 0,
+   "modelo": [
+    0.439,
+    0.299,
+    0.262
+   ],
+   "mercado": [
+    0.4556,
+    0.2953,
+    0.2491
+   ],
+   "pinnacle": [
+    0.45734007572912977,
+    0.2997336496317066,
+    0.24292627463916372
+   ],
+   "over25_modelo": 0.486,
+   "goles": 1
+  },
+  "2026-12-20-VEN-MON": {
+   "id": "2026-12-20-VEN-MON",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "VEN",
+   "visitante": "MON",
+   "marcador": "1-2",
+   "resultado": 2,
+   "modelo": [
+    0.326,
+    0.286,
+    0.388
+   ],
+   "mercado": [
+    0.3986,
+    0.2838,
+    0.3176
+   ],
+   "pinnacle": [
+    0.39331135186057464,
+    0.2920395666509656,
+    0.31464908148845966
+   ],
+   "over25_modelo": 0.561,
+   "goles": 3
   }
  }
 }
