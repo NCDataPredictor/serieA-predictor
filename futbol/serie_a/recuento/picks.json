@@ -1721,6 +1721,24 @@
    ],
    "over25_modelo": 0.48,
    "goles": 2
+  },
+  "2026-12-20-ATA-NAP": {
+   "id": "2026-12-20-ATA-NAP",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "ATA",
+   "visitante": "NAP",
+   "marcador": "2-2",
+   "resultado": 1,
+   "modelo": [
+    0.345,
+    0.289,
+    0.365
+   ],
+   "mercado": null,
+   "pinnacle": null,
+   "over25_modelo": 0.542,
+   "goles": 4
   }
  }
 }
