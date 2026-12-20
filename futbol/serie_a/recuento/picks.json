@@ -647,6 +647,30 @@
    "estado": "perdido",
    "real": 6,
    "u": -1.0
+  },
+  "2026-12-20-GEN-UDI|equipo|UDI|remates|12.5|over": {
+   "id": "2026-12-20-GEN-UDI",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "GEN",
+   "visitante": "UDI",
+   "tipo": "equipo",
+   "jugador": "UDI",
+   "equipo": "UDI",
+   "stat": "remates",
+   "linea": 12.5,
+   "lado": "over",
+   "cuota": 2.08,
+   "casa": "Kambi (Unibet)",
+   "p": 0.523,
+   "p_modelo": 0.645,
+   "p_casa": 0.432,
+   "ev": 0.087,
+   "error_cuota": true,
+   "suplente_oro": false,
+   "estado": "ganado",
+   "real": 13,
+   "u": 1.08
   }
  },
  "partidos": {
@@ -1671,6 +1695,32 @@
    ],
    "over25_modelo": 0.561,
    "goles": 3
+  },
+  "2026-12-20-GEN-UDI": {
+   "id": "2026-12-20-GEN-UDI",
+   "jornada": 16,
+   "fecha": "2026-12-20",
+   "local": "GEN",
+   "visitante": "UDI",
+   "marcador": "0-2",
+   "resultado": 2,
+   "modelo": [
+    0.431,
+    0.294,
+    0.275
+   ],
+   "mercado": [
+    0.4274,
+    0.3052,
+    0.2673
+   ],
+   "pinnacle": [
+    0.4332411301373597,
+    0.30750553400916697,
+    0.25925333585347327
+   ],
+   "over25_modelo": 0.48,
+   "goles": 2
   }
  }
 }
