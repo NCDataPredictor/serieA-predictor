@@ -32,11 +32,21 @@ jobs:
       - name: Liquidar picks
         run: python -m futbol.recuento serie_a
       - name: Publicar
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET || 'ncdata' }}
         run: |
           git config user.name "ncdata-bot"
           git config user.email "ncdata-bot@users.noreply.github.com"
           git add futbol/serie_a/historico futbol/serie_a/recuento docs/serie-a/data/recuento.json docs/serie-a/data/resultados.json; git add docs/serie-a/data/tabla.json 2>/dev/null || true
           if git diff --cached --quiet -- futbol/serie_a/recuento futbol/serie_a/historico; then echo "Sin resultados nuevos"; exit 0; fi
-          git commit -m "Recuento de picks de la Serie A ($(date -u +%Y-%m-%d))"
+          # Los datos van a R2: si no cambió nada más en docs/, la marca evita que Cloudflare Pages gaste un build en este push.
+          SKIP=""
+          if [ -n "$R2_ACCESS_KEY_ID" ] && git diff --cached --quiet -- docs ':(exclude)docs/serie-a/data'; then SKIP="[CF-Pages-Skip] "; fi
+          git commit -m "${SKIP}Recuento de picks de la Serie A ($(date -u +%Y-%m-%d))"
           git pull --rebase -X theirs origin main
           git push origin HEAD:main
+          # La web lee los datos de R2: se suben aquí mismo, antes de los avisos (si R2 falla, la corrida termina en error).
+          bash scripts/publicar_datos.sh serie-a

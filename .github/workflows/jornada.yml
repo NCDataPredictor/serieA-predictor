@@ -3,7 +3,7 @@
 #      2-dic-2026), los resultados salen de ESPN (espn.py) y la próxima jornada también (espn_proximos.py: calendario y
 #      alineaciones; ESPN no trae bajas ni árbitro).
 #   2. Kambi (Unibet): cuotas de los partidos que no han empezado (si hay extracto de Betano, se respeta).
-#   3. Re-simula solo los partidos que no han empezado y publica (Cloudflare redepliega; la acción de avisos avisa).
+#   3. Re-simula solo los partidos que no han empezado y publica (los datos van a R2, sin build de Cloudflare; luego los avisos).
 #      Los picks de una jornada se publican desde las 7 pm (Bogotá) de la víspera de su primer partido: la corrida
 #      de las 00:15 UTC (7:15 pm Bogotá) es la que los saca; las siguientes los actualizan durante la jornada.
 #   4. Cada 10 minutos futbol/ventana.py mira si un partido empieza en ≤75 min sin alineación oficial (o si ya tocan
@@ -103,6 +103,10 @@ jobs:
         if: always() && steps.gate.outputs.go == 'true'
         env:
           ONESIGNAL_REST_API_KEY: ${{ secrets.ONESIGNAL_REST_API_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET || 'ncdata' }}
         run: |
           git config user.name "ncdata-bot"
           git config user.email "ncdata-bot@users.noreply.github.com"
@@ -118,9 +122,14 @@ jobs:
            "kambi": "${{ steps.kambi.outcome }}", "consenso": "${{ steps.consenso.outcome }}", "simulacion": "${{ steps.sim.outcome }}", "run": "${{ github.run_id }}"}
           JSON
           git add futbol/serie_a/nube/estado.json
-          git commit -m "Jornada en la nube: datos, cuotas y simulación ($(date -u +%H:%M) UTC)"
+          # Los datos van a R2: si no cambió nada más en docs/, la marca evita que Cloudflare Pages gaste un build en este push.
+          SKIP=""
+          if [ -n "$R2_ACCESS_KEY_ID" ] && git diff --cached --quiet -- docs ':(exclude)docs/serie-a/data'; then SKIP="[CF-Pages-Skip] "; fi
+          git commit -m "${SKIP}Jornada en la nube: datos, cuotas y simulación ($(date -u +%H:%M) UTC)"
           git pull --rebase -X theirs origin main   # si chocan los datos generados, gana esta corrida (es la más nueva)
           BEFORE=$(git rev-parse HEAD~1)
           git push origin HEAD:main
+          # La web lee los datos de R2: se suben aquí mismo, antes de los avisos (si R2 falla, la corrida termina en error).
+          bash scripts/publicar_datos.sh serie-a
           # Los push hechos con el token de Actions no disparan otras acciones: los avisos se mandan aquí mismo.
           python -m futbol.avisos_futbol --before "$BEFORE"
