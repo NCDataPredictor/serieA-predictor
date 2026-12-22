@@ -7,6 +7,12 @@ Predictor") que su cambio salió y, si no, vuelve a pedir el build. Las direccio
 `nba-predictor-9hf.pages.dev`) ya no se construyen y redirigen al sitio nuevo con lo guardado en el navegador
 (`docs/sitio-viejo.js`).
 
+**Datos en R2 (22-dic-2026).** La web lee `/<liga>/data/*` del bucket `ncdata` de Cloudflare R2 (`functions/<liga>/data/`,
+`lib/datos_r2.js`; enlace `DATOS` del proyecto de Pages) y, si algo falta allí, de la copia que trae el build. Cada corrida
+de Jornada y Recuento sube lo que cambió con `scripts/publicar_datos.sh LIGA`, antes de los avisos, así que un cambio de
+solo datos no gasta un build (en este repo, su commit lleva la marca `[CF-Pages-Skip]`). Para subirlos a mano: acción
+"Datos a R2". Liga nueva: una carpeta en `functions/` y los mismos pasos en sus acciones.
+
 | Ruta | Qué es |
 |---|---|
 | `docs/index.html` | **Portada**: una tarjeta por modelo. Cada liga vive en su carpeta (`/nba/`, `/serie-a/`, `/champions/`, `/premier/`). Para añadir un modelo: una entrada en `MODELOS` del script. |
