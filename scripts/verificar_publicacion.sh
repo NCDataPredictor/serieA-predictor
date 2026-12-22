@@ -7,6 +7,7 @@
 #   HOOK=... PEDIR_YA=1 bash verificar_publicacion.sh CLAVE CARPETA
 #     CLAVE: serie_a | nba | champions | premier   (la entrada de docs/version.json que escribe pages_build.sh)
 #     CARPETA: la carpeta que se publica (docs, docs/champions, docs/premier)
+#     SIN=docs/data (opcional): carpeta de datos que la web lee de R2; sus cambios no necesitan build
 #     PEDIR_YA=1: pide un build al empezar (si nadie lo pidió aún). Con 0 primero espera el que ya está en camino.
 #
 # Por qué: Cloudflare Pages (plan gratis) hace un build a la vez en toda la cuenta y descarta los que quedan en
@@ -24,7 +25,19 @@ objetivo() {  # contenido de la carpeta en la punta actual de main (si llegó un
 publicado() {
   curl -fsS -H 'Cache-Control: no-cache' "$url?t=$(date +%s%N)" 2>/dev/null | jq -r --arg k "$clave" '.[$k].docs // empty' 2>/dev/null
 }
-esta() { quiero=$(objetivo); [ -n "$quiero" ] && [ "$(publicado)" = "$quiero" ]; }
+igual_sin() {  # con SIN: ¿lo publicado solo se diferencia de main dentro de esa carpeta?
+  local pub
+  pub=$(curl -fsS -H 'Cache-Control: no-cache' "$url?t=$(date +%s%N)" 2>/dev/null | jq -r --arg k "$clave" '.[$k].commit // empty' 2>/dev/null)
+  [ -n "$pub" ] || return 1
+  git fetch -q --depth=1 origin "$pub" 2>/dev/null || return 1
+  git fetch -q --depth=1 origin main 2>/dev/null || return 1
+  git diff --quiet "$pub" FETCH_HEAD -- "$carpeta" ":(exclude)$SIN"
+}
+esta() {
+  quiero=$(objetivo)
+  if [ -n "${SIN:-}" ] && igual_sin; then return 0; fi
+  [ -n "$quiero" ] && [ "$(publicado)" = "$quiero" ]
+}
 pedir() {
   if [ -z "${HOOK:-}" ]; then echo "::warning::Sin el secreto CF_DEPLOY_HOOK_NCDATA: no se puede pedir el build."; return; fi
   if curl -fsS -X POST "$HOOK" > /dev/null; then echo "Build pedido a Cloudflare ($(date -u +%H:%M) UTC)."
