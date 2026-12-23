@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-20T17:19Z",
+ "actualizado": "2026-12-23T05:59Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -10,7 +10,8 @@
   "13": "2026-11-27T00:00Z",
   "14": "2026-12-04T00:00Z",
   "15": "2026-12-11T00:00Z",
-  "16": "2026-12-18T00:00Z"
+  "16": "2026-12-18T00:00Z",
+  "17": "2027-01-02T00:00Z"
  },
  "partidos": [
   {
@@ -1725,6 +1726,206 @@
    "bajas": {
     "ATA": 0,
     "NAP": 0
+   }
+  },
+  {
+   "id": "2027-01-02-CAG-GEN",
+   "fecha": "2027-01-02",
+   "hora_local": "12:30",
+   "hora_bogota": "06:30",
+   "utc": "2027-01-02T11:30Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "CAG",
+   "visitante": "GEN",
+   "estadio": "Unipol Domus",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.371,
+    0.3,
+    0.329
+   ],
+   "goles": 2.62,
+   "over25": 0.48,
+   "ambos": 0.567,
+   "corners": 8.33,
+   "amarillas": 4.15,
+   "marcador": [
+    "1-1",
+    0.139
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-23T05:58Z",
+   "alineacion": {
+    "CAG": "prevista (últimos 10)",
+    "GEN": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "CAG": 0,
+    "GEN": 0
+   }
+  },
+  {
+   "id": "2027-01-02-FIO-LAZ",
+   "fecha": "2027-01-02",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2027-01-02T14:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "FIO",
+   "visitante": "LAZ",
+   "estadio": "Stadio Artemio Franchi",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.257,
+    0.275,
+    0.468
+   ],
+   "goles": 2.84,
+   "over25": 0.535,
+   "ambos": 0.595,
+   "corners": 10.15,
+   "amarillas": 4.93,
+   "marcador": [
+    "1-1",
+    0.126
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-23T05:58Z",
+   "alineacion": {
+    "FIO": "prevista (últimos 10)",
+    "LAZ": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "FIO": 0,
+    "LAZ": 0
+   }
+  },
+  {
+   "id": "2027-01-02-TOR-VEN",
+   "fecha": "2027-01-02",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2027-01-02T14:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "TOR",
+   "visitante": "VEN",
+   "estadio": "Stadio Olimpico Grande Torino",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.451,
+    0.287,
+    0.262
+   ],
+   "goles": 2.9,
+   "over25": 0.548,
+   "ambos": 0.608,
+   "corners": 9.36,
+   "amarillas": 2.62,
+   "marcador": [
+    "1-1",
+    0.128
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-23T05:58Z",
+   "alineacion": {
+    "TOR": "prevista (últimos 10)",
+    "VEN": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "TOR": 0,
+    "VEN": 0
+   }
+  },
+  {
+   "id": "2027-01-02-ROM-FRO",
+   "fecha": "2027-01-02",
+   "hora_local": "18:00",
+   "hora_bogota": "12:00",
+   "utc": "2027-01-02T17:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "ROM",
+   "visitante": "FRO",
+   "estadio": "Olimpico",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.61,
+    0.204,
+    0.185
+   ],
+   "goles": 4.58,
+   "over25": 0.825,
+   "ambos": 0.797,
+   "corners": 12.71,
+   "amarillas": 3.84,
+   "marcador": [
+    "2-1",
+    0.079
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-23T05:58Z",
+   "alineacion": {
+    "ROM": "prevista (últimos 10)",
+    "FRO": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "ROM": 0,
+    "FRO": 0
+   }
+  },
+  {
+   "id": "2027-01-02-MON-MIL",
+   "fecha": "2027-01-02",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2027-01-02T19:45Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "MON",
+   "visitante": "MIL",
+   "estadio": "U-Power Stadium",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.266,
+    0.277,
+    0.457
+   ],
+   "goles": 2.94,
+   "over25": 0.556,
+   "ambos": 0.613,
+   "corners": 6.89,
+   "amarillas": 2.94,
+   "marcador": [
+    "1-1",
+    0.126
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-23T05:58Z",
+   "alineacion": {
+    "MON": "prevista (últimos 10)",
+    "MIL": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "MON": 0,
+    "MIL": 0
    }
   }
  ]

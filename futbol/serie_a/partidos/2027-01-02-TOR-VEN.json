@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-02-TOR-VEN",
+ "fuente": "espn",
+ "fuente_id": "401875042",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-02",
+  "hora_local": "15:00",
+  "hora_bogota": "09:00",
+  "utc": "2027-01-02T14:00:00Z",
+  "local": "TOR",
+  "visitante": "VEN",
+  "estadio": "Stadio Olimpico Grande Torino",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "TOR": [],
+  "VEN": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

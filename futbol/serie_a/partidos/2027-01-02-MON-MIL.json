@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-02-MON-MIL",
+ "fuente": "espn",
+ "fuente_id": "401874986",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-02",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2027-01-02T19:45:00Z",
+  "local": "MON",
+  "visitante": "MIL",
+  "estadio": "U-Power Stadium",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "MON": [],
+  "MIL": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

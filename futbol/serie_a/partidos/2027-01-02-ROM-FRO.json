@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-02-ROM-FRO",
+ "fuente": "espn",
+ "fuente_id": "401875076",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-02",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2027-01-02T17:00:00Z",
+  "local": "ROM",
+  "visitante": "FRO",
+  "estadio": "Olimpico",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "ROM": [],
+  "FRO": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
