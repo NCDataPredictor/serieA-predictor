@@ -208,13 +208,13 @@ necesita parámetros distintos, versionarlos (`MODEL_VERSION`) y separar unidade
   primer partido de la jornada (pedido del 26-nov, PR champions #18); la Serie A, desde las 19:00 de la víspera
   (`HORA_PICKS`). Para la Premier usar la regla de la Champions (`HORA_PUBLICAR_UTC = 11`) salvo que Nicolas diga
   otra cosa. Antes de esa hora el partido sale con probabilidades, sin picks, sin líneas de casa y sin soñadora.
-- **Soñadora por partido** (`futbol/sonador.py`, 23-dic, igual en las tres ligas): de cada partido 1-2 picks (3 si hay mucho
-  valor, ninguno si no hay margen) de equipo, total o jugador cuya línea está lejos de la proyección Y del promedio
-  reciente: margen (media - línea) / √media ≥ 0,5, cuota real 1,20–1,60, EV ≥ −5 %. Con el mejor de cada partido, la
-  combinada del día (`patas`, hasta 5); los demás van en `resto`. **Congelada** al empezar el primer partido del día.
+- **Soñadora por partido** (`futbol/sonador.py`, 23-dic, igual en las tres ligas): de cada partido, todas las líneas con
+  valor claro (ninguna, una o varias; una por estadística) de equipo, total o jugador, lejos de la proyección Y del
+  promedio reciente: margen (media - línea) / √media ≥ 1, cuota real 1,15–1,60, EV ≥ −3 %. Juntas son la combinada del
+  día (`patas`, mínimo 2; si solo hay una va en `resto`). **Congelada** al empezar el primer partido del día.
   Un partido empezado queda congelado (lo publicado es lo que se evalúa). `recuento.py` liquida la combinada y cada pick.
-  Prueba con 128 partidos (2026-11-22 al 2026-12-21): 188 de 245 picks (76,7 %, decía 75,4 %), −0,7 u; combinada 9 de 25, −4,7 u.
-  Por liga: Premier 80 % (+3,6 u), Champions 81 % (+3,4 u), Serie A 68 % (−7,7 u). Las reglas se eligieron con esos
+  Prueba con 128 partidos (2026-11-22 al 2026-12-21): 84 de 104 picks (80,8 %, decía 78,9 %), +2,3 u; combinada 5 de 18, −7,0 u.
+  Por liga: Premier 27 de 35 (−0,4 u), Champions 46 de 53 (+4,5 u), Serie A 11 de 16 (−1,7 u). Las reglas se eligieron con esos
   mismos partidos: volver a medir con los nuevos.
 
 ### 6.4 Antes de publicar picks con dinero
