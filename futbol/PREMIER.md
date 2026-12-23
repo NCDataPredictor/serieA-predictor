@@ -106,7 +106,7 @@ premier-league-predictor/
 | `futbol/recuento.py` | `WEB = {"premier": "premier"}`, default `premier`. |
 | `futbol/avisos_futbol.py` | `LIGAS = {"premier": {"tag": "premier", "nombre": "Premier League", "emoji": "⚽"}}` (o 🦁), textos de prueba y URL `premier/`. |
 | `futbol/backtest.py` | `choices` de liga (sale de `B.LIGAS`). |
-| `futbol/sonador.py` | Solo el docstring; las reglas se quedan (§6.3). |
+| `futbol/sonador.py` | Igual en las tres ligas (§6.3). |
 | Workflows | `futbol/premier`, `docs/premier`, `concurrency: jornada-premier`, nombre "Jornada Premier (nube)". |
 
 ### 3.2 Parámetros (`futbol/modelo/params.py`)
@@ -208,11 +208,14 @@ necesita parámetros distintos, versionarlos (`MODEL_VERSION`) y separar unidade
   primer partido de la jornada (pedido del 26-nov, PR champions #18); la Serie A, desde las 19:00 de la víspera
   (`HORA_PICKS`). Para la Premier usar la regla de la Champions (`HORA_PUBLICAR_UTC = 11`) salvo que Nicolas diga
   otra cosa. Antes de esa hora el partido sale con probabilidades, sin picks, sin líneas de casa y sin soñadora.
-- **Soñadora** (`futbol/sonador.py`): una combinada por día de partidos, cuota total 50–200, patas con p ≥ 60 % y
-  cuota 1,15–3,0, máx. 2 patas por partido (una de equipo y otra de jugador), props solo de jugadores con
-  titularidad ≥ 75 %, como mucho la mitad a "Menos de", máx. 20 patas. **Congelada** al empezar el primer partido
-  del día; nunca se reemplaza una ya publicada. Récord en Rendimiento con las 5 últimas jornadas visibles
-  (`DREAM_PAST_MAX`) y todas en el total. Un partido empezado queda congelado (lo publicado es lo que se evalúa).
+- **Soñadora por partido** (`futbol/sonador.py`, 23-dic, igual en las tres ligas): de cada partido 1-2 picks (3 si hay mucho
+  valor, ninguno si no hay margen) de equipo, total o jugador cuya línea está lejos de la proyección Y del promedio
+  reciente: margen (media - línea) / √media ≥ 0,5, cuota real 1,20–1,60, EV ≥ −5 %. Con el mejor de cada partido, la
+  combinada del día (`patas`, hasta 5); los demás van en `resto`. **Congelada** al empezar el primer partido del día.
+  Un partido empezado queda congelado (lo publicado es lo que se evalúa). `recuento.py` liquida la combinada y cada pick.
+  Prueba con 128 partidos (2026-11-22 al 2026-12-21): 188 de 245 picks (76,7 %, decía 75,4 %), −0,7 u; combinada 9 de 25, −4,7 u.
+  Por liga: Premier 80 % (+3,6 u), Champions 81 % (+3,4 u), Serie A 68 % (−7,7 u). Las reglas se eligieron con esos
+  mismos partidos: volver a medir con los nuevos.
 
 ### 6.4 Antes de publicar picks con dinero
 
