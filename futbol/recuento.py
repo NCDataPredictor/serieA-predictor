@@ -142,6 +142,8 @@ def main(liga):
     with open(f_acum, "w", encoding="utf-8") as fh:
         json.dump(acum, fh, ensure_ascii=False, indent=1)
 
+    sonador = _sonador(liga, dd, hist)
+
     picks = sorted(acum["picks"].values(), key=lambda x: (x["fecha"], x["id"]), reverse=True)
     por = lambda campo: {k: _resumen(v) for k, v in sorted(_grupo(picks, campo).items())}
     partidos = sorted(acum["partidos"].values(), key=lambda x: x["fecha"])
@@ -158,12 +160,60 @@ def main(liga):
     out = {"actualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "resumen": _resumen(picks),
            "errores_cuota": _resumen([x for x in picks if x.get("error_cuota")]),
            "por_stat": por("stat"), "por_casa": por("casa"), "por_fecha": por("fecha"),
-           "calibracion_1x2": cal, **_jornadas(picks, list(reversed(partidos)))}
+           "calibracion_1x2": cal, **_jornadas(picks, list(reversed(partidos))), "sonador": sonador}
     with open(os.path.join(dd, "recuento.json"), "w", encoding="utf-8") as fh:
         json.dump(out, fh, ensure_ascii=False, separators=(",", ":"))
     r = out["resumen"]
     print(f"Recuento {liga}: {r['n']} picks liquidados, {r['ganados']} ganados, {r['unidades']:+} u (ROI {r['roi']}); "
           f"{cal['n']} partidos en la calibración del 1X2")
+
+
+def _liquidar_varias(patas, hist):
+    """Liquida unas patas y su combinada: (patas con resultado, estado, cuota final, unidades). Una pata "no jugó" se
+    anula (cuota 1); la combinada se gana si todas las demás se ganan."""
+    out = []
+    for k in patas:
+        h = hist.get(k["id"])
+        r = liquidar(k, h) if h else None
+        out.append({**k, **(r or {"estado": "pendiente", "real": None})})
+    est = [k["estado"] for k in out]
+    cuota = math.prod(k["cuota"] for k in out if k["estado"] != "nulo")
+    estado = "perdida" if "perdido" in est else "pendiente" if "pendiente" in est else "nula" if est and set(est) == {"nulo"} else "ganada"
+    return out, estado, round(cuota, 2), round(cuota - 1, 2) if estado == "ganada" else -1.0 if estado == "perdida" else None
+
+
+def _sonador(liga, dd, hist):
+    """Liquida las soñadoras congeladas (index.json["sonador"]) y las guarda en futbol/<liga>/recuento/sonador.json,
+    porque index.json las pierde cuando cambia la jornada. Desde el 23-dic son "por partido" (estilo "proyeccion"):
+    `patas` es la combinada del día y `resto` los demás picks; cada pick cuenta además suelto, a 1 unidad."""
+    f = os.path.join(RAIZ, "futbol", liga, "recuento", "sonador.json")
+    acum = _cargar(f, {})
+    idx = _cargar(os.path.join(dd, "index.json"), {})
+    for fecha, s in (idx.get("sonador") or {}).items():
+        viejo = acum.get(fecha) or {}
+        if not s.get("congelado") or (viejo.get("estado") and not _falta(viejo)):
+            continue
+        patas, estado, cuota, u = _liquidar_varias(s["patas"], hist)
+        x = {**{c: s.get(c) for c in ("cuota", "p", "ev", "n", "armado")}, "fecha": fecha, "patas": patas,
+             "estado": estado, "cuota_final": cuota, "ganadas": sum(k["estado"] == "ganado" for k in patas), "u": u}
+        if s.get("estilo"):
+            resto = _liquidar_varias(s.get("resto") or [], hist)[0]
+            todas = _liquidar_varias(s["patas"] + (s.get("resto") or []), hist)
+            if not patas:   # un solo partido con picks: ese día no hay combinada
+                x.update(estado="sin combinada", u=None)
+            x.update(estilo=s["estilo"], resto=resto, todas={**s["todas"], "estado": todas[1], "cuota_final": todas[2], "u": todas[3]})
+        acum[fecha] = x
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    with open(f, "w", encoding="utf-8") as fh:
+        json.dump(acum, fh, ensure_ascii=False, indent=1)
+    return sorted(acum.values(), key=lambda x: x["fecha"], reverse=True)
+
+
+def _falta(x):
+    """¿Queda algún pick por liquidar? Las de antes del 23-dic se cierran con la primera pata perdida."""
+    if not x.get("estilo"):
+        return x["estado"] == "pendiente"
+    return any(k["estado"] == "pendiente" for k in x["patas"] + x["resto"])
 
 
 def _jkey(x):

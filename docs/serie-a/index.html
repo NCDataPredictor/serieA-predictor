@@ -796,6 +796,26 @@ table.tpos tbody tr { animation: tp-in .35s ease both; animation-delay: calc(var
 .jr-chip { display: inline-flex; align-items: center; gap: 5px; font: 500 12px var(--mono); padding: 4px 9px; border-radius: 999px; background: var(--soft); border: 1px solid var(--line) }
 .jr-chip .ico { width: 13px; height: 13px }
 .jr-h { margin: 16px 0 6px; display: flex; align-items: baseline; gap: 8px; font-size: 15px }
+/* soñadora por partido */
+.sn-dia { margin: 14px 0 18px } .sn-dia > h3 { margin: 0 0 8px; font-size: 18px }
+.sn-top, .sn-games { display: grid; gap: 10px; margin-bottom: 12px }
+.sn-sum { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 16px; align-items: center; padding: 12px 14px }
+.sn-sum.main { border-color: var(--accent) } .sn-sum h3 { margin: 0; font-size: 17px } .sn-sum .btn { grid-column: 1 / -1; justify-self: start }
+.sn-nums { display: flex; gap: 16px } .sn-nums > span { display: grid; justify-items: end } .sn-nums b { font: 600 20px var(--mono) }
+.sn-game { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px 4px }
+.sn-game h4 { margin: 0 0 2px; font-size: 15px } .sn-game h4 a { color: inherit; text-decoration: none }
+.sn-legs { list-style: none; margin: 0; padding: 0; font-size: 13.5px }
+.sn-legs li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 2px 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line) }
+.sn-legs li:last-child { border-bottom: 0 } .sn-legs .sub { display: block } .sn-legs .q { font: 600 14px var(--mono); text-align: right }
+.sn-b { all: unset; box-sizing: border-box; cursor: pointer; display: inline; line-height: 1.5; border-radius: 6px; padding: 2px 4px; margin: -2px -4px; color: var(--ink) }
+.sn-b > span:first-of-type { text-decoration: underline dotted; text-decoration-color: var(--muted); text-underline-offset: 3px }
+.sn-b:hover, .sn-b:focus-visible { background: var(--accent-soft) } .sn-b:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
+.sn-b .sn-i { margin-left: 5px } .sn-b .sn-i svg { width: 14px; height: 11px; vertical-align: -1px } .sn-b[aria-busy="true"] { opacity: .6; cursor: progress }
+.sn-st { color: var(--accent); margin-right: 6px }
+.sn-past { padding: 10px 14px; margin-top: 8px } .sn-past summary { cursor: pointer; display: flex; gap: 10px; align-items: center; flex-wrap: wrap } .sn-past summary .tag { margin-left: auto } .sn-past[open] summary { margin-bottom: 10px }
+/* en el celular el botón queda en solo el +, para que el pick quepa */
+@media (max-width: 520px) { .sn-legs .cmb .t { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) } }
+@media (min-width: 900px) { .sn-top, .sn-games { grid-template-columns: 1fr 1fr; align-items: start } }
 @media (max-width: 520px) { .jr-k { width: 100%; order: 3 } .jr-cv { order: 2 } }
 @media (prefers-reduced-motion: reduce) { .jr-cv::before, .jr-bar i { transition: none } }
 </style>
@@ -961,7 +981,7 @@ $("#theme-btn").onclick = () => {
 };
 
 /* ---------- datos ---------- */
-let IDX = null;
+let IDX = null, RC = null;   // RC: recuento de picks y soñadoras ya jugadas
 const CACHE = {};
 async function getJSON(u) { const r = await fetch(u, {cache: "no-cache"}); if (!r.ok) throw new Error(u + " " + r.status); return r.json(); }
 async function partido(id) { return CACHE[id] || (CACHE[id] = prepTarj(await getJSON("data/" + encodeURIComponent(id) + ".json"))); }
@@ -1099,7 +1119,7 @@ function setupTicker() {
 }
 
 async function init() {
-  try { [IDX] = await Promise.all([getJSON("data/index.json"), resultados()]); }
+  try { [IDX, RC] = await Promise.all([getJSON("data/index.json"), getJSON("data/recuento.json").catch(() => null), resultados()]); }
   catch (e) { $("#app").innerHTML = `<p class="empty">Todavía no hay jornada publicada.</p>`; return; }
   $("#demo").hidden = !IDX.ejemplo;
   $("#foot").innerHTML = `Modelo ${esc(IDX.version)} · ${esc(IDX.temporada)} · actualizado ${esc((IDX.actualizado || "").replace("T", " "))} UTC · horas en Bogotá (UTC−5). Probabilidades del modelo antes de mezclarlas con la casa; cuota justa = 1 / probabilidad.`;
@@ -1205,6 +1225,7 @@ function inicio() {
   <div id="picks"></div>
   <div class="section" style="margin-top:28px"><h2>${ic("tarjetas")}Errores de cuota</h2><span class="eyebrow">línea de la casa lejos de lo que pasa en la cancha</span></div>
   <div id="errores"></div>` : ""}
+  ${sonadoraHTML()}
   ${jug.length ? plegable("jugados", `<h2>${ic("goles")}Ya jugados</h2><span class="eyebrow" id="jug-resumen">${jug.length} partido${jug.length > 1 ? "s" : ""}</span>`, jugadosCards(jug) + `<div id="picks-jugados"></div>`) : ""}`;
   bindPlegables($("#app"));
   if (jug.length) picksJugados(jug);
@@ -1222,6 +1243,66 @@ function inicio() {
     bindPicks($("#app"), rows);
   });
 }
+/* ---------- Soñadora por partido (23-dic, pedido de Nicolas; build: futbol/sonador.py) ----------
+   Partido a partido, 1 o 2 líneas que la casa ofrece lejos de lo que proyecta el modelo; las mejores de cada partido
+   forman la combinada del día. Cada pick se toca y abre el mismo gráfico de "Se cumplió" de los picks, con botón a la ficha
+   del jugador; los datos del partido se cargan al tocar. */
+const snLeg = k => `<button type="button" class="sn-b" data-snleg="${reg(k)}" title="Ver sus últimos partidos">${ic(k.stat)}<span>${esc(pickTxt(k))}</span><span class="sn-i" aria-hidden="true">${ICO_BARS}</span></button>`;
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-snleg]"); if (!b) return;
+  e.preventDefault();
+  const k = REG[+b.dataset.snleg]; if (!k || !k.id) return;
+  b.setAttribute("aria-busy", "true");
+  let d = null; try { d = await partido(k.id); } catch (err) { d = null; }
+  b.removeAttribute("aria-busy");
+  if (!d) { abrirGrafico({eyebrow: k.game || "", titulo: pickTxt(k), linea: k.linea, lado: k.lado, grupos: null}); return; }
+  const cfg = cfgPick(k) || {titulo: pickTxt(k), linea: k.linea, lado: k.lado, grupos: null};
+  if (k.p_modelo == null && k.p != null) cfg.modelo = k.p;
+  if (k.tipo !== "equipo") { const [t, j] = buscarJugador(d, k.jugador);
+    if (j) cfg.extra = `<p style="margin-top:12px"><button type="button" class="jmk" style="margin:0" data-jug="${reg({d, t, j})}">Ver la ficha de ${esc(j.nombre)} →</button></p>`; }
+  cfg.extra = (cfg.extra || "") + `<p class="note" style="margin-top:10px"><a href="#${esc(k.id)}" data-close>Ver el partido ${esc(d.match.local)} – ${esc(d.match.visitante)} →</a></p>`;
+  abrirGrafico(cfg);
+});
+const snSg = u => (u >= 0 ? "+" : "") + (+u).toFixed(2) + " u";
+const snRes = k => k.estado === "ganado" ? `<span class="tag ok">✓ ${esc(k.real)}</span>` : k.estado === "perdido" ? `<span class="tag hot">✗ ${esc(k.real)}</span>` : `<span class="tag">${k.estado === "nulo" ? "no jugó" : "pendiente"}</span>`;
+const snEst = e => `<span class="tag ${e === "ganada" ? "ok" : e === "perdida" ? "hot" : ""}">${esc(e)}</span>`;
+function snDia(s) {   // picks del día agrupados por partido; ★ = va en la combinada del día
+  const ks = [...s.patas.map(k => ({...k, estrella: true})), ...(s.resto || [])].map(k => ({...k, key: pickKey(k)})), por = new Map();
+  ks.forEach(k => por.set(k.id, [...(por.get(k.id) || []), k]));
+  return `<div class="sn-games">${[...por].sort((a, b) => (a[1][0].hora || "").localeCompare(b[1][0].hora || "")).map(([id, xs]) => `<div class="sn-game"><h4><a href="#${esc(id)}">${esc(xs[0].game)}</a>${xs[0].hora ? ` <span class="sub">${esc(xs[0].hora)}</span>` : ""}</h4>
+    <ul class="sn-legs">${xs.map(k => `<li><span>${k.estrella && s.estilo ? `<span class="sn-st" role="img" aria-label="En la combinada del día">★</span>` : ""}${snLeg(k)}
+      ${k.media != null ? `<span class="sub"><b>Proyección ${f1(k.media)}</b>${k.prom != null ? ` · promedio reciente ${f1(k.prom)}` : ""}</span>` : ""}</span>
+      <span class="q">${(+k.cuota).toFixed(2)}<span class="sub">prob. ${pct(k.p)}</span></span>${k.estado ? snRes(k) : btnCmb(reg(k))}</li>`).join("")}</ul></div>`).join("")}</div>`;
+}
+function snSeguimiento() {
+  const H = ((RC && RC.sonador) || []).filter(s => s.estilo); if (!H.length) return "";
+  const c = H.filter(s => s.u != null), ks = H.flatMap(s => [...s.patas, ...s.resto]).filter(k => k.estado === "ganado" || k.estado === "perdido"), g = ks.filter(k => k.estado === "ganado").length;
+  const suma = xs => snSg(xs.reduce((a, x) => a + x.u, 0));
+  return `<h3 style="margin:18px 0 4px">Seguimiento</h3><p class="note" style="margin-top:0">Combinada del día: <b>${c.filter(s => s.estado === "ganada").length} de ${c.length}</b> · ${suma(c)}. Picks sueltos: <b>${g} de ${ks.length}</b>${ks.length ? ` (${pct(g / ks.length)}) · ${suma(ks)}` : ""}. A 1 unidad cada uno.</p>
+    ${H.slice(0, 5).map(s => { const xs = [...s.patas, ...s.resto];
+      return `<details class="card sn-past"><summary><b>${esc(fecha(s.fecha))}</b><span class="sub">${xs.filter(k => k.estado === "ganado").length} de ${xs.length} picks${s.patas.length ? ` · combinada a ${s.cuota.toFixed(2)}` : ""}</span>${snEst(s.estado)}</summary>${snDia(s)}</details>`; }).join("")}`;
+}
+function sonadoraHTML() {
+  const S = IDX.sonador || {}, hechas = new Set(((RC && RC.sonador) || []).map(x => x.fecha)), dias = Object.keys(S).filter(f => !hechas.has(f)).sort();
+  const reglas = `Partido a partido, 1 o 2 líneas de equipo, del total o de jugador (Más o Menos) que la casa ofrece lejos de lo que proyecta el modelo y del promedio reciente. Si casi coinciden, el partido se salta. Solo con cuota real, entre 1.20 y 1.60. Se actualiza hasta que empieza el primer partido del día y ahí queda congelada. En la prueba con 128 partidos ya jugados de las tres ligas pasaron 77 de cada 100 picks, y a esas cuotas eso es empatar con la casa.`;
+  const suma = (t, sub, x, atr, main) => `<div class="card sn-sum${main ? " main" : ""}"><div><h3>${t}</h3><span class="sub">${sub}</span></div>
+    <div class="sn-nums"><span><b>${x.cuota.toFixed(2)}</b><span class="sub">cuota</span></span><span><b>${pct(x.p, x.p < 0.1 ? 1 : 0)}</b><span class="sub">prob.</span></span></div><button type="button" class="btn" ${atr}>Pasarla a Mi combinada</button></div>`;
+  const cuerpo = (dias.length ? dias.map(f => { const s = S[f], no = w => (s.saltados || []).filter(x => x.por === w).map(x => esc(x.game)).join(", ");
+      return `<div class="sn-dia"><h3>${esc(fecha(f))}${s.congelado ? ' <span class="tag">congelada</span>' : ""}</h3>
+        <div class="sn-top">${s.patas.length ? suma("Combinada del día" + (s.estilo ? " ★" : ""), s.estilo ? "la mejor de cada partido, hasta 5" : `${s.n} patas`, s, `data-sn="${esc(f)}"`, true) : ""}
+          ${s.todas && s.patas.length && s.todas.n > s.n ? suma("Todos juntos", `${s.todas.n} picks: mucha cuota, casi nunca entra`, s.todas, `data-sn="${esc(f)}" data-snt="1"`) : ""}</div>
+        ${snDia(s)}
+        ${s.estilo && !s.patas.length ? `<p class="note">Solo un partido tiene picks, así que este día no hay combinada.</p>` : ""}
+        ${no("margen") ? `<p class="note">Sin valor (la proyección casi iguala las líneas): ${no("margen")}.</p>` : ""}
+        ${no("cuotas") ? `<p class="note">Sin cuotas de la casa todavía: ${no("cuotas")}.</p>` : ""}</div>`; }).join("") + `<p class="note">Confirma cada cuota en tu casa: pudo moverse. Dos picks del mismo partido se pagan como "Bet Builder" y la casa puede dar menos que la multiplicación.</p>`
+    : `<div class="card callout">Todavía no hay soñadora: sale junto con los picks de la jornada, cuando la casa tiene líneas claramente lejos de la proyección.</div>`) + snSeguimiento();
+  return plegable("sonadora", `<h2>${ic("over")}Soñadora por partido</h2><span class="eyebrow">${dias.length ? dias.length + (dias.length === 1 ? " día" : " días") : "por día"} · equipo, totales y jugadores</span>`, `<p class="note" style="margin-top:-6px">${reglas}</p>` + cuerpo);
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-sn]"); if (!b) return;
+  const s = (IDX.sonador || {})[b.dataset.sn]; if (!s) return;
+  MK_OPEN = false; combi.set([...s.patas, ...(b.dataset.snt ? s.resto : [])].map(k => legDe({...k, key: pickKey(k)}))); syncBotones(); abrirCombi(true);
+  const m = $("#cb-msg"); m.textContent = `Soñadora de ${fecha(b.dataset.sn)} en Mi combinada: cambia las cuotas por las de tu casa si se movieron.`; m.hidden = false; });
+
 const PLG_K = k => "sa-plg-" + k;
 const plegable = (k, cab, cuerpo) => `<details class="plg" data-plg="${k}" style="margin-top:28px"${store.get(PLG_K(k)) === "0" ? "" : " open"}>
   <summary class="section"><span class="sl">${cab}</span><span class="cv" aria-hidden="true"></span></summary>${cuerpo}</details>`;
