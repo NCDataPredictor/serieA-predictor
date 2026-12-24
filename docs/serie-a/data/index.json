@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2026-12-23T20:41Z",
+ "actualizado": "2026-12-24T01:30Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1758,7 +1758,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-23T20:39Z",
+   "cuotas_capturadas": "2026-12-24T01:27Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "GEN": "prevista (últimos 10)"
@@ -1798,7 +1798,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-23T20:39Z",
+   "cuotas_capturadas": "2026-12-24T01:27Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "LAZ": "prevista (últimos 10)"
@@ -1838,7 +1838,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-23T20:39Z",
+   "cuotas_capturadas": "2026-12-24T01:27Z",
    "alineacion": {
     "TOR": "prevista (últimos 10)",
     "VEN": "prevista (últimos 10)"
@@ -1878,7 +1878,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-23T20:39Z",
+   "cuotas_capturadas": "2026-12-24T01:27Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "FRO": "prevista (últimos 10)"
@@ -1918,7 +1918,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2026-12-23T20:39Z",
+   "cuotas_capturadas": "2026-12-24T01:27Z",
    "alineacion": {
     "MON": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
@@ -1926,6 +1926,206 @@
    "bajas": {
     "MON": 0,
     "MIL": 0
+   }
+  },
+  {
+   "id": "2027-01-03-INT-SAS",
+   "fecha": "2027-01-03",
+   "hora_local": "12:30",
+   "hora_bogota": "06:30",
+   "utc": "2027-01-03T11:30Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "INT",
+   "visitante": "SAS",
+   "estadio": "San Siro",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.713,
+    0.171,
+    0.116
+   ],
+   "goles": 4.19,
+   "over25": 0.779,
+   "ambos": 0.707,
+   "corners": 10.65,
+   "amarillas": 2.78,
+   "marcador": [
+    "2-1",
+    0.093
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-24T01:27Z",
+   "alineacion": {
+    "INT": "prevista (últimos 10)",
+    "SAS": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "INT": 0,
+    "SAS": 0
+   }
+  },
+  {
+   "id": "2027-01-03-COM-LEC",
+   "fecha": "2027-01-03",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2027-01-03T14:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "COM",
+   "visitante": "LEC",
+   "estadio": "Giuseppe Sinigaglia",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.681,
+    0.215,
+    0.104
+   ],
+   "goles": 2.74,
+   "over25": 0.509,
+   "ambos": 0.469,
+   "corners": 9.53,
+   "amarillas": 2.65,
+   "marcador": [
+    "1-0",
+    0.143
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-24T01:27Z",
+   "alineacion": {
+    "COM": "prevista (últimos 10)",
+    "LEC": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "COM": 0,
+    "LEC": 0
+   }
+  },
+  {
+   "id": "2027-01-03-UDI-ATA",
+   "fecha": "2027-01-03",
+   "hora_local": "15:00",
+   "hora_bogota": "09:00",
+   "utc": "2027-01-03T14:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "UDI",
+   "visitante": "ATA",
+   "estadio": "Stadio Friuli",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.261,
+    0.267,
+    0.472
+   ],
+   "goles": 3.21,
+   "over25": 0.613,
+   "ambos": 0.659,
+   "corners": 10.65,
+   "amarillas": 2.88,
+   "marcador": [
+    "1-1",
+    0.116
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-24T01:27Z",
+   "alineacion": {
+    "UDI": "prevista (últimos 10)",
+    "ATA": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "UDI": 0,
+    "ATA": 0
+   }
+  },
+  {
+   "id": "2027-01-03-PAR-NAP",
+   "fecha": "2027-01-03",
+   "hora_local": "18:00",
+   "hora_bogota": "12:00",
+   "utc": "2027-01-03T17:00Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "PAR",
+   "visitante": "NAP",
+   "estadio": "Ennio Tardini",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.151,
+    0.294,
+    0.555
+   ],
+   "goles": 2.06,
+   "over25": 0.341,
+   "ambos": 0.389,
+   "corners": 10.64,
+   "amarillas": 2.75,
+   "marcador": [
+    "0-1",
+    0.19
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-24T01:27Z",
+   "alineacion": {
+    "PAR": "prevista (últimos 10)",
+    "NAP": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "PAR": 0,
+    "NAP": 0
+   }
+  },
+  {
+   "id": "2027-01-03-BOL-JUV",
+   "fecha": "2027-01-03",
+   "hora_local": "20:45",
+   "hora_bogota": "14:45",
+   "utc": "2027-01-03T19:45Z",
+   "picks_salen": "2027-01-02T00:00Z",
+   "jornada": 17,
+   "local": "BOL",
+   "visitante": "JUV",
+   "estadio": "Renato Dall'Ara",
+   "derbi": null,
+   "arbitro": null,
+   "1x2": [
+    0.252,
+    0.313,
+    0.435
+   ],
+   "goles": 2.33,
+   "over25": 0.41,
+   "ambos": 0.5,
+   "corners": 9.68,
+   "amarillas": 3.05,
+   "marcador": [
+    "1-1",
+    0.145
+   ],
+   "n_picks": 0,
+   "ejemplo": false,
+   "n_errores": 0,
+   "cuotas_capturadas": "2026-12-24T01:27Z",
+   "alineacion": {
+    "BOL": "prevista (últimos 10)",
+    "JUV": "prevista (últimos 10)"
+   },
+   "bajas": {
+    "BOL": 0,
+    "JUV": 0
    }
   }
  ],

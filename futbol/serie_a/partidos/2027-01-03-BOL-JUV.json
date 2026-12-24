@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-03-BOL-JUV",
+ "fuente": "espn",
+ "fuente_id": "401875000",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-03",
+  "hora_local": "20:45",
+  "hora_bogota": "14:45",
+  "utc": "2027-01-03T19:45:00Z",
+  "local": "BOL",
+  "visitante": "JUV",
+  "estadio": "Renato Dall'Ara",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "BOL": [],
+  "JUV": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

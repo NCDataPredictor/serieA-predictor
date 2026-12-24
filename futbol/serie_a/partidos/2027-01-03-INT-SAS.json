@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-03-INT-SAS",
+ "fuente": "espn",
+ "fuente_id": "401874793",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-03",
+  "hora_local": "12:30",
+  "hora_bogota": "06:30",
+  "utc": "2027-01-03T11:30:00Z",
+  "local": "INT",
+  "visitante": "SAS",
+  "estadio": "San Siro",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "INT": [],
+  "SAS": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

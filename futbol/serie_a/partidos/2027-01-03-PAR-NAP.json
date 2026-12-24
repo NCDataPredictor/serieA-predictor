@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-03-PAR-NAP",
+ "fuente": "espn",
+ "fuente_id": "401875020",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-03",
+  "hora_local": "18:00",
+  "hora_bogota": "12:00",
+  "utc": "2027-01-03T17:00:00Z",
+  "local": "PAR",
+  "visitante": "NAP",
+  "estadio": "Ennio Tardini",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "PAR": [],
+  "NAP": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

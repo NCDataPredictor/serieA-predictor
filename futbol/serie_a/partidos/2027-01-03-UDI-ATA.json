@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-03-UDI-ATA",
+ "fuente": "espn",
+ "fuente_id": "401874770",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-03",
+  "hora_local": "15:00",
+  "hora_bogota": "09:00",
+  "utc": "2027-01-03T14:00:00Z",
+  "local": "UDI",
+  "visitante": "ATA",
+  "estadio": "Stadio Friuli",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "UDI": [],
+  "ATA": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}

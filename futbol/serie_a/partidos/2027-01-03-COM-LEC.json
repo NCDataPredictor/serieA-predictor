@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-03-COM-LEC",
+ "fuente": "espn",
+ "fuente_id": "401874830",
+ "match": {
+  "liga": "serie_a",
+  "temporada": "2026-27",
+  "jornada": 17,
+  "fecha": "2027-01-03",
+  "hora_local": "15:00",
+  "hora_bogota": "09:00",
+  "utc": "2027-01-03T14:00:00Z",
+  "local": "COM",
+  "visitante": "LEC",
+  "estadio": "Giuseppe Sinigaglia",
+  "neutral": false,
+  "competicion": "liga"
+ },
+ "contexto": {
+  "arbitro": null,
+  "arbitro_fotmob": null,
+  "clima": null
+ },
+ "alineaciones": {
+  "estado": null
+ },
+ "bajas": {
+  "COM": [],
+  "LEC": []
+ },
+ "cuotas": {
+  "casas": []
+ },
+ "props": {}
+}
