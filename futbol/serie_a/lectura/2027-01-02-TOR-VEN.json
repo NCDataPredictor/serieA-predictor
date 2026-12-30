@@ -1,0 +1,69 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Torino empuja con dos delanteros ante un Venezia que remata y no concreta.",
+ "como_juegan": {
+  "TOR": "Abate juega 3-5-2 directo con Ché Adams y Simeone. Viene de ganar 1-0 a Cagliari. Sin Ismajli, Mandragora ni Belghali.",
+  "VEN": "Nicola se arma en 3-5-2 y es de los que más contragolpea, con Yeboah y Akor Adams. Perdió 11 de 16. Juan Jesus está sancionado."
+ },
+ "desarrollo": "Torino irá por bandas y al área; Venezia esperará su contra. Los dos llegan, y el local tiene más gol.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "1X",
+   "por": "Venezia perdió 11 de 16"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Venezia remata mucho y Torino deja espacios"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "John Yeboah",
+   "equipo": "VEN",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "prueba en cada contra"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Giovanni Simeone",
+   "equipo": "TOR",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "vive en el área"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Ché Adams",
+   "equipo": "TOR",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "acompaña cada ataque"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Ché Adams",
+  "equipo": "TOR",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "6 goles, 2 en sus últimos 5"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}

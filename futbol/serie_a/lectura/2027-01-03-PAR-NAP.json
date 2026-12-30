@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Napoli tendrá la pelota; Parma, la paciencia.",
+ "como_juegan": {
+  "PAR": "Gilardino se cierra en 3-5-2 con 40% de posesión y vive del balón parado (35% de sus remates). Perdió 11 de 16 y marca muy poco.",
+  "NAP": "Allegri va con 3-4-3 y McTominay llegando al área. Domina y saca muchos córners, pero empató 6 de 16. Muchas bajas: De Bruyne, Rrahmani, Beukema, Buongiorno y Meret. Vuelve Di Lorenzo."
+ },
+ "desarrollo": "Ataque contra defensa durante muchos minutos, con centros y córners. Napoli es favorito en un marcador corto.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "2",
+   "por": "Parma casi no crea"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 2.5,
+   "por": "Parma se cierra y Napoli no golea"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "PAR",
+   "equipo": "PAR",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "de los peores ataques"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "NAP",
+   "equipo": "NAP",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 5.5,
+   "por": "asedio por fuera"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Scott McTominay",
+   "equipo": "NAP",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "llega siempre desde atrás"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Scott McTominay",
+  "equipo": "NAP",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en sus últimos dos"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Varela contra el orden de Milan: Monza puede hacer daño en casa.",
+ "como_juegan": {
+  "MON": "Juric juega 3-4-2-1 intenso y directo para Varela, que lleva 13 goles en 15 partidos. Viene de ganarles a Juventus y Venezia. Sin Birindelli.",
+  "MIL": "Amorim usa 3-4-2-1 con Pulisic y Cissé detrás de Gonçalo Ramos y Modrić manejando. Perdió solo un partido. Fuera Rabiot, Gabbia, Gila y Saelemaekers."
+ },
+ "desarrollo": "Milan tendrá la pelota y Monza saldrá rápido a buscar a Varela. El visitante es favorito, pero su defensa llega con bajas.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "X2",
+   "por": "Milan perdió 1 de 16"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Varela contra una zaga con bajas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Gustavo Varela",
+   "equipo": "MON",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "termina casi todas"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Gonçalo Ramos",
+   "equipo": "MIL",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "referencia del área"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "corners",
+   "lado": "under",
+   "linea": 8.5,
+   "por": "los dos sacan pocos"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Gustavo Varela",
+  "equipo": "MON",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "13 goles en 15 partidos"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}
