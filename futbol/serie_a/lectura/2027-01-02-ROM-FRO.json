@@ -1,0 +1,69 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "El partido con más goles de la jornada, según el modelo.",
+ "como_juegan": {
+  "ROM": "Gasperini vuelve a contar con Wesley y pone a Soulé y Dybala detrás de Malen, que lleva 14 goles. En casa golea, pero viene de tres derrotas seguidas. Sin Mancini ni Molina.",
+  "FRO": "Alvini no cambia: presión alta y transiciones. Sus partidos promedian 4,3 goles y viene de perder 6-2 con Lazio. Ghedjemis y Kvernadze encaran por fuera."
+ },
+ "desarrollo": "Partido de ida y vuelta y muchos espacios. Roma tiene más calidad para castigarlos, aunque Frosinone casi siempre marca.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "más calidad y en casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "los de Frosinone promedian 4,3"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Frosinone ataca en cualquier campo"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "ROM",
+   "equipo": "ROM",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 6.5,
+   "por": "ataque constante por fuera"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Donyell Malen",
+   "equipo": "ROM",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 3.5,
+   "por": "tendrá espacio todo el partido"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Donyell Malen",
+  "equipo": "ROM",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "14 goles en 15 partidos"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}

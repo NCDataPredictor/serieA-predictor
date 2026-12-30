@@ -1,0 +1,69 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "La Lazio invicta visita a una Fiorentina que encaja demasiado.",
+ "como_juegan": {
+  "FIO": "Vanoli pone a Mastantuono y Atta detrás de Pellegrino (7 goles). Remata bastante, pero perdió 10 de 16 partidos. Oulai está sancionado.",
+  "LAZ": "Gattuso no perdió en 16 jornadas (13 victorias). Defiende ordenado y sale con Isaksen, Noslin y Zaccagni, que marcó en sus últimos tres. Sin Šutalo."
+ },
+ "desarrollo": "Fiorentina tendrá que proponer y Lazio la esperará para correr. Favorece al visitante, con goles posibles de los dos lados.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "X2",
+   "por": "Lazio no ha perdido"
+  },
+  {
+   "tipo": "resultado",
+   "stat": "btts",
+   "lado": "si",
+   "por": "Fiorentina remata mucho en casa"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "tarjetas",
+   "lado": "over",
+   "linea": 3.5,
+   "por": "dos equipos intensos"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Mateo Pellegrino",
+   "equipo": "FIO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "todo el juego lo busca"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Franco Mastantuono",
+   "equipo": "FIO",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "prueba mucho desde fuera"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Mattia Zaccagni",
+  "equipo": "LAZ",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "tres partidos seguidos marcando"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Posesión de Como contra el bloque bajo de Lecce.",
+ "como_juegan": {
+  "COM": "Fàbregas tiene la pelota más que casi nadie (63%), con Nico Paz entre líneas y Douvikas de 9 (7 goles). Casi no recibe tarjetas. Falta Kean.",
+  "LEC": "Calabro, que ya dirige al equipo, apunta a 3-5-2 para cerrarse. Lecce perdió 11 de 16 y viene de un 1-5 con Inter; busca a Geubbels en largo."
+ },
+ "desarrollo": "Como moverá la pelota hasta encontrar a Paz; Lecce intentará que el partido sea largo y trabado. Clara ventaja local.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "1x2",
+   "lado": "1",
+   "por": "gran diferencia de juego"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "LEC",
+   "equipo": "LEC",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "le cuesta mucho marcar"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "COM",
+   "equipo": "COM",
+   "stat": "goles",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "Lecce encajó 5 en su último partido"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "LEC",
+   "equipo": "LEC",
+   "stat": "faltas",
+   "lado": "over",
+   "linea": 12.5,
+   "por": "pasará el partido corriendo atrás"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Nico Paz",
+   "equipo": "COM",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 2.5,
+   "por": "remata y lanza las faltas"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Nico Paz",
+  "equipo": "COM",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "5 goles y todo el juego pasa por él"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}

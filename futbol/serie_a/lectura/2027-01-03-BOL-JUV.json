@@ -1,0 +1,72 @@
+{
+ "escrita": "2026-12-30",
+ "titulo": "Partido táctico y de pocos goles, con Juve un poco mejor.",
+ "como_juegan": {
+  "BOL": "Palladino es de los que más pega y usa mucho el balón parado (30% de sus remates). Le faltan Pobega, sancionado, Orsolini, Ferguson y Dovbyk: arriba queda corto.",
+  "JUV": "Spalletti tiene más la pelota (54%) y a Woltemade en racha, con gol en sus últimos tres partidos. Viene de ganar 3-0 en Roma. Sin Locatelli ni Thuram."
+ },
+ "desarrollo": "Juventus manejará la pelota y Bologna cortará el ritmo con duelos. Un gol puede bastar.",
+ "lineas": [
+  {
+   "tipo": "resultado",
+   "stat": "doble",
+   "lado": "X2",
+   "por": "Bologna llega sin medio ataque"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "partido",
+   "equipo": "partido",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 2.5,
+   "por": "dos defensas por encima de los ataques"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "BOL",
+   "equipo": "BOL",
+   "stat": "goles",
+   "lado": "under",
+   "linea": 1.5,
+   "por": "faltan Orsolini, Ferguson y Dovbyk"
+  },
+  {
+   "tipo": "jugador",
+   "jugador": "Nick Woltemade",
+   "equipo": "JUV",
+   "stat": "remates",
+   "lado": "over",
+   "linea": 1.5,
+   "por": "la referencia de Juve"
+  },
+  {
+   "tipo": "equipo",
+   "jugador": "JUV",
+   "equipo": "JUV",
+   "stat": "corners",
+   "lado": "over",
+   "linea": 4.5,
+   "por": "más tiempo en campo rival"
+  }
+ ],
+ "me_arriesgo": {
+  "tipo": "jugador",
+  "jugador": "Nick Woltemade",
+  "equipo": "JUV",
+  "stat": "goles",
+  "lado": "over",
+  "linea": 0.5,
+  "por": "marcó en sus últimos tres"
+ },
+ "fuentes": [
+  {
+   "t": "Goal Italia (onces probables)",
+   "u": "https://www.goal.com/it/notizie/probabili-formazioni-serie-a-giornata-17-wesley-e-di-lorenzo-recuperati-rabiot-ancora-out-dybala-e-cisse-verso-una-maglia-da-titolare-yildiz-in-panchina/blteb82d4a88fc2770c"
+  },
+  {
+   "t": "Gianluca Di Marzio (bajas)",
+   "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  }
+ ]
+}
