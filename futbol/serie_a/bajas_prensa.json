@@ -1,0 +1,400 @@
+{
+ "actualizado": "2026-12-30T19:00:00Z",
+ "fuentes": [
+  "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+ ],
+ "equipos": {
+  "CAG": [
+   {
+    "nombre": "Mattia Felici",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Luca Liteta",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Raphael Kofler",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Yerry Mina",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "GEN": [
+   {
+    "nombre": "Lorenzo Colombo",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Junior Messias",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "FIO": [
+   {
+    "nombre": "Valdepeñas",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Fabiano Parisi",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Christ Inao Oulaï",
+    "motivo": "sancion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "LAZ": [
+   {
+    "nombre": "Josip Šutalo",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "TOR": [
+   {
+    "nombre": "Rafik Belghali",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Ardian Ismajli",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Rolando Mandragora",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "VEN": [
+   {
+    "nombre": "Marin Šverko",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Bartol Franjić",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Juan Jesus",
+    "motivo": "sancion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "ROM": [
+   {
+    "nombre": "Gianluca Mancini",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Nahuel Molina",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "MON": [
+   {
+    "nombre": "Cyril Ngonge",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Samuele Birindelli",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "MIL": [
+   {
+    "nombre": "Alexis Saelemaekers",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Matteo Gabbia",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Samuel Chukwueze",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Adrien Rabiot",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Mario Gila",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "INT": [
+   {
+    "nombre": "Federico Dimarco",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "SAS": [
+   {
+    "nombre": "Ismaël Koné",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Leysen",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Daniel Boloca",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Vasilije Adžić",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Domenico Berardi",
+    "motivo": "sancion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "COM": [
+   {
+    "nombre": "Moise Kean",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "LEC": [
+   {
+    "nombre": "Ivan Ilić",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Santiago Pierotti",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Omri Gandelman",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "UDI": [
+   {
+    "nombre": "Keinan Davis",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "ATA": [
+   {
+    "nombre": "Isak Hien",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Marco Carnesecchi",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "PAR": [
+   {
+    "nombre": "Diego Carlos",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Pontus Almqvist",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "NAP": [
+   {
+    "nombre": "Alex Meret",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Alessandro Buongiorno",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Sam Beukema",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Giovane",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Antonio Vergara",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Kevin De Bruyne",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Lorenzo Lucca",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Amir Rrahmani",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "BOL": [
+   {
+    "nombre": "Emil Holm",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Enem",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Martin Vitík",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Riccardo Orsolini",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Lewis Ferguson",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Artem Dovbyk",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Tommaso Pobega",
+    "motivo": "sancion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "JUV": [
+   {
+    "nombre": "Manuel Locatelli",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Khéphren Thuram",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Kamil Grabara",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Juan Cabal",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ]
+ }
+}

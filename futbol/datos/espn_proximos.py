@@ -10,8 +10,8 @@ jornada sigue simulando los partidos nuevos y el aviso "Alineaciones confirmadas
 
 Lo que ESPN no trae (comprobado el 3-dic-2026): bajas (su endpoint de lesiones sale vacío en fútbol), árbitro antes
 del partido y clima. No se inventan: si el archivo del partido ya existía (bajado de FotMob antes del bloqueo), se
-conservan su árbitro y su clima; si no, quedan vacíos. Bajas: la Premier las toma de FPL (fpl_bajas.py); en las ligas
-sin otra fuente, los partidos que ya se habían bajado de FotMob conservan sus bajas y los nuevos quedan sin bajas.
+conservan su árbitro y su clima; si no, quedan vacíos. Bajas: la Premier las toma de FPL (fpl_bajas.py) y la Serie A de
+la prensa (bajas_prensa.py); en las ligas sin otra fuente, los partidos que ya se habían bajado de FotMob conservan sus bajas y los nuevos quedan sin bajas.
 
 ESPN no da el número de jornada: se cuenta por equipo. Cada partido nuevo es la jornada siguiente a la última conocida
 de sus dos equipos (histórico + partidos/ + páginas publicadas), la mayor de las dos. Un partido aplazado que se juega
@@ -154,9 +154,20 @@ def alineacion_oficial(liga, fuente_id):
 
 
 # ------------------------------------------------------------------------------------------------------ bajas
-def _bajas(plant):
-    """Bajas de otra fuente si la liga tiene una (Premier: futbol/datos/fpl_bajas.py, la API del Fantasy). Sin fuente o
+def _bajas(liga, plant):
+    """Bajas de otra fuente si la liga tiene una (Premier: fpl_bajas.py, la API del Fantasy; Serie A: bajas_prensa.py). Sin fuente o
     si falla: None, y los partidos quedan sin bajas (decisión de Nicolas del 3-dic: mejor sin bajas que con viejas)."""
+    try:
+        from futbol.datos import bajas_prensa
+        b = bajas_prensa.bajas(liga, plant)
+        if b is not None:
+            print(f"Bajas de prensa: {sum(len(v) for v in b.values())} jugadores en {len(b)} equipos")
+            return b
+    except ImportError:
+        pass
+    except Exception as e:  # noqa: BLE001
+        print(f"::warning::bajas de prensa: {e}")
+        return {}
     try:
         from futbol.datos import fpl_bajas
     except ImportError:
@@ -209,7 +220,7 @@ def proximos(liga, dias=10, jornada=None):
             d = espn._cargar(f, [])
             hist.extend(d if isinstance(d, list) else [d])
     plant = espn.Plantillas(hist)
-    bajas = _bajas(plant)
+    bajas = _bajas(liga, plant)
     temp = espn._temporada(pend[0][4])
     os.makedirs(os.path.join(dir_liga, "partidos"), exist_ok=True)
     for pid, fecha, L, V, utc, ev, _ in [f for f in pend if js[f[0]] == j]:
