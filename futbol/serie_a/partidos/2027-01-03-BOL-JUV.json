@@ -48,13 +48,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "BOL-661761",
-    "nombre": "Riccardo Orsolini",
-    "motivo": "lesion",
-    "regreso": null,
-    "p_juega": 0.0
-   },
-   {
     "jugador": "BOL-888921",
     "nombre": "Lewis Ferguson",
     "motivo": "lesion",
@@ -74,6 +67,13 @@
     "motivo": "sancion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "BOL-1333066",
+    "nombre": "Rahim Alhassane",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ],
   "JUV": [

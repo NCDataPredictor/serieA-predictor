@@ -39,6 +39,13 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "MON-1481909",
+    "nombre": "Ebenezer Akinsanmiro",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ],
   "MIL": [
@@ -76,6 +83,20 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "MIL-688278",
+    "nombre": "Pervis Estupiñán",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "MIL-1163501",
+    "nombre": "Filippo Terracciano",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ]
  },

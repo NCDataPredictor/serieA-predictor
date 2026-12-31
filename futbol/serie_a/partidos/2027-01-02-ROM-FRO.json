@@ -39,6 +39,13 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "ROM-671203",
+    "nombre": "Mario Hermoso",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
    }
   ],
   "FRO": []

@@ -27,8 +27,8 @@
  "bajas": {
   "FIO": [
    {
-    "jugador": "FIO-prensa-Valdepeñas",
-    "nombre": "Valdepeñas",
+    "jugador": "FIO-1712399",
+    "nombre": "Valde",
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
@@ -46,6 +46,13 @@
     "motivo": "sancion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "FIO-875133",
+    "nombre": "Pote",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ],
   "LAZ": [
@@ -55,6 +62,27 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "LAZ-724196",
+    "nombre": "Danilho Doekhi",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "LAZ-1020963",
+    "nombre": "Nicolò Rovella",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
+   },
+   {
+    "jugador": "LAZ-1146500",
+    "nombre": "Matteo Cancellieri",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ]
  },

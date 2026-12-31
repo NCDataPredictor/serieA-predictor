@@ -46,6 +46,13 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "TOR-116555",
+    "nombre": "Duván Zapata",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ],
   "VEN": [
@@ -69,6 +76,13 @@
     "motivo": "sancion",
     "regreso": null,
     "p_juega": 0.0
+   },
+   {
+    "jugador": "VEN-975242",
+    "nombre": "Simon Sohm",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.5
    }
   ]
  },
