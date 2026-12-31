@@ -1,7 +1,11 @@
 {
- "actualizado": "2026-12-30T19:00:00Z",
+ "actualizado": "2026-12-30T21:12:00Z",
  "fuentes": [
-  "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333",
+  "https://sport.sky.it/calcio/serie-a/2026/12/30/serie-a-indisponibili-infortunati-squalificati-giornata-17",
+  "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
+  "https://www.fantamaster.it/infortunati-17-giornata-serie-a-le-novita-su-mina-wesley-davis-thuram-akinsanmiro-beukema-raspadori-e-carnesecchi/",
+  "https://www.bottadiculo.it/orsolini-convocato-di-lorenzo-ce-le-ultime-sui-recuperi-per-la-17a-giornata/"
  ],
  "equipos": {
   "CAG": [
@@ -28,6 +32,12 @@
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Kevin Carlos",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "GEN": [
@@ -46,7 +56,7 @@
   ],
   "FIO": [
    {
-    "nombre": "Valdepeñas",
+    "nombre": "Valde",
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
@@ -62,6 +72,12 @@
     "motivo": "sancion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Pote",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "LAZ": [
@@ -69,6 +85,24 @@
     "nombre": "Josip Šutalo",
     "motivo": "lesion",
     "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Doekhi",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Rovella",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
+   },
+   {
+    "nombre": "Cancellieri",
+    "motivo": "lesion",
+    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -90,6 +124,12 @@
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Zapata",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "VEN": [
@@ -110,6 +150,12 @@
     "motivo": "sancion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Sohm",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "ROM": [
@@ -121,6 +167,12 @@
    },
    {
     "nombre": "Nahuel Molina",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Hermoso",
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
@@ -137,6 +189,12 @@
     "nombre": "Samuele Birindelli",
     "motivo": "lesion",
     "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Akinsanmiro",
+    "motivo": "lesion",
+    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -169,6 +227,18 @@
     "nombre": "Mario Gila",
     "motivo": "lesion",
     "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Estupiñán",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
+   },
+   {
+    "nombre": "Filippo Terracciano",
+    "motivo": "lesion",
+    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -218,6 +288,12 @@
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Addai",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "LEC": [
@@ -237,6 +313,12 @@
     "nombre": "Omri Gandelman",
     "motivo": "lesion",
     "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Berisha",
+    "motivo": "lesion",
+    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -346,12 +428,6 @@
     "regreso": null
    },
    {
-    "nombre": "Riccardo Orsolini",
-    "motivo": "lesion",
-    "p_juega": 0,
-    "regreso": null
-   },
-   {
     "nombre": "Lewis Ferguson",
     "motivo": "lesion",
     "p_juega": 0,
@@ -367,6 +443,12 @@
     "nombre": "Tommaso Pobega",
     "motivo": "sancion",
     "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Alhassane",
+    "motivo": "lesion",
+    "p_juega": 0.5,
     "regreso": null
    }
   ],
