@@ -25,8 +25,52 @@
   "estado": null
  },
  "bajas": {
-  "TOR": [],
-  "VEN": []
+  "TOR": [
+   {
+    "jugador": "TOR-1231029",
+    "nombre": "Rafik Belghali",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOR-750880",
+    "nombre": "Ardian Ismajli",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "TOR-577911",
+    "nombre": "Rolando Mandragora",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ],
+  "VEN": [
+   {
+    "jugador": "VEN-prensa-Marin Šverko",
+    "nombre": "Marin Šverko",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "VEN-1072710",
+    "nombre": "Bartol Franjić",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "VEN-197352",
+    "nombre": "Juan Jesus",
+    "motivo": "sancion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ]
  },
  "cuotas": {
   "casas": []

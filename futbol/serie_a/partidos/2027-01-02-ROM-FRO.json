@@ -25,7 +25,22 @@
   "estado": null
  },
  "bajas": {
-  "ROM": [],
+  "ROM": [
+   {
+    "jugador": "ROM-588687",
+    "nombre": "Gianluca Mancini",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ROM-726345",
+    "nombre": "Nahuel Molina",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ],
   "FRO": []
  },
  "cuotas": {

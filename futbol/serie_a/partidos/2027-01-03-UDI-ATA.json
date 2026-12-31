@@ -25,8 +25,31 @@
   "estado": null
  },
  "bajas": {
-  "UDI": [],
-  "ATA": []
+  "UDI": [
+   {
+    "jugador": "UDI-724368",
+    "nombre": "Keinan Davis",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ],
+  "ATA": [
+   {
+    "jugador": "ATA-939780",
+    "nombre": "Isak Hien",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "ATA-1013021",
+    "nombre": "Marco Carnesecchi",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ]
  },
  "cuotas": {
   "casas": []
