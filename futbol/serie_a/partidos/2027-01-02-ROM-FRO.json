@@ -48,7 +48,15 @@
     "p_juega": 0.0
    }
   ],
-  "FRO": []
+  "FRO": [
+   {
+    "jugador": "FRO-1235421",
+    "nombre": "Anthony Oyono",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   }
+  ]
  },
  "cuotas": {
   "casas": []
