@@ -1,11 +1,12 @@
 {
- "actualizado": "2026-12-30T21:12:00Z",
+ "actualizado": "2027-01-01T12:23:00Z",
  "fuentes": [
   "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333",
   "https://sport.sky.it/calcio/serie-a/2026/12/30/serie-a-indisponibili-infortunati-squalificati-giornata-17",
+  "https://pazzidifanta.com/indisponibili/serie-a-infortunati-squalificati-diffidati-salta-17a-giornata-461739",
   "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-  "https://www.fantamaster.it/infortunati-17-giornata-serie-a-le-novita-su-mina-wesley-davis-thuram-akinsanmiro-beukema-raspadori-e-carnesecchi/",
-  "https://www.bottadiculo.it/orsolini-convocato-di-lorenzo-ce-le-ultime-sui-recuperi-per-la-17a-giornata/"
+  "https://www.fantamaster.it/squalificati-diffidati-17-giornata-seriea-2026-2027-elenco-completo/",
+  "https://www.fantamaster.it/conferenza-stampa-17-giornata-seriea-2026-2027-parole-tutti-allenatori/"
  ],
  "equipos": {
   "CAG": [
@@ -75,6 +76,12 @@
    },
    {
     "nombre": "Pote",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
+   },
+   {
+    "nombre": "João Mário",
     "motivo": "lesion",
     "p_juega": 0.5,
     "regreso": null
@@ -236,7 +243,7 @@
     "regreso": null
    },
    {
-    "nombre": "Filippo Terracciano",
+    "nombre": "Pietro Terracciano",
     "motivo": "lesion",
     "p_juega": 0.5,
     "regreso": null
@@ -356,6 +363,12 @@
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null
+   },
+   {
+    "nombre": "Sascha Britschgi",
+    "motivo": "lesion",
+    "p_juega": 0.5,
+    "regreso": null
    }
   ],
   "NAP": [
@@ -440,12 +453,6 @@
     "regreso": null
    },
    {
-    "nombre": "Tommaso Pobega",
-    "motivo": "sancion",
-    "p_juega": 0,
-    "regreso": null
-   },
-   {
     "nombre": "Alhassane",
     "motivo": "lesion",
     "p_juega": 0.5,
@@ -473,6 +480,14 @@
    },
    {
     "nombre": "Juan Cabal",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   }
+  ],
+  "FRO": [
+   {
+    "nombre": "Anthony Oyono",
     "motivo": "lesion",
     "p_juega": 0,
     "regreso": null

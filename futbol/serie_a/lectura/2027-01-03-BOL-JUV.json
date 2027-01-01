@@ -1,8 +1,8 @@
 {
- "escrita": "2026-12-30",
+ "escrita": "2027-01-01",
  "titulo": "Partido táctico y de pocos goles, con Juve un poco mejor.",
  "como_juegan": {
-  "BOL": "Palladino es de los que más pega y usa mucho el balón parado (30% de sus remates). Le faltan Pobega, sancionado, Orsolini, Ferguson y Dovbyk: arriba queda corto.",
+  "BOL": "Palladino es de los que más pega y usa mucho el balón parado (30% de sus remates). Le faltan Ferguson y Holm, y Dovbyk es muy dudoso; Pobega vuelve de su sanción y Orsolini está recuperado, aunque no al cien por cien.",
   "JUV": "Spalletti tiene más la pelota (54%) y a Woltemade en racha, con gol en sus últimos tres partidos. Viene de ganar 3-0 en Roma. Sin Locatelli ni Thuram."
  },
  "desarrollo": "Juventus manejará la pelota y Bologna cortará el ritmo con duelos. Un gol puede bastar.",
@@ -11,7 +11,7 @@
    "tipo": "resultado",
    "stat": "doble",
    "lado": "X2",
-   "por": "Bologna llega sin medio ataque"
+   "por": "Bologna llega sin Ferguson y con Dovbyk en duda"
   },
   {
    "tipo": "equipo",
@@ -29,7 +29,7 @@
    "stat": "goles",
    "lado": "under",
    "linea": 1.5,
-   "por": "faltan Orsolini, Ferguson y Dovbyk"
+   "por": "falta Ferguson y Dovbyk es muy dudoso"
   },
   {
    "tipo": "jugador",
@@ -67,6 +67,14 @@
   {
    "t": "Gianluca Di Marzio (bajas)",
    "u": "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333"
+  },
+  {
+   "t": "Sky Sport (bajas de la jornada)",
+   "u": "https://sport.sky.it/calcio/serie-a/2026/12/30/serie-a-indisponibili-infortunati-squalificati-giornata-17"
+  },
+  {
+   "t": "FantaMaster (onces probables)",
+   "u": "https://www.fantamaster.it/probabili-formazioni-17-giornata-seriea-titolari-ballottaggi-ultime-dai-campi/"
   }
  ]
 }
