@@ -39,13 +39,6 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
-   },
-   {
-    "jugador": "PAR-1693531",
-    "nombre": "Sascha Britschgi",
-    "motivo": "lesion",
-    "regreso": null,
-    "p_juega": 0.5
    }
   ],
   "NAP": [
@@ -87,13 +80,6 @@
    {
     "jugador": "NAP-169200",
     "nombre": "Kevin De Bruyne",
-    "motivo": "lesion",
-    "regreso": null,
-    "p_juega": 0.0
-   },
-   {
-    "jugador": "NAP-1212630",
-    "nombre": "Lorenzo Lucca",
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0

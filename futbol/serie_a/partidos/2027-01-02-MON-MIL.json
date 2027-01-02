@@ -41,8 +41,15 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "MON-1481909",
-    "nombre": "Ebenezer Akinsanmiro",
+    "jugador": "MON-1524139",
+    "nombre": "Lorenzo Lucchesi",
+    "motivo": "lesion",
+    "regreso": null,
+    "p_juega": 0.0
+   },
+   {
+    "jugador": "MON-822440",
+    "nombre": "Michael Folorunsho",
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.5
@@ -96,7 +103,7 @@
     "nombre": "Pietro Terracciano",
     "motivo": "lesion",
     "regreso": null,
-    "p_juega": 0.5
+    "p_juega": 0.0
    }
   ]
  },

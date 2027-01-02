@@ -41,13 +41,6 @@
     "p_juega": 0.0
    },
    {
-    "jugador": "BOL-1198712",
-    "nombre": "Martin Vitík",
-    "motivo": "lesion",
-    "regreso": null,
-    "p_juega": 0.0
-   },
-   {
     "jugador": "BOL-888921",
     "nombre": "Lewis Ferguson",
     "motivo": "lesion",
@@ -66,7 +59,7 @@
     "nombre": "Rahim Alhassane",
     "motivo": "lesion",
     "regreso": null,
-    "p_juega": 0.5
+    "p_juega": 0.0
    }
   ],
   "JUV": [

@@ -38,7 +38,7 @@
     "nombre": "Jayden Addai",
     "motivo": "lesion",
     "regreso": null,
-    "p_juega": 0.5
+    "p_juega": 0.0
    }
   ],
   "LEC": [
@@ -62,13 +62,6 @@
     "motivo": "lesion",
     "regreso": null,
     "p_juega": 0.0
-   },
-   {
-    "jugador": "LEC-1395728",
-    "nombre": "Medon Berisha",
-    "motivo": "lesion",
-    "regreso": null,
-    "p_juega": 0.5
    }
   ]
  },
