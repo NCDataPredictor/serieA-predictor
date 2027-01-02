@@ -1,12 +1,12 @@
 {
- "actualizado": "2027-01-01T12:23:00Z",
+ "actualizado": "2027-01-02T09:10:00Z",
  "fuentes": [
   "https://www.gianlucadimarzio.com/news-calcio/serie-a-probabili-formazioni-17-giornata-501333",
+  "https://www.tuttomercatoweb.com/serie-a/indisponibili-squalificati-serie-a-salta-17a-giornata-campionato-2308615",
+  "https://sport.sky.it/calcio/serie-a/2026/12/31/probabili-formazioni-serie-a-giornata-17-ultime-news",
   "https://sport.sky.it/calcio/serie-a/2026/12/30/serie-a-indisponibili-infortunati-squalificati-giornata-17",
-  "https://pazzidifanta.com/indisponibili/serie-a-infortunati-squalificati-diffidati-salta-17a-giornata-461739",
   "https://www.sosfanta.com/indisponibili-e-squalificati/tabella-indisponibili-seriea-fantacalcio-asta-infortunati-tempi-recupero-squalificati-diffidati/",
-  "https://www.fantamaster.it/squalificati-diffidati-17-giornata-seriea-2026-2027-elenco-completo/",
-  "https://www.fantamaster.it/conferenza-stampa-17-giornata-seriea-2026-2027-parole-tutti-allenatori/"
+  "https://www.tuttomercatoweb.com/probabili-formazioni/monza-milan-probabili-formazioni-rabiot-verra-rischiato-corsa-sostituirlo-2308644"
  ],
  "equipos": {
   "CAG": [
@@ -77,7 +77,7 @@
    {
     "nombre": "Pote",
     "motivo": "lesion",
-    "p_juega": 0.5,
+    "p_juega": 0,
     "regreso": null
    },
    {
@@ -103,7 +103,7 @@
    {
     "nombre": "Rovella",
     "motivo": "lesion",
-    "p_juega": 0.5,
+    "p_juega": 0,
     "regreso": null
    },
    {
@@ -199,7 +199,13 @@
     "regreso": null
    },
    {
-    "nombre": "Akinsanmiro",
+    "nombre": "Lorenzo Lucchesi",
+    "motivo": "lesion",
+    "p_juega": 0,
+    "regreso": null
+   },
+   {
+    "nombre": "Michael Folorunsho",
     "motivo": "lesion",
     "p_juega": 0.5,
     "regreso": null
@@ -245,7 +251,7 @@
    {
     "nombre": "Pietro Terracciano",
     "motivo": "lesion",
-    "p_juega": 0.5,
+    "p_juega": 0,
     "regreso": null
    }
   ],
@@ -299,7 +305,7 @@
    {
     "nombre": "Addai",
     "motivo": "lesion",
-    "p_juega": 0.5,
+    "p_juega": 0,
     "regreso": null
    }
   ],
@@ -320,12 +326,6 @@
     "nombre": "Omri Gandelman",
     "motivo": "lesion",
     "p_juega": 0,
-    "regreso": null
-   },
-   {
-    "nombre": "Berisha",
-    "motivo": "lesion",
-    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -362,12 +362,6 @@
     "nombre": "Pontus Almqvist",
     "motivo": "lesion",
     "p_juega": 0,
-    "regreso": null
-   },
-   {
-    "nombre": "Sascha Britschgi",
-    "motivo": "lesion",
-    "p_juega": 0.5,
     "regreso": null
    }
   ],
@@ -409,12 +403,6 @@
     "regreso": null
    },
    {
-    "nombre": "Lorenzo Lucca",
-    "motivo": "lesion",
-    "p_juega": 0,
-    "regreso": null
-   },
-   {
     "nombre": "Amir Rrahmani",
     "motivo": "lesion",
     "p_juega": 0,
@@ -435,12 +423,6 @@
     "regreso": null
    },
    {
-    "nombre": "Martin Vitík",
-    "motivo": "lesion",
-    "p_juega": 0,
-    "regreso": null
-   },
-   {
     "nombre": "Lewis Ferguson",
     "motivo": "lesion",
     "p_juega": 0,
@@ -455,7 +437,7 @@
    {
     "nombre": "Alhassane",
     "motivo": "lesion",
-    "p_juega": 0.5,
+    "p_juega": 0,
     "regreso": null
    }
   ],
