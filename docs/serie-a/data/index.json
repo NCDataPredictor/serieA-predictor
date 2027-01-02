@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2027-01-02T03:20Z",
+ "actualizado": "2027-01-02T06:08Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1758,7 +1758,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "GEN": "prevista (últimos 10)"
@@ -1798,7 +1798,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "LAZ": "prevista (últimos 10)"
@@ -1838,7 +1838,7 @@
    "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "TOR": "prevista (últimos 10)",
     "VEN": "prevista (últimos 10)"
@@ -1878,7 +1878,7 @@
    "n_picks": 2,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "FRO": "prevista (últimos 10)"
@@ -1918,7 +1918,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "MON": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
@@ -1958,7 +1958,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "INT": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -1998,7 +1998,7 @@
    "n_picks": 5,
    "ejemplo": false,
    "n_errores": 1,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "LEC": "prevista (últimos 10)"
@@ -2038,7 +2038,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "UDI": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -2078,7 +2078,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "PAR": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"
@@ -2118,7 +2118,7 @@
    "n_picks": 2,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-02T03:18Z",
+   "cuotas_capturadas": "2027-01-02T06:05Z",
    "alineacion": {
     "BOL": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
@@ -2204,7 +2204,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-02T03:20Z"
+   "armado": "2027-01-02T06:08Z"
   },
   "2027-01-03": {
    "estilo": "proyeccion",
@@ -2338,7 +2338,7 @@
      "por": "margen"
     }
    ],
-   "armado": "2027-01-02T03:20Z"
+   "armado": "2027-01-02T06:08Z"
   }
  }
 }
