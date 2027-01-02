@@ -2,7 +2,7 @@
  "liga": "Serie A",
  "temporada": "2026-27",
  "version": "futbol-0.1",
- "actualizado": "2027-01-01T23:37Z",
+ "actualizado": "2027-01-02T03:20Z",
  "ejemplo": false,
  "hora_picks_bogota": 19,
  "picks_salen": {
@@ -1758,7 +1758,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "CAG": "prevista (últimos 10)",
     "GEN": "prevista (últimos 10)"
@@ -1798,7 +1798,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "FIO": "prevista (últimos 10)",
     "LAZ": "prevista (últimos 10)"
@@ -1835,10 +1835,10 @@
     "1-1",
     0.135
    ],
-   "n_picks": 0,
+   "n_picks": 1,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "TOR": "prevista (últimos 10)",
     "VEN": "prevista (últimos 10)"
@@ -1875,10 +1875,10 @@
     "2-1",
     0.083
    ],
-   "n_picks": 0,
+   "n_picks": 2,
    "ejemplo": false,
-   "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "n_errores": 1,
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "ROM": "prevista (últimos 10)",
     "FRO": "prevista (últimos 10)"
@@ -1918,7 +1918,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "MON": "prevista (últimos 10)",
     "MIL": "prevista (últimos 10)"
@@ -1958,7 +1958,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "INT": "prevista (últimos 10)",
     "SAS": "prevista (últimos 10)"
@@ -1995,10 +1995,10 @@
     "1-0",
     0.132
    ],
-   "n_picks": 0,
+   "n_picks": 5,
    "ejemplo": false,
-   "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "n_errores": 1,
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "COM": "prevista (últimos 10)",
     "LEC": "prevista (últimos 10)"
@@ -2038,7 +2038,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "UDI": "prevista (últimos 10)",
     "ATA": "prevista (últimos 10)"
@@ -2078,7 +2078,7 @@
    "n_picks": 0,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "PAR": "prevista (últimos 10)",
     "NAP": "prevista (últimos 10)"
@@ -2115,10 +2115,10 @@
     "0-1",
     0.147
    ],
-   "n_picks": 0,
+   "n_picks": 2,
    "ejemplo": false,
    "n_errores": 0,
-   "cuotas_capturadas": "2027-01-01T23:34Z",
+   "cuotas_capturadas": "2027-01-02T03:18Z",
    "alineacion": {
     "BOL": "prevista (últimos 10)",
     "JUV": "prevista (últimos 10)"
@@ -2129,5 +2129,216 @@
    }
   }
  ],
- "sonador": {}
+ "sonador": {
+  "2027-01-02": {
+   "estilo": "proyeccion",
+   "n": 2,
+   "cuota": 1.52,
+   "p": 0.61695,
+   "ev": -0.06,
+   "patas": [
+    {
+     "tipo": "equipo",
+     "jugador": "FRO",
+     "equipo": "FRO",
+     "stat": "tarjetas",
+     "linea": 3.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.28,
+     "p_modelo": 0.877,
+     "p": 0.757,
+     "ev": -0.03,
+     "media": 1.89,
+     "prom": 1.8,
+     "margen": 1.17,
+     "id": "2027-01-02-ROM-FRO",
+     "game": "ROM–FRO",
+     "fecha": "2027-01-02",
+     "hora": "12:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "partido",
+     "equipo": "partido",
+     "stat": "corners",
+     "linea": 11.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.19,
+     "p_modelo": 0.916,
+     "p": 0.815,
+     "ev": -0.03,
+     "media": 7.19,
+     "prom": 7.75,
+     "margen": 1.35,
+     "id": "2027-01-02-MON-MIL",
+     "game": "MON–MIL",
+     "fecha": "2027-01-02",
+     "hora": "14:45"
+    }
+   ],
+   "resto": [],
+   "todas": {
+    "n": 2,
+    "cuota": 1.52,
+    "p": 0.61695,
+    "ev": -0.06
+   },
+   "saltados": [
+    {
+     "id": "2027-01-02-CAG-GEN",
+     "game": "CAG–GEN",
+     "por": "margen"
+    },
+    {
+     "id": "2027-01-02-FIO-LAZ",
+     "game": "FIO–LAZ",
+     "por": "margen"
+    },
+    {
+     "id": "2027-01-02-TOR-VEN",
+     "game": "TOR–VEN",
+     "por": "margen"
+    }
+   ],
+   "armado": "2027-01-02T03:20Z"
+  },
+  "2027-01-03": {
+   "estilo": "proyeccion",
+   "n": 5,
+   "cuota": 3.3,
+   "p": 0.27448,
+   "ev": -0.093,
+   "patas": [
+    {
+     "tipo": "equipo",
+     "jugador": "COM",
+     "equipo": "COM",
+     "stat": "corners",
+     "linea": 8.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.38,
+     "p_modelo": 0.838,
+     "p": 0.713,
+     "ev": -0.016,
+     "media": 5.8,
+     "prom": 5.35,
+     "margen": 1.12,
+     "id": "2027-01-03-COM-LEC",
+     "game": "COM–LEC",
+     "fecha": "2027-01-03",
+     "hora": "09:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "partido",
+     "equipo": "partido",
+     "stat": "remates",
+     "linea": 31.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.32,
+     "p_modelo": 0.886,
+     "p": 0.748,
+     "ev": -0.013,
+     "media": 24.12,
+     "prom": 26.15,
+     "margen": 1.05,
+     "id": "2027-01-03-COM-LEC",
+     "game": "COM–LEC",
+     "fecha": "2027-01-03",
+     "hora": "09:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "COM",
+     "equipo": "COM",
+     "stat": "goles",
+     "linea": 3.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.25,
+     "p_modelo": 0.86,
+     "p": 0.778,
+     "ev": -0.027,
+     "media": 2.04,
+     "prom": 1.9,
+     "margen": 1.02,
+     "id": "2027-01-03-COM-LEC",
+     "game": "COM–LEC",
+     "fecha": "2027-01-03",
+     "hora": "09:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "NAP",
+     "equipo": "NAP",
+     "stat": "tarjetas",
+     "linea": 2.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.18,
+     "p_modelo": 0.936,
+     "p": 0.83,
+     "ev": -0.021,
+     "media": 0.9,
+     "prom": 1.1,
+     "margen": 1.33,
+     "id": "2027-01-03-PAR-NAP",
+     "game": "PAR–NAP",
+     "fecha": "2027-01-03",
+     "hora": "12:00"
+    },
+    {
+     "tipo": "equipo",
+     "jugador": "partido",
+     "equipo": "partido",
+     "stat": "tarjetas",
+     "linea": 6.5,
+     "casa": "Kambi (Unibet)",
+     "suplente_oro": false,
+     "lado": "under",
+     "cuota": 1.23,
+     "p_modelo": 0.953,
+     "p": 0.797,
+     "ev": -0.02,
+     "media": 3.14,
+     "prom": 3.9,
+     "margen": 1.32,
+     "id": "2027-01-03-BOL-JUV",
+     "game": "BOL–JUV",
+     "fecha": "2027-01-03",
+     "hora": "14:45"
+    }
+   ],
+   "resto": [],
+   "todas": {
+    "n": 5,
+    "cuota": 3.3,
+    "p": 0.27448,
+    "ev": -0.093
+   },
+   "saltados": [
+    {
+     "id": "2027-01-03-INT-SAS",
+     "game": "INT–SAS",
+     "por": "margen"
+    },
+    {
+     "id": "2027-01-03-UDI-ATA",
+     "game": "UDI–ATA",
+     "por": "margen"
+    }
+   ],
+   "armado": "2027-01-02T03:20Z"
+  }
+ }
 }
