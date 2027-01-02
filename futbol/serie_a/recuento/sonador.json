@@ -1,1 +1,73 @@
-{}
+{
+ "2027-01-02": {
+  "cuota": 1.52,
+  "p": 0.61695,
+  "ev": -0.06,
+  "n": 2,
+  "armado": "2027-01-02T10:43Z",
+  "fecha": "2027-01-02",
+  "patas": [
+   {
+    "tipo": "equipo",
+    "jugador": "FRO",
+    "equipo": "FRO",
+    "stat": "tarjetas",
+    "linea": 3.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "under",
+    "cuota": 1.28,
+    "p_modelo": 0.877,
+    "p": 0.757,
+    "ev": -0.03,
+    "media": 1.89,
+    "prom": 1.8,
+    "margen": 1.17,
+    "id": "2027-01-02-ROM-FRO",
+    "game": "ROM–FRO",
+    "fecha": "2027-01-02",
+    "hora": "12:00",
+    "estado": "pendiente",
+    "real": null
+   },
+   {
+    "tipo": "equipo",
+    "jugador": "partido",
+    "equipo": "partido",
+    "stat": "corners",
+    "linea": 11.5,
+    "casa": "Kambi (Unibet)",
+    "suplente_oro": false,
+    "lado": "under",
+    "cuota": 1.19,
+    "p_modelo": 0.916,
+    "p": 0.815,
+    "ev": -0.03,
+    "media": 7.19,
+    "prom": 7.75,
+    "margen": 1.35,
+    "id": "2027-01-02-MON-MIL",
+    "game": "MON–MIL",
+    "fecha": "2027-01-02",
+    "hora": "14:45",
+    "estado": "pendiente",
+    "real": null
+   }
+  ],
+  "estado": "pendiente",
+  "cuota_final": 1.52,
+  "ganadas": 0,
+  "u": null,
+  "estilo": "proyeccion",
+  "resto": [],
+  "todas": {
+   "n": 2,
+   "cuota": 1.52,
+   "p": 0.61695,
+   "ev": -0.06,
+   "estado": "pendiente",
+   "cuota_final": 1.52,
+   "u": null
+  }
+ }
+}

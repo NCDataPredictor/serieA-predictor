@@ -1739,6 +1739,32 @@
    "pinnacle": null,
    "over25_modelo": 0.542,
    "goles": 4
+  },
+  "2027-01-02-CAG-GEN": {
+   "id": "2027-01-02-CAG-GEN",
+   "jornada": 17,
+   "fecha": "2027-01-02",
+   "local": "CAG",
+   "visitante": "GEN",
+   "marcador": "2-1",
+   "resultado": 0,
+   "modelo": [
+    0.347,
+    0.302,
+    0.351
+   ],
+   "mercado": [
+    0.3488,
+    0.319,
+    0.3322
+   ],
+   "pinnacle": [
+    0.34692277538220306,
+    0.32928263426107407,
+    0.32379459035672287
+   ],
+   "over25_modelo": 0.48,
+   "goles": 3
   }
  }
 }
